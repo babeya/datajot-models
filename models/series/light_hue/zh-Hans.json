@@ -1,0 +1,10 @@
+{
+  "name": "灯光色相",
+  "description": "记录 HomeKit 报告的灯光色相原始值（°）。",
+  "seo": {
+    "keywords": [
+      "灯光色相",
+      "HomeKit"
+    ]
+  }
+}

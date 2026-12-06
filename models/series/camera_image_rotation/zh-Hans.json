@@ -1,0 +1,10 @@
+{
+  "name": "图像旋转角度",
+  "description": "记录 HomeKit 报告的图像旋转角度原始值（°）。",
+  "seo": {
+    "keywords": [
+      "图像旋转角度",
+      "HomeKit"
+    ]
+  }
+}

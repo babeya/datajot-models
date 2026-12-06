@@ -1,0 +1,10 @@
+{
+  "name": "实体控件锁定状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未锁定；1 = 已锁定。",
+  "seo": {
+    "keywords": [
+      "实体控件锁定状态",
+      "HomeKit"
+    ]
+  }
+}

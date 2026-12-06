@@ -1,0 +1,10 @@
+{
+  "name": "充电状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未充电；1 = 充电中；2 = 不可充电。",
+  "seo": {
+    "keywords": [
+      "充电状态",
+      "HomeKit"
+    ]
+  }
+}

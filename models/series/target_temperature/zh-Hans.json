@@ -1,0 +1,10 @@
+{
+  "name": "目标温度",
+  "description": "记录 HomeKit 报告的目标温度原始值（°C）。",
+  "seo": {
+    "keywords": [
+      "目标温度",
+      "HomeKit"
+    ]
+  }
+}

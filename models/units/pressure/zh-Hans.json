@@ -1,0 +1,51 @@
+{
+  "title": "压力",
+  "description": "压力的计量单位。",
+  "subUnits": {
+    "Pa": {
+      "title": "帕斯卡",
+      "abbreviation": "Pa"
+    },
+    "hPa": {
+      "title": "百帕",
+      "abbreviation": "hPa"
+    },
+    "kPa": {
+      "title": "千帕",
+      "abbreviation": "kPa"
+    },
+    "bar": {
+      "title": "巴",
+      "abbreviation": "bar"
+    },
+    "psi": {
+      "title": "磅每平方英寸",
+      "abbreviation": "psi"
+    },
+    "atm": {
+      "title": "标准大气压",
+      "abbreviation": "atm"
+    },
+    "mmHg": {
+      "title": "毫米汞柱",
+      "abbreviation": "mmHg"
+    },
+    "inHg": {
+      "title": "英寸汞柱",
+      "abbreviation": "inHg"
+    },
+    "mbar": {
+      "title": "毫巴",
+      "abbreviation": "mbar"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "压力",
+      "帕斯卡",
+      "巴",
+      "psi",
+      "大气压"
+    ]
+  }
+}

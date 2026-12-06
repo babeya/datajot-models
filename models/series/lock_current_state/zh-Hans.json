@@ -1,0 +1,10 @@
+{
+  "name": "门锁状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未上锁；1 = 已上锁；2 = 卡住；3 = 未知。",
+  "seo": {
+    "keywords": [
+      "门锁状态",
+      "HomeKit"
+    ]
+  }
+}

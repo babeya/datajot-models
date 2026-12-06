@@ -1,0 +1,38 @@
+{
+  "title": "频率",
+  "description": "用于表示信号、习惯或重复任务每秒发生的次数。",
+  "seo": {
+    "keywords": [
+      "频率",
+      "赫兹",
+      "循环",
+      "周期"
+    ]
+  },
+  "subUnits": {
+    "microhz": {
+      "abbreviation": "µHz",
+      "title": "微赫兹"
+    },
+    "millihz": {
+      "abbreviation": "mHz",
+      "title": "毫赫兹"
+    },
+    "hz": {
+      "abbreviation": "Hz",
+      "title": "赫兹"
+    },
+    "khz": {
+      "abbreviation": "kHz",
+      "title": "千赫兹"
+    },
+    "mhz": {
+      "abbreviation": "MHz",
+      "title": "兆赫兹"
+    },
+    "ghz": {
+      "abbreviation": "GHz",
+      "title": "吉赫兹"
+    }
+  }
+}

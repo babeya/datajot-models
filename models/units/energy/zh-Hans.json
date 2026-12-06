@@ -1,0 +1,39 @@
+{
+  "title": "能量",
+  "description": "能量和功的计量单位。",
+  "subUnits": {
+    "J": {
+      "title": "焦耳",
+      "abbreviation": "J"
+    },
+    "kJ": {
+      "title": "千焦",
+      "abbreviation": "kJ"
+    },
+    "cal": {
+      "title": "卡路里",
+      "abbreviation": "cal"
+    },
+    "kcal": {
+      "title": "千卡",
+      "abbreviation": "kcal"
+    },
+    "Wh": {
+      "title": "瓦时",
+      "abbreviation": "Wh"
+    },
+    "kWh": {
+      "title": "千瓦时",
+      "abbreviation": "kWh"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "能量",
+      "卡路里",
+      "焦耳",
+      "功率",
+      "电量"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "重量（kg）",
+  "description": "用公制单位测量重量。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "mg": {
+      "abbreviation": "mg",
+      "title": "毫克"
+    },
+    "g": {
+      "abbreviation": "g",
+      "title": "克"
+    },
+    "kg": {
+      "abbreviation": "kg",
+      "title": "千克"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "角度",
+  "description": "以度为单位保存和显示角度。",
+  "subUnits": {
+    "degree": {
+      "title": "度",
+      "abbreviation": "°"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "角度",
+      "HomeKit"
+    ]
+  }
+}

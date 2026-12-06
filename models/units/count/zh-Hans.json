@@ -1,0 +1,18 @@
+{
+  "title": "计数",
+  "description": "用于累计数量及记录重复事件的通用计数单位。",
+  "seo": {
+    "keywords": [
+      "计数",
+      "事件",
+      "累计",
+      "数量"
+    ]
+  },
+  "subUnits": {
+    "count": {
+      "abbreviation": "",
+      "title": ""
+    }
+  }
+}

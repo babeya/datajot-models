@@ -1,0 +1,22 @@
+{
+  "title": "速度（公制）",
+  "description": "公制速度单位。",
+  "subUnits": {
+    "m_s": {
+      "title": "米每秒",
+      "abbreviation": "m/s"
+    },
+    "km_h": {
+      "title": "千米每小时",
+      "abbreviation": "km/h"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "速度",
+      "速率",
+      "公制",
+      "km/h"
+    ]
+  }
+}

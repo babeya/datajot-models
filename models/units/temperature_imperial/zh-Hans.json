@@ -1,0 +1,13 @@
+{
+  "title": "温度（°F）",
+  "description": "以华氏度为单位测量温度。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "f": {
+      "abbreviation": "°F",
+      "title": "华氏度"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "血糖",
+  "description": "血液中葡萄糖浓度的计量单位。",
+  "subUnits": {
+    "mmol_L": {
+      "title": "毫摩尔每升",
+      "abbreviation": "mmol/L"
+    },
+    "mg_dL": {
+      "title": "毫克每分升",
+      "abbreviation": "mg/dL"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "葡萄糖",
+      "血糖",
+      "健康",
+      "糖尿病"
+    ]
+  }
+}

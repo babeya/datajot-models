@@ -1,0 +1,37 @@
+{
+  "title": "体积（gal）",
+  "description": "用英制单位测量液体体积。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "floz": {
+      "abbreviation": "floz",
+      "title": "液量盎司"
+    },
+    "cup": {
+      "abbreviation": "cup",
+      "title": "杯"
+    },
+    "pt": {
+      "abbreviation": "pt",
+      "title": "品脱"
+    },
+    "gal": {
+      "abbreviation": "gal",
+      "title": "加仑"
+    },
+    "tsp": {
+      "abbreviation": "tsp",
+      "title": "茶匙"
+    },
+    "tbsp": {
+      "abbreviation": "tbsp",
+      "title": "汤匙"
+    },
+    "qt": {
+      "abbreviation": "qt",
+      "title": "夸脱"
+    }
+  }
+}

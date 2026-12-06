@@ -1,0 +1,19 @@
+{
+  "title": "大气压（hPa）",
+  "description": "以百帕为单位测量和显示大气压。",
+  "subUnits": {
+    "hPa": {
+      "title": "百帕",
+      "abbreviation": "hPa"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "大气压",
+      "百帕",
+      "hPa",
+      "天气",
+      "气压计"
+    ]
+  }
+}

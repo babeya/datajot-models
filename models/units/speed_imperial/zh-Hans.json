@@ -1,0 +1,23 @@
+{
+  "title": "速度（英制）",
+  "description": "英制速度单位。",
+  "subUnits": {
+    "mph": {
+      "title": "英里每小时",
+      "abbreviation": "mph"
+    },
+    "kn": {
+      "title": "节",
+      "abbreviation": "kn"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "速度",
+      "速率",
+      "英制",
+      "mph",
+      "节"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "水位",
+  "description": "记录 HomeKit 报告的水位原始值（%）。",
+  "seo": {
+    "keywords": [
+      "水位",
+      "HomeKit"
+    ]
+  }
+}

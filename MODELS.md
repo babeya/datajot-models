@@ -4,7 +4,7 @@ This repository contains various data models used for different applications. Ea
 
 ## Supported locales
 
-Every category, unit, series, and visualization configuration must provide translations in English (`en.json`), French (`fr.json`), German (`de.json`), and Spanish (`es.json`).
+Every category, unit, series, and visualization configuration must provide translations in English (`en.json`), French (`fr.json`), German (`de.json`), Spanish (`es.json`), and Simplified Chinese (`zh-Hans.json`).
 
 ## Categories
 
@@ -140,7 +140,7 @@ type CategoryOutput = {
 
 ## Series
 
-Series are the main models of the repository. Each series model is defined in its own folder within the `models/series` directory. The model.json file contains the base series model with its id, and language-specific JSON files (`en.json`, `fr.json`, `de.json`, and `es.json`) contain translations for the series name and description.
+Series are the main models of the repository. Each series model is defined in its own folder within the `models/series` directory. The model.json file contains the base series model with its id. The JSON file for each supported locale contains translations for the series name and description.
 
 ### Structure
 

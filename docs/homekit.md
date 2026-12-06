@@ -29,7 +29,7 @@ Aucun fichier du dépôt applicatif ni aucune série personnelle n’a été mod
 - [`homekit-mapping.json`](homekit-mapping.json) : matrice exploitable des 103 identifiants,
   références de ressources avec statut `existing`/`added`/`none`, agrégation,
   précision, priorité, domaine, condition de service, état d’intégration et codes
-  localisés `en`, `fr`, `de`, `es`. `modified` distingue les ressources historiques
+  localisés `en`, `fr`, `de`, `es`, `zh-Hans`. `modified` distingue les ressources historiques
   ajustées. `baselineKeys` conserve l’inventaire historique vérifié.
 - [Table des codes](homekit-states.md) : codes, symboles publics Apple, libellés français
   et couleurs. Les quatre traductions figurent aussi dans chaque configuration source.
@@ -67,7 +67,7 @@ ainsi que les défauts utilisent du rouge, les états inconnus du gris.
 
 La température intérieure conserve le préréglage partagé `inside_temp_deg_c` et
 ses cinq bandes de confort historiques : < 16 °C, < 19 °C, < 21 °C, < 24 °C et
-≥ 24 °C, du bleu au rouge, avec leurs libellés dans les quatre langues.
+≥ 24 °C, du bleu au rouge, avec leurs libellés dans toutes les langues prises en charge.
 La moyenne, le minimum et le maximum sont affichés ; les lignes statistiques
 sur le graphique restent désactivées. La matrice identifie ce choix par
 `thresholdPolicy: "comfort_bands"`. Il s’agit du préréglage du catalogue, commun
@@ -136,7 +136,7 @@ restent aussi des responsabilités du pipeline applicatif.
    historiquement raccordées restent disponibles. `carbonDioxidePeakLevel` choisira
    explicitement `co2_peak_concentration_ppm` au lieu de `co2_concentration_ppm` afin
    de distinguer pic et mesure et de passer à `last` pour les nouvelles séries.
-2. Synchroniser **les quatre** `SharedTemplates/bundle-{en,fr,de,es}.json` avec le
+2. Synchroniser `SharedTemplates/bundle-{en,fr,de,es,zh-Hans}.json` avec le
    catalogue publié avant d’activer les nouvelles clés. Tester chargement distant,
    cache, secours hors ligne et absence de clé, qui reste une erreur de création.
    Le dépôt des modèles ne publie rien tant que la branche n’est pas intégrée.
@@ -202,9 +202,8 @@ avec les valeurs brutes des enums nécessaires, en excluant seulement leurs adap
 SwiftData/UI. Il confirme le contrat JSON ; il ne remplace pas les tests fonctionnels
 de création et d’affichage dans l’application.
 
-`build/` est ignoré par Git selon le workflow existant : les 17 fichiers JSON ont
-été régénérés localement et seront reconstruits par la CI. Les sources, traductions,
-documentation et validateurs portent le changement versionné.
+`build/` est ignoré par Git. La CI reconstruit les bundles et l’index à partir
+des sources et des traductions versionnées.
 
 ## Matrice finale
 

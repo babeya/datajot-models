@@ -1,0 +1,10 @@
+{
+  "name": "障碍物检测",
+  "description": "HomeKit 状态，无物理单位。0 = 未检测到障碍物；1 = 检测到障碍物。",
+  "seo": {
+    "keywords": [
+      "障碍物检测",
+      "HomeKit"
+    ]
+  }
+}

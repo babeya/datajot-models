@@ -1,0 +1,10 @@
+{
+  "name": "风扇状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未启用；1 = 待机；2 = 运行中。",
+  "seo": {
+    "keywords": [
+      "风扇状态",
+      "HomeKit"
+    ]
+  }
+}

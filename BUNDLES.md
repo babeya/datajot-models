@@ -2,7 +2,7 @@
 
 The bundling script output 3 types of bundles
 
-Bundles are generated for English (`en`), French (`fr`), German (`de`), and Spanish (`es`).
+Bundles are generated for English (`en`), French (`fr`), German (`de`), Spanish (`es`), and Simplified Chinese (`zh-Hans`). Bundle filenames use the exact locale tag, for example `bundle-zh-Hans.json`.
 
 ## UnitBundle
 
@@ -58,5 +58,6 @@ numeric configurations contain measurement-specific colored bands; categorical
 configurations contain a threshold at each raw HomeKit code. The schema also
 supports `thresholds: []` for other configurations when needed. Optional
 `includesEmptyAggregates: false` is preserved in both standalone and embedded
-configurations. Rebuild all four languages before synchronizing the app's
-`SharedTemplates/bundle-{en,fr,de,es}.json` fallback resources.
+configurations. Rebuild all supported locales before synchronizing the app's
+`SharedTemplates/bundle-{en,fr,de,es,zh-Hans}.json` fallback resources. The app
+must resolve Simplified Chinese to `zh-Hans` for both downloads and bundled fallbacks.

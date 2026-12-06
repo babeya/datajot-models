@@ -1,0 +1,10 @@
+{
+  "name": "空气颗粒物浓度",
+  "description": "记录 HomeKit 报告的空气颗粒物浓度原始值（µg/m³）。",
+  "seo": {
+    "keywords": [
+      "空气颗粒物浓度",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "百叶片倾角",
+  "description": "记录 HomeKit 报告的百叶片倾角原始值（°）。",
+  "seo": {
+    "keywords": [
+      "百叶片倾角",
+      "HomeKit"
+    ]
+  }
+}

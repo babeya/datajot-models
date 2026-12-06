@@ -1,0 +1,29 @@
+{
+  "title": "时长",
+  "description": "用于测量持续时间。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "ms": {
+      "abbreviation": "ms",
+      "title": "毫秒"
+    },
+    "s": {
+      "abbreviation": "s",
+      "title": "秒"
+    },
+    "min": {
+      "abbreviation": "min",
+      "title": "分钟"
+    },
+    "h": {
+      "abbreviation": "h",
+      "title": "小时"
+    },
+    "d": {
+      "abbreviation": "d",
+      "title": "天"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "夜视",
+  "description": "HomeKit 状态，无物理单位。0 = 已停用；1 = 已启用。",
+  "seo": {
+    "keywords": [
+      "夜视",
+      "HomeKit"
+    ]
+  }
+}

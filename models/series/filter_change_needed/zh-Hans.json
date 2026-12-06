@@ -1,0 +1,10 @@
+{
+  "name": "滤芯更换状态",
+  "description": "HomeKit 状态，无物理单位。0 = 无需更换；1 = 需要更换。",
+  "seo": {
+    "keywords": [
+      "滤芯更换状态",
+      "HomeKit"
+    ]
+  }
+}

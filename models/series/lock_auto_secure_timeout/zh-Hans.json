@@ -1,0 +1,10 @@
+{
+  "name": "自动上锁延时",
+  "description": "记录 HomeKit 报告的自动上锁延时原始值（s）。",
+  "seo": {
+    "keywords": [
+      "自动上锁延时",
+      "HomeKit"
+    ]
+  }
+}

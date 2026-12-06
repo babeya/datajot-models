@@ -1,0 +1,10 @@
+{
+  "name": "服务占用状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未使用；1 = 使用中。",
+  "seo": {
+    "keywords": [
+      "服务占用状态",
+      "HomeKit"
+    ]
+  }
+}

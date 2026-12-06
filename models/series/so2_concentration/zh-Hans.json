@@ -1,0 +1,10 @@
+{
+  "name": "二氧化硫浓度",
+  "description": "记录 HomeKit 报告的二氧化硫浓度原始值（µg/m³）。",
+  "seo": {
+    "keywords": [
+      "二氧化硫浓度",
+      "HomeKit"
+    ]
+  }
+}

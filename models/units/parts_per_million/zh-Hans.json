@@ -1,0 +1,18 @@
+{
+  "title": "百万分率",
+  "description": "以百万分之一（ppm）为单位测量浓度。",
+  "seo": {
+    "keywords": [
+      "百万分率",
+      "ppm",
+      "浓度",
+      "比率"
+    ]
+  },
+  "subUnits": {
+    "ppm": {
+      "abbreviation": "ppm",
+      "title": "百万分之一"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "臭氧浓度",
+  "description": "记录 HomeKit 报告的臭氧浓度原始值（µg/m³）。",
+  "seo": {
+    "keywords": [
+      "臭氧浓度",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "颗粒物粒径类别",
+  "description": "HomeKit 状态，无物理单位。0 = 2.5 µm；1 = 10 µm。",
+  "seo": {
+    "keywords": [
+      "颗粒物粒径类别",
+      "HomeKit"
+    ]
+  }
+}

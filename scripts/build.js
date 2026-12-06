@@ -1,10 +1,10 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'fs'
 import { join } from 'path'
+import { LANGUAGES } from './utils/locales.js'
 
 // Constants
 const BASE_DIR = './models'
 const OUTPUT_DIR = './build'
-const LANGUAGES = ['en', 'fr', 'de', 'es']
 const MODEL_TYPES = ['series', 'units', 'svc']
 const TYPE_CATEGORIES = 'categories'
 const TYPE_UNITS = 'units'

@@ -1,0 +1,10 @@
+{
+  "name": "电池电量",
+  "description": "记录 HomeKit 报告的电池电量原始值（%）。",
+  "seo": {
+    "keywords": [
+      "电池电量",
+      "HomeKit"
+    ]
+  }
+}

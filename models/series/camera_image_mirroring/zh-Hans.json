@@ -1,0 +1,10 @@
+{
+  "name": "图像镜像",
+  "description": "HomeKit 状态，无物理单位。0 = 未镜像；1 = 已镜像。",
+  "seo": {
+    "keywords": [
+      "图像镜像",
+      "HomeKit"
+    ]
+  }
+}

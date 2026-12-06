@@ -1,0 +1,18 @@
+{
+  "label": "隐藏式字幕",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "已停用"
+    },
+    "2": {
+      "label": "已启用"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "隐藏式字幕",
+      "HomeKit"
+    ]
+  }
+}

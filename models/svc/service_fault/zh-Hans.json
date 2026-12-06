@@ -1,0 +1,18 @@
+{
+  "label": "服务故障",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "无故障"
+    },
+    "2": {
+      "label": "一般故障"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "服务故障",
+      "HomeKit"
+    ]
+  }
+}

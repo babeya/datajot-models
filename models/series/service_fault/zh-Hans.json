@@ -1,0 +1,10 @@
+{
+  "name": "服务故障",
+  "description": "HomeKit 状态，无物理单位。0 = 无故障；1 = 一般故障。",
+  "seo": {
+    "keywords": [
+      "服务故障",
+      "HomeKit"
+    ]
+  }
+}

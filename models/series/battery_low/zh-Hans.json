@@ -1,0 +1,10 @@
+{
+  "name": "低电量状态",
+  "description": "HomeKit 状态，无物理单位。0 = 正常；1 = 低电量。",
+  "seo": {
+    "keywords": [
+      "低电量状态",
+      "HomeKit"
+    ]
+  }
+}

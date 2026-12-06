@@ -1,0 +1,10 @@
+{
+  "name": "卡滞状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未卡住；1 = 卡住。",
+  "seo": {
+    "keywords": [
+      "卡滞状态",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "带宽",
+  "description": "数据传输速率的计量单位。",
+  "subUnits": {
+    "bps": {
+      "title": "比特每秒",
+      "abbreviation": "bps"
+    },
+    "kbps": {
+      "title": "千比特每秒",
+      "abbreviation": "kbps"
+    },
+    "Mbps": {
+      "title": "兆比特每秒",
+      "abbreviation": "Mbps"
+    },
+    "Gbps": {
+      "title": "吉比特每秒",
+      "abbreviation": "Gbps"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "带宽",
+      "速率",
+      "互联网",
+      "传输"
+    ]
+  }
+}
