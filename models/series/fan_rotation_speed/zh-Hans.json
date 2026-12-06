@@ -1,0 +1,10 @@
+{
+  "name": "风扇转速",
+  "description": "记录 HomeKit 报告的风扇转速原始值（%）。",
+  "seo": {
+    "keywords": [
+      "风扇转速",
+      "HomeKit"
+    ]
+  }
+}

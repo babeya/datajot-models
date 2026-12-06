@@ -1,0 +1,18 @@
+{
+  "label": "设备电源状态",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "关闭"
+    },
+    "2": {
+      "label": "打开"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "设备电源状态",
+      "HomeKit"
+    ]
+  }
+}

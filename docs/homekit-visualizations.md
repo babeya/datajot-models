@@ -67,7 +67,7 @@ ouverture, éclairage, polluants, valeurs courantes et pics.
 
 Chaque ligne couvre les identifiants indiqués ; les seuils utilisent la première
 comparaison vraie. Les libellés présentés sont français, avec traductions
-complètes `en`, `fr`, `de`, `es` dans les sources. Les couleurs sont données dans
+complètes `en`, `fr`, `de`, `es`, `zh-Hans` dans les sources. Les couleurs sont données dans
 le même ordre que les bandes. Les domaines valides restent ceux de la matrice
 et des métadonnées de l’accessoire, sans ajout de bornes d’axe au schéma.
 
@@ -120,7 +120,7 @@ allumée dorée. Leur sélection dépend toujours du service identifié.
 
 ## Validation et intégration
 
-`npm run build && npm run validate` vérifie les quatre langues, la conservation
+`npm run build && npm run validate` vérifie toutes les langues prises en charge, la conservation
 des clés, les références et unités brutes, les profils numériques, les valeurs
 avant/sur/après les bornes et l’accessibilité de chaque bande. Les orientations
 discrètes et états sont vérifiés par comparaison et par correspondance exacte.

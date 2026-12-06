@@ -1,0 +1,10 @@
+{
+  "name": "滤芯剩余寿命",
+  "description": "记录 HomeKit 报告的滤芯剩余寿命原始值（%）。",
+  "seo": {
+    "keywords": [
+      "滤芯剩余寿命",
+      "HomeKit"
+    ]
+  }
+}

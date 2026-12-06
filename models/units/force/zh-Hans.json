@@ -1,0 +1,25 @@
+{
+  "title": "力",
+  "description": "力的计量单位。",
+  "subUnits": {
+    "N": {
+      "title": "牛顿",
+      "abbreviation": "N"
+    },
+    "kN": {
+      "title": "千牛",
+      "abbreviation": "kN"
+    },
+    "lbf": {
+      "title": "磅力",
+      "abbreviation": "lbf"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "力",
+      "牛顿",
+      "物理"
+    ]
+  }
+}

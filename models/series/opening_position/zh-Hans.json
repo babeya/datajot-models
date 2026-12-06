@@ -1,0 +1,10 @@
+{
+  "name": "开合位置",
+  "description": "记录 HomeKit 报告的开合位置原始值（%）。",
+  "seo": {
+    "keywords": [
+      "开合位置",
+      "HomeKit"
+    ]
+  }
+}

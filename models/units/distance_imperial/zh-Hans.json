@@ -1,0 +1,30 @@
+{
+  "title": "距离（英制）",
+  "description": "从英寸到英里的英制距离单位。",
+  "seo": {
+    "keywords": [
+      "距离",
+      "英制",
+      "英里",
+      "英尺"
+    ]
+  },
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "英寸"
+    },
+    "ft": {
+      "abbreviation": "ft",
+      "title": "英尺"
+    },
+    "yd": {
+      "abbreviation": "yd",
+      "title": "码"
+    },
+    "mi": {
+      "abbreviation": "mi",
+      "title": "英里"
+    }
+  }
+}

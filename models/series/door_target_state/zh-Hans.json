@@ -1,0 +1,10 @@
+{
+  "name": "门的目标状态",
+  "description": "HomeKit 状态，无物理单位。0 = 打开；1 = 关闭。",
+  "seo": {
+    "keywords": [
+      "门的目标状态",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "服务运行状态",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "未运行"
+    },
+    "2": {
+      "label": "运行中"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "服务运行状态",
+      "HomeKit"
+    ]
+  }
+}

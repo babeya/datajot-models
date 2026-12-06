@@ -1,0 +1,21 @@
+{
+  "label": "开关输入事件",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "单击"
+    },
+    "2": {
+      "label": "双击"
+    },
+    "3": {
+      "label": "长按"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "开关输入事件",
+      "HomeKit"
+    ]
+  }
+}

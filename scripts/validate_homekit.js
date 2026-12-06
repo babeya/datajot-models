@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
+import { LANGUAGES } from './utils/locales.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const read = (path) => JSON.parse(readFileSync(`${root}${path}`, 'utf8'))
-const locales = ['en', 'fr', 'de', 'es']
 const matrix = read('docs/homekit-mapping.json')
 // Independent identifier snapshot from HomeKitCharacteristicKind at the pinned app commit.
 const identifiers = `temperature humidity carbonDioxide airQuality lightLevel contactState
@@ -173,7 +173,7 @@ function validateMapping(e) {
     for (const field of statFields) assert.equal(svc[field], false, `${e.identifier}: ${field}`)
     for (const state of e.states) {
       assert(Number.isInteger(state.code))
-      assert.deepEqual(Object.keys(state.labels).sort(), [...locales].sort())
+      assert.deepEqual(Object.keys(state.labels).sort(), [...LANGUAGES].sort())
       if (e.publicEnum) assert(state.publicSymbol.startsWith(e.publicEnum))
     }
   } else {
@@ -281,7 +281,7 @@ function validateBundles(lang) {
     else validateNumericVisualization(e, series.svc)
   }
 }
-locales.forEach(validateBundles)
+LANGUAGES.forEach(validateBundles)
 
 // Independent raw-unit contract. Source numeric values are never rescaled on input.
 const expectedUnits = {

@@ -1,0 +1,10 @@
+{
+  "name": "开合状态",
+  "description": "HomeKit 状态，无物理单位。0 = 正在关闭；1 = 正在打开；2 = 已停止。",
+  "seo": {
+    "keywords": [
+      "开合状态",
+      "HomeKit"
+    ]
+  }
+}

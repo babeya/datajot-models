@@ -1,0 +1,10 @@
+{
+  "name": "一氧化碳峰值浓度",
+  "description": "记录 HomeKit 报告的一氧化碳峰值浓度原始值（ppm）。",
+  "seo": {
+    "keywords": [
+      "一氧化碳峰值浓度",
+      "HomeKit"
+    ]
+  }
+}

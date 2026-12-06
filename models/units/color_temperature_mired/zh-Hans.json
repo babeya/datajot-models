@@ -1,0 +1,16 @@
+{
+  "title": "色温（mired）",
+  "description": "HomeKit 使用的色温单位，相当于兆开尔文的倒数。开尔文值 = 1,000,000 ÷ mired 值，换算比例随色温而变。",
+  "subUnits": {
+    "mired": {
+      "title": "兆开尔文的倒数",
+      "abbreviation": "mired"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "色温（mired）",
+      "HomeKit"
+    ]
+  }
+}

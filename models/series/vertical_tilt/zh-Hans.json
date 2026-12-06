@@ -1,0 +1,10 @@
+{
+  "name": "垂直倾角",
+  "description": "记录 HomeKit 报告的垂直倾角原始值（°）。",
+  "seo": {
+    "keywords": [
+      "垂直倾角",
+      "HomeKit"
+    ]
+  }
+}

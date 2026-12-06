@@ -1,0 +1,10 @@
+{
+  "name": "路由器状态",
+  "description": "HomeKit 状态，无物理单位。0 = 已就绪；1 = 未就绪。",
+  "seo": {
+    "keywords": [
+      "路由器状态",
+      "HomeKit"
+    ]
+  }
+}

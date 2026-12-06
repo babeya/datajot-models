@@ -1,0 +1,10 @@
+{
+  "name": "开关输出状态",
+  "description": "HomeKit 状态，无物理单位。0 = 关闭；1 = 打开。",
+  "seo": {
+    "keywords": [
+      "开关输出状态",
+      "HomeKit"
+    ]
+  }
+}

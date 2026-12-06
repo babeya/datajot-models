@@ -1,0 +1,24 @@
+{
+  "label": "门锁状态",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "未上锁"
+    },
+    "2": {
+      "label": "已上锁"
+    },
+    "3": {
+      "label": "卡住"
+    },
+    "4": {
+      "label": "未知"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "门锁状态",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "障碍物检测",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "未检测到障碍物"
+    },
+    "2": {
+      "label": "检测到障碍物"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "障碍物检测",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "开关输入事件",
+  "description": "HomeKit 状态，无物理单位。0 = 单击；1 = 双击；2 = 长按。",
+  "seo": {
+    "keywords": [
+      "开关输入事件",
+      "HomeKit"
+    ]
+  }
+}

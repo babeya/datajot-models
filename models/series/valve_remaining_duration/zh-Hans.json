@@ -1,0 +1,10 @@
+{
+  "name": "剩余时长",
+  "description": "记录 HomeKit 报告的剩余时长原始值（s）。",
+  "seo": {
+    "keywords": [
+      "剩余时长",
+      "HomeKit"
+    ]
+  }
+}

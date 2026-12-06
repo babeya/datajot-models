@@ -1,0 +1,10 @@
+{
+  "name": "除湿湿度阈值",
+  "description": "记录 HomeKit 报告的除湿湿度阈值原始值（%）。",
+  "seo": {
+    "keywords": [
+      "除湿湿度阈值",
+      "HomeKit"
+    ]
+  }
+}

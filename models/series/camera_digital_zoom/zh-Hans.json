@@ -1,0 +1,10 @@
+{
+  "name": "数码变焦",
+  "description": "记录 HomeKit 报告的数码变焦原始值，以无量纲倍率表示。",
+  "seo": {
+    "keywords": [
+      "数码变焦",
+      "HomeKit"
+    ]
+  }
+}

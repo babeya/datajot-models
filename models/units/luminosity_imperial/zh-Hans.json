@@ -1,0 +1,13 @@
+{
+  "title": "照度（fc）",
+  "description": "以英尺烛光为单位测量照度。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "fc": {
+      "abbreviation": "fc",
+      "title": "英尺烛光"
+    }
+  }
+}

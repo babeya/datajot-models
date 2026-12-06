@@ -1,0 +1,38 @@
+{
+  "title": "货币",
+  "description": "常见的世界货币，以美元为基准换算。",
+  "seo": {
+    "keywords": [
+      "金钱",
+      "财务",
+      "货币",
+      "支出"
+    ]
+  },
+  "subUnits": {
+    "usd": {
+      "abbreviation": "USD",
+      "title": "美元"
+    },
+    "eur": {
+      "abbreviation": "EUR",
+      "title": "欧元"
+    },
+    "gbp": {
+      "abbreviation": "GBP",
+      "title": "英镑"
+    },
+    "cad": {
+      "abbreviation": "CAD",
+      "title": "加拿大元"
+    },
+    "aud": {
+      "abbreviation": "AUD",
+      "title": "澳大利亚元"
+    },
+    "jpy": {
+      "abbreviation": "JPY",
+      "title": "日元"
+    }
+  }
+}

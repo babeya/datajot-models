@@ -1,0 +1,10 @@
+{
+  "name": "设定时长",
+  "description": "记录 HomeKit 报告的设定时长原始值（s）。",
+  "seo": {
+    "keywords": [
+      "设定时长",
+      "HomeKit"
+    ]
+  }
+}

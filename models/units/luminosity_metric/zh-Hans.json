@@ -1,0 +1,13 @@
+{
+  "title": "照度（lx）",
+  "description": "以勒克斯为单位测量照度。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "lux": {
+      "abbreviation": "lux",
+      "title": "勒克斯"
+    }
+  }
+}

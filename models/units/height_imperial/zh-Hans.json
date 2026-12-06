@@ -1,0 +1,17 @@
+{
+  "title": "高度（ft）",
+  "description": "用英制单位测量高度或长度。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "英寸"
+    },
+    "ft": {
+      "abbreviation": "ft",
+      "title": "英尺"
+    }
+  }
+}

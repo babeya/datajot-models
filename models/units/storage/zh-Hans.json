@@ -1,0 +1,34 @@
+{
+  "title": "数字存储容量",
+  "description": "数字信息存储容量的计量单位。",
+  "subUnits": {
+    "B": {
+      "title": "字节",
+      "abbreviation": "B"
+    },
+    "kB": {
+      "title": "千字节",
+      "abbreviation": "kB"
+    },
+    "MB": {
+      "title": "兆字节",
+      "abbreviation": "MB"
+    },
+    "GB": {
+      "title": "吉字节",
+      "abbreviation": "GB"
+    },
+    "TB": {
+      "title": "太字节",
+      "abbreviation": "TB"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "存储",
+      "字节",
+      "内存",
+      "磁盘空间"
+    ]
+  }
+}

@@ -139,7 +139,8 @@
             "en": "Unknown",
             "fr": "Inconnue",
             "de": "Unbekannt",
-            "es": "Desconocida"
+            "es": "Desconocida",
+            "zh-Hans": "未知"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityUnknown",
           "colorHex": "#64748B"
@@ -150,7 +151,8 @@
             "en": "Excellent",
             "fr": "Excellente",
             "de": "Ausgezeichnet",
-            "es": "Excelente"
+            "es": "Excelente",
+            "zh-Hans": "极佳"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityExcellent",
           "colorHex": "#22C55E"
@@ -161,7 +163,8 @@
             "en": "Good",
             "fr": "Bonne",
             "de": "Gut",
-            "es": "Buena"
+            "es": "Buena",
+            "zh-Hans": "良好"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityGood",
           "colorHex": "#84CC16"
@@ -172,7 +175,8 @@
             "en": "Fair",
             "fr": "Moyenne",
             "de": "Mäßig",
-            "es": "Aceptable"
+            "es": "Aceptable",
+            "zh-Hans": "一般"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityFair",
           "colorHex": "#EAB308"
@@ -183,7 +187,8 @@
             "en": "Inferior",
             "fr": "Médiocre",
             "de": "Minderwertig",
-            "es": "Inferior"
+            "es": "Inferior",
+            "zh-Hans": "较差"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityInferior",
           "colorHex": "#F97316"
@@ -194,7 +199,8 @@
             "en": "Poor",
             "fr": "Mauvaise",
             "de": "Schlecht",
-            "es": "Mala"
+            "es": "Mala",
+            "zh-Hans": "很差"
           },
           "publicSymbol": "HMCharacteristicValueAirQualityPoor",
           "colorHex": "#EF4444"
@@ -271,7 +277,8 @@
             "en": "Closed",
             "fr": "Fermée",
             "de": "Geschlossen",
-            "es": "Cerrada"
+            "es": "Cerrada",
+            "zh-Hans": "已关闭"
           },
           "publicSymbol": "HMCharacteristicValueContactStateDetected",
           "colorHex": "#14B8A6"
@@ -282,7 +289,8 @@
             "en": "Open",
             "fr": "Ouverte",
             "de": "Offen",
-            "es": "Abierta"
+            "es": "Abierta",
+            "zh-Hans": "已打开"
           },
           "publicSymbol": "HMCharacteristicValueContactStateNone",
           "colorHex": "#F59E0B"
@@ -329,7 +337,8 @@
             "en": "No motion",
             "fr": "Aucun mouvement",
             "de": "Keine Bewegung",
-            "es": "Sin movimiento"
+            "es": "Sin movimiento",
+            "zh-Hans": "未检测到移动"
           },
           "colorHex": "#64748B"
         },
@@ -339,7 +348,8 @@
             "en": "Motion detected",
             "fr": "Mouvement détecté",
             "de": "Bewegung erkannt",
-            "es": "Movimiento detectado"
+            "es": "Movimiento detectado",
+            "zh-Hans": "检测到移动"
           },
           "colorHex": "#8B5CF6"
         }
@@ -382,7 +392,8 @@
             "en": "Unoccupied",
             "fr": "Absence",
             "de": "Nicht belegt",
-            "es": "Sin presencia"
+            "es": "Sin presencia",
+            "zh-Hans": "无人"
           },
           "publicSymbol": "HMCharacteristicValueOccupancyStatusNotOccupied",
           "colorHex": "#64748B"
@@ -393,7 +404,8 @@
             "en": "Occupied",
             "fr": "Présence",
             "de": "Belegt",
-            "es": "Con presencia"
+            "es": "Con presencia",
+            "zh-Hans": "有人"
           },
           "publicSymbol": "HMCharacteristicValueOccupancyStatusOccupied",
           "colorHex": "#14B8A6"
@@ -438,7 +450,8 @@
             "en": "Off",
             "fr": "Arrêt",
             "de": "Aus",
-            "es": "Apagado"
+            "es": "Apagado",
+            "zh-Hans": "关闭"
           },
           "colorHex": "#64748B"
         },
@@ -448,7 +461,8 @@
             "en": "On",
             "fr": "Marche",
             "de": "Ein",
-            "es": "Encendido"
+            "es": "Encendido",
+            "zh-Hans": "打开"
           },
           "colorHex": "#22C55E"
         }
@@ -491,7 +505,8 @@
             "en": "No device connected",
             "fr": "Aucun appareil branché",
             "de": "Kein Gerät angeschlossen",
-            "es": "Sin dispositivo conectado"
+            "es": "Sin dispositivo conectado",
+            "zh-Hans": "未连接设备"
           },
           "colorHex": "#64748B"
         },
@@ -501,7 +516,8 @@
             "en": "Device connected",
             "fr": "Appareil branché",
             "de": "Gerät angeschlossen",
-            "es": "Dispositivo conectado"
+            "es": "Dispositivo conectado",
+            "zh-Hans": "已连接设备"
           },
           "colorHex": "#14B8A6"
         }
@@ -847,7 +863,8 @@
             "en": "2.5 µm",
             "fr": "2,5 µm",
             "de": "2,5 µm",
-            "es": "2,5 µm"
+            "es": "2,5 µm",
+            "zh-Hans": "2.5 µm"
           },
           "publicSymbol": "HMCharacteristicValueAirParticulateSize2_5",
           "colorHex": "#06B6D4"
@@ -858,7 +875,8 @@
             "en": "10 µm",
             "fr": "10 µm",
             "de": "10 µm",
-            "es": "10 µm"
+            "es": "10 µm",
+            "zh-Hans": "10 µm"
           },
           "publicSymbol": "HMCharacteristicValueAirParticulateSize10",
           "colorHex": "#8B5CF6"
@@ -903,7 +921,8 @@
             "en": "No smoke detected",
             "fr": "Aucune fumée détectée",
             "de": "Kein Rauch erkannt",
-            "es": "Sin humo detectado"
+            "es": "Sin humo detectado",
+            "zh-Hans": "未检测到烟雾"
           },
           "publicSymbol": "HMCharacteristicValueSmokeDetectionStatusNone",
           "colorHex": "#64748B"
@@ -914,7 +933,8 @@
             "en": "Smoke detected",
             "fr": "Fumée détectée",
             "de": "Rauch erkannt",
-            "es": "Humo detectado"
+            "es": "Humo detectado",
+            "zh-Hans": "检测到烟雾"
           },
           "publicSymbol": "HMCharacteristicValueSmokeDetectionStatusDetected",
           "colorHex": "#EF4444"
@@ -959,7 +979,8 @@
             "en": "No leak detected",
             "fr": "Aucune fuite détectée",
             "de": "Kein Leck erkannt",
-            "es": "Sin fuga detectada"
+            "es": "Sin fuga detectada",
+            "zh-Hans": "未检测到漏水"
           },
           "publicSymbol": "HMCharacteristicValueLeakStatusNone",
           "colorHex": "#64748B"
@@ -970,7 +991,8 @@
             "en": "Leak detected",
             "fr": "Fuite détectée",
             "de": "Leck erkannt",
-            "es": "Fuga detectada"
+            "es": "Fuga detectada",
+            "zh-Hans": "检测到漏水"
           },
           "publicSymbol": "HMCharacteristicValueLeakStatusDetected",
           "colorHex": "#EF4444"
@@ -1015,7 +1037,8 @@
             "en": "CO not detected",
             "fr": "CO non détecté",
             "de": "Kein CO erkannt",
-            "es": "CO no detectado"
+            "es": "CO no detectado",
+            "zh-Hans": "未检测到一氧化碳"
           },
           "publicSymbol": "HMCharacteristicValueCarbonMonoxideDetectionStatusNotDetected",
           "colorHex": "#64748B"
@@ -1026,7 +1049,8 @@
             "en": "CO detected",
             "fr": "CO détecté",
             "de": "CO erkannt",
-            "es": "CO detectado"
+            "es": "CO detectado",
+            "zh-Hans": "检测到一氧化碳"
           },
           "publicSymbol": "HMCharacteristicValueCarbonMonoxideDetectionStatusDetected",
           "colorHex": "#EF4444"
@@ -1071,7 +1095,8 @@
             "en": "CO₂ not detected",
             "fr": "CO₂ non détecté",
             "de": "Kein CO₂ erkannt",
-            "es": "CO₂ no detectado"
+            "es": "CO₂ no detectado",
+            "zh-Hans": "未检测到二氧化碳"
           },
           "publicSymbol": "HMCharacteristicValueCarbonDioxideDetectionStatusNotDetected",
           "colorHex": "#64748B"
@@ -1082,7 +1107,8 @@
             "en": "CO₂ detected",
             "fr": "CO₂ détecté",
             "de": "CO₂ erkannt",
-            "es": "CO₂ detectado"
+            "es": "CO₂ detectado",
+            "zh-Hans": "检测到二氧化碳"
           },
           "publicSymbol": "HMCharacteristicValueCarbonDioxideDetectionStatusDetected",
           "colorHex": "#EF4444"
@@ -1127,7 +1153,8 @@
             "en": "No obstruction",
             "fr": "Aucun obstacle",
             "de": "Kein Hindernis",
-            "es": "Sin obstáculo"
+            "es": "Sin obstáculo",
+            "zh-Hans": "未检测到障碍物"
           },
           "colorHex": "#64748B"
         },
@@ -1137,7 +1164,8 @@
             "en": "Obstruction detected",
             "fr": "Obstacle détecté",
             "de": "Hindernis erkannt",
-            "es": "Obstáculo detectado"
+            "es": "Obstáculo detectado",
+            "zh-Hans": "检测到障碍物"
           },
           "colorHex": "#EF4444"
         }
@@ -1295,7 +1323,8 @@
             "en": "Off",
             "fr": "Arrêt",
             "de": "Aus",
-            "es": "Apagada"
+            "es": "Apagada",
+            "zh-Hans": "关闭"
           },
           "colorHex": "#64748B"
         },
@@ -1305,7 +1334,8 @@
             "en": "On",
             "fr": "Marche",
             "de": "Ein",
-            "es": "Encendida"
+            "es": "Encendida",
+            "zh-Hans": "打开"
           },
           "colorHex": "#22C55E"
         }
@@ -1348,7 +1378,8 @@
             "en": "Inactive",
             "fr": "Inactive",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未启用"
           },
           "publicSymbol": "HMCharacteristicValueActivationStateInactive",
           "colorHex": "#64748B"
@@ -1359,7 +1390,8 @@
             "en": "Active",
             "fr": "Active",
             "de": "Aktiv",
-            "es": "Activo"
+            "es": "Activo",
+            "zh-Hans": "已启用"
           },
           "publicSymbol": "HMCharacteristicValueActivationStateActive",
           "colorHex": "#22C55E"
@@ -1404,7 +1436,8 @@
             "en": "Not in use",
             "fr": "À l’arrêt",
             "de": "Nicht in Betrieb",
-            "es": "Sin uso"
+            "es": "Sin uso",
+            "zh-Hans": "未使用"
           },
           "publicSymbol": "HMCharacteristicValueUsageStateNotInUse",
           "colorHex": "#64748B"
@@ -1415,7 +1448,8 @@
             "en": "In use",
             "fr": "En cours",
             "de": "In Betrieb",
-            "es": "En uso"
+            "es": "En uso",
+            "zh-Hans": "使用中"
           },
           "publicSymbol": "HMCharacteristicValueUsageStateInUse",
           "colorHex": "#14B8A6"
@@ -1660,7 +1694,8 @@
             "en": "Open",
             "fr": "Ouverte",
             "de": "Offen",
-            "es": "Abierta"
+            "es": "Abierta",
+            "zh-Hans": "已打开"
           },
           "publicSymbol": "HMCharacteristicValueDoorStateOpen",
           "colorHex": "#F59E0B"
@@ -1671,7 +1706,8 @@
             "en": "Closed",
             "fr": "Fermée",
             "de": "Geschlossen",
-            "es": "Cerrada"
+            "es": "Cerrada",
+            "zh-Hans": "已关闭"
           },
           "publicSymbol": "HMCharacteristicValueDoorStateClosed",
           "colorHex": "#14B8A6"
@@ -1682,7 +1718,8 @@
             "en": "Opening",
             "fr": "En ouverture",
             "de": "Öffnet sich",
-            "es": "Abriendo"
+            "es": "Abriendo",
+            "zh-Hans": "正在打开"
           },
           "publicSymbol": "HMCharacteristicValueDoorStateOpening",
           "colorHex": "#3B82F6"
@@ -1693,7 +1730,8 @@
             "en": "Closing",
             "fr": "En fermeture",
             "de": "Schließt sich",
-            "es": "Cerrando"
+            "es": "Cerrando",
+            "zh-Hans": "正在关闭"
           },
           "publicSymbol": "HMCharacteristicValueDoorStateClosing",
           "colorHex": "#8B5CF6"
@@ -1704,7 +1742,8 @@
             "en": "Stopped",
             "fr": "Arrêtée",
             "de": "Angehalten",
-            "es": "Detenida"
+            "es": "Detenida",
+            "zh-Hans": "已停止"
           },
           "publicSymbol": "HMCharacteristicValueDoorStateStopped",
           "colorHex": "#64748B"
@@ -1749,7 +1788,8 @@
             "en": "Open",
             "fr": "Ouverte",
             "de": "Offen",
-            "es": "Abierta"
+            "es": "Abierta",
+            "zh-Hans": "打开"
           },
           "publicSymbol": "HMCharacteristicValueTargetDoorStateOpen",
           "colorHex": "#F59E0B"
@@ -1760,7 +1800,8 @@
             "en": "Closed",
             "fr": "Fermée",
             "de": "Geschlossen",
-            "es": "Cerrada"
+            "es": "Cerrada",
+            "zh-Hans": "关闭"
           },
           "publicSymbol": "HMCharacteristicValueTargetDoorStateClosed",
           "colorHex": "#14B8A6"
@@ -1805,7 +1846,8 @@
             "en": "Horizontal",
             "fr": "Horizontales",
             "de": "Horizontal",
-            "es": "Horizontal"
+            "es": "Horizontal",
+            "zh-Hans": "水平"
           },
           "publicSymbol": "HMCharacteristicValueSlatTypeHorizontal",
           "colorHex": "#3B82F6"
@@ -1816,7 +1858,8 @@
             "en": "Vertical",
             "fr": "Verticales",
             "de": "Vertikal",
-            "es": "Vertical"
+            "es": "Vertical",
+            "zh-Hans": "垂直"
           },
           "publicSymbol": "HMCharacteristicValueSlatTypeVertical",
           "colorHex": "#8B5CF6"
@@ -1862,7 +1905,8 @@
             "en": "Closing",
             "fr": "En fermeture",
             "de": "Schließt sich",
-            "es": "Cerrando"
+            "es": "Cerrando",
+            "zh-Hans": "正在关闭"
           },
           "publicSymbol": "HMCharacteristicValuePositionStateClosing",
           "colorHex": "#8B5CF6"
@@ -1873,7 +1917,8 @@
             "en": "Opening",
             "fr": "En ouverture",
             "de": "Öffnet sich",
-            "es": "Abriendo"
+            "es": "Abriendo",
+            "zh-Hans": "正在打开"
           },
           "publicSymbol": "HMCharacteristicValuePositionStateOpening",
           "colorHex": "#3B82F6"
@@ -1884,7 +1929,8 @@
             "en": "Stopped",
             "fr": "À l’arrêt",
             "de": "Angehalten",
-            "es": "Detenido"
+            "es": "Detenido",
+            "zh-Hans": "已停止"
           },
           "publicSymbol": "HMCharacteristicValuePositionStateStopped",
           "colorHex": "#64748B"
@@ -1930,7 +1976,8 @@
             "en": "Stationary",
             "fr": "Immobiles",
             "de": "Stillstehend",
-            "es": "Inmóviles"
+            "es": "Inmóviles",
+            "zh-Hans": "静止"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSlatStateStationary",
           "colorHex": "#64748B"
@@ -1941,7 +1988,8 @@
             "en": "Jammed",
             "fr": "Bloquées",
             "de": "Blockiert",
-            "es": "Atascadas"
+            "es": "Atascadas",
+            "zh-Hans": "卡住"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSlatStateJammed",
           "colorHex": "#EF4444"
@@ -1952,7 +2000,8 @@
             "en": "Oscillating",
             "fr": "En oscillation",
             "de": "Schwingend",
-            "es": "Oscilando"
+            "es": "Oscilando",
+            "zh-Hans": "摆动中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSlatStateOscillating",
           "colorHex": "#06B6D4"
@@ -1999,7 +2048,8 @@
             "en": "Unsecured",
             "fr": "Déverrouillée",
             "de": "Entriegelt",
-            "es": "Desbloqueada"
+            "es": "Desbloqueada",
+            "zh-Hans": "未上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismStateUnsecured",
           "colorHex": "#F59E0B"
@@ -2010,7 +2060,8 @@
             "en": "Secured",
             "fr": "Verrouillée",
             "de": "Verriegelt",
-            "es": "Bloqueada"
+            "es": "Bloqueada",
+            "zh-Hans": "已上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismStateSecured",
           "colorHex": "#22C55E"
@@ -2021,7 +2072,8 @@
             "en": "Jammed",
             "fr": "Bloquée",
             "de": "Blockiert",
-            "es": "Atascada"
+            "es": "Atascada",
+            "zh-Hans": "卡住"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismStateJammed",
           "colorHex": "#EF4444"
@@ -2032,7 +2084,8 @@
             "en": "Unknown",
             "fr": "Inconnue",
             "de": "Unbekannt",
-            "es": "Desconocida"
+            "es": "Desconocida",
+            "zh-Hans": "未知"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismStateUnknown",
           "colorHex": "#64748B"
@@ -2079,7 +2132,8 @@
             "en": "Stay armed",
             "fr": "Armée à domicile",
             "de": "Zuhause scharf",
-            "es": "Armada en casa"
+            "es": "Armada en casa",
+            "zh-Hans": "在家布防"
           },
           "publicSymbol": "HMCharacteristicValueTargetSecuritySystemStateStayArm",
           "colorHex": "#14B8A6"
@@ -2090,7 +2144,8 @@
             "en": "Away armed",
             "fr": "Armée en absence",
             "de": "Abwesend scharf",
-            "es": "Armada en ausencia"
+            "es": "Armada en ausencia",
+            "zh-Hans": "离家布防"
           },
           "publicSymbol": "HMCharacteristicValueTargetSecuritySystemStateAwayArm",
           "colorHex": "#3B82F6"
@@ -2101,7 +2156,8 @@
             "en": "Night armed",
             "fr": "Armée la nuit",
             "de": "Nachts scharf",
-            "es": "Armada de noche"
+            "es": "Armada de noche",
+            "zh-Hans": "夜间布防"
           },
           "publicSymbol": "HMCharacteristicValueTargetSecuritySystemStateNightArm",
           "colorHex": "#8B5CF6"
@@ -2112,7 +2168,8 @@
             "en": "Disarmed",
             "fr": "Désarmée",
             "de": "Unscharf",
-            "es": "Desarmada"
+            "es": "Desarmada",
+            "zh-Hans": "已撤防"
           },
           "publicSymbol": "HMCharacteristicValueTargetSecuritySystemStateDisarm",
           "colorHex": "#64748B"
@@ -2157,7 +2214,8 @@
             "en": "Unsecured",
             "fr": "Déverrouillée",
             "de": "Entriegelt",
-            "es": "Desbloqueada"
+            "es": "Desbloqueada",
+            "zh-Hans": "未上锁"
           },
           "publicSymbol": "HMCharacteristicValueTargetLockMechanismStateUnsecured",
           "colorHex": "#F59E0B"
@@ -2168,7 +2226,8 @@
             "en": "Secured",
             "fr": "Verrouillée",
             "de": "Verriegelt",
-            "es": "Bloqueada"
+            "es": "Bloqueada",
+            "zh-Hans": "已上锁"
           },
           "publicSymbol": "HMCharacteristicValueTargetLockMechanismStateSecured",
           "colorHex": "#22C55E"
@@ -2213,7 +2272,8 @@
             "en": "No alarm",
             "fr": "Aucune alarme",
             "de": "Kein Alarm",
-            "es": "Sin alarma"
+            "es": "Sin alarma",
+            "zh-Hans": "无警报"
           },
           "publicSymbol": "HMCharacteristicValueSecuritySystemAlarmTypeNoAlarm",
           "colorHex": "#64748B"
@@ -2224,7 +2284,8 @@
             "en": "Unknown alarm type",
             "fr": "Type d’alarme inconnu",
             "de": "Unbekannter Alarmtyp",
-            "es": "Tipo de alarma desconocido"
+            "es": "Tipo de alarma desconocido",
+            "zh-Hans": "警报类型未知"
           },
           "publicSymbol": "HMCharacteristicValueSecuritySystemAlarmTypeUnknown",
           "colorHex": "#64748B"
@@ -2269,7 +2330,8 @@
             "en": "Unlocked",
             "fr": "Déverrouillées",
             "de": "Entsperrt",
-            "es": "Desbloqueados"
+            "es": "Desbloqueados",
+            "zh-Hans": "未锁定"
           },
           "publicSymbol": "HMCharacteristicValueLockPhysicalControlsStateNotLocked",
           "colorHex": "#F59E0B"
@@ -2280,7 +2342,8 @@
             "en": "Locked",
             "fr": "Verrouillées",
             "de": "Gesperrt",
-            "es": "Bloqueados"
+            "es": "Bloqueados",
+            "zh-Hans": "已锁定"
           },
           "publicSymbol": "HMCharacteristicValueLockPhysicalControlsStateLocked",
           "colorHex": "#14B8A6"
@@ -2328,7 +2391,8 @@
             "en": "Stay armed",
             "fr": "Armée à domicile",
             "de": "Zuhause scharf",
-            "es": "Armada en casa"
+            "es": "Armada en casa",
+            "zh-Hans": "在家布防"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSecuritySystemStateStayArm",
           "colorHex": "#14B8A6"
@@ -2339,7 +2403,8 @@
             "en": "Away armed",
             "fr": "Armée en absence",
             "de": "Abwesend scharf",
-            "es": "Armada en ausencia"
+            "es": "Armada en ausencia",
+            "zh-Hans": "离家布防"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSecuritySystemStateAwayArm",
           "colorHex": "#3B82F6"
@@ -2350,7 +2415,8 @@
             "en": "Night armed",
             "fr": "Armée la nuit",
             "de": "Nachts scharf",
-            "es": "Armada de noche"
+            "es": "Armada de noche",
+            "zh-Hans": "夜间布防"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSecuritySystemStateNightArm",
           "colorHex": "#8B5CF6"
@@ -2361,7 +2427,8 @@
             "en": "Disarmed",
             "fr": "Désarmée",
             "de": "Unscharf",
-            "es": "Desarmada"
+            "es": "Desarmada",
+            "zh-Hans": "已撤防"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSecuritySystemStateDisarmed",
           "colorHex": "#64748B"
@@ -2372,7 +2439,8 @@
             "en": "Triggered",
             "fr": "Déclenchée",
             "de": "Ausgelöst",
-            "es": "Activada"
+            "es": "Activada",
+            "zh-Hans": "已触发"
           },
           "publicSymbol": "HMCharacteristicValueCurrentSecuritySystemStateTriggered",
           "colorHex": "#EF4444"
@@ -2426,7 +2494,8 @@
             "en": "Secured manually inside",
             "fr": "Verrouillée manuellement de l’intérieur",
             "de": "Innen manuell verriegelt",
-            "es": "Bloqueada manualmente desde dentro"
+            "es": "Bloqueada manualmente desde dentro",
+            "zh-Hans": "从内侧手动上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredUsingPhysicalMovementInterior",
           "colorHex": "#22C55E"
@@ -2437,7 +2506,8 @@
             "en": "Unsecured manually inside",
             "fr": "Déverrouillée manuellement de l’intérieur",
             "de": "Innen manuell entriegelt",
-            "es": "Desbloqueada manualmente desde dentro"
+            "es": "Desbloqueada manualmente desde dentro",
+            "zh-Hans": "从内侧手动解锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionUnsecuredUsingPhysicalMovementInterior",
           "colorHex": "#F59E0B"
@@ -2448,7 +2518,8 @@
             "en": "Secured manually outside",
             "fr": "Verrouillée manuellement de l’extérieur",
             "de": "Außen manuell verriegelt",
-            "es": "Bloqueada manualmente desde fuera"
+            "es": "Bloqueada manualmente desde fuera",
+            "zh-Hans": "从外侧手动上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredUsingPhysicalMovementExterior",
           "colorHex": "#14B8A6"
@@ -2459,7 +2530,8 @@
             "en": "Unsecured manually outside",
             "fr": "Déverrouillée manuellement de l’extérieur",
             "de": "Außen manuell entriegelt",
-            "es": "Desbloqueada manualmente desde fuera"
+            "es": "Desbloqueada manualmente desde fuera",
+            "zh-Hans": "从外侧手动解锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionUnsecuredUsingPhysicalMovementExterior",
           "colorHex": "#F97316"
@@ -2470,7 +2542,8 @@
             "en": "Secured with keypad",
             "fr": "Verrouillée par clavier",
             "de": "Per Tastenfeld verriegelt",
-            "es": "Bloqueada con teclado"
+            "es": "Bloqueada con teclado",
+            "zh-Hans": "通过键盘上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredWithKeypad",
           "colorHex": "#22C55E"
@@ -2481,7 +2554,8 @@
             "en": "Unsecured with keypad",
             "fr": "Déverrouillée par clavier",
             "de": "Per Tastenfeld entriegelt",
-            "es": "Desbloqueada con teclado"
+            "es": "Desbloqueada con teclado",
+            "zh-Hans": "通过键盘解锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionUnsecuredWithKeypad",
           "colorHex": "#F59E0B"
@@ -2492,7 +2566,8 @@
             "en": "Secured remotely",
             "fr": "Verrouillée à distance",
             "de": "Aus der Ferne verriegelt",
-            "es": "Bloqueada a distancia"
+            "es": "Bloqueada a distancia",
+            "zh-Hans": "远程上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredRemotely",
           "colorHex": "#3B82F6"
@@ -2503,7 +2578,8 @@
             "en": "Unsecured remotely",
             "fr": "Déverrouillée à distance",
             "de": "Aus der Ferne entriegelt",
-            "es": "Desbloqueada a distancia"
+            "es": "Desbloqueada a distancia",
+            "zh-Hans": "远程解锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionUnsecuredRemotely",
           "colorHex": "#F97316"
@@ -2514,7 +2590,8 @@
             "en": "Secured after timeout",
             "fr": "Verrouillée après délai",
             "de": "Nach Zeitablauf verriegelt",
-            "es": "Bloqueada tras el plazo"
+            "es": "Bloqueada tras el plazo",
+            "zh-Hans": "超时后上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredWithAutomaticSecureTimeout",
           "colorHex": "#8B5CF6"
@@ -2525,7 +2602,8 @@
             "en": "Secured manually",
             "fr": "Verrouillée manuellement",
             "de": "Manuell verriegelt",
-            "es": "Bloqueada manualmente"
+            "es": "Bloqueada manualmente",
+            "zh-Hans": "手动上锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionSecuredUsingPhysicalMovement",
           "colorHex": "#14B8A6"
@@ -2536,7 +2614,8 @@
             "en": "Unsecured manually",
             "fr": "Déverrouillée manuellement",
             "de": "Manuell entriegelt",
-            "es": "Desbloqueada manualmente"
+            "es": "Desbloqueada manualmente",
+            "zh-Hans": "手动解锁"
           },
           "publicSymbol": "HMCharacteristicValueLockMechanismLastKnownActionUnsecuredUsingPhysicalMovement",
           "colorHex": "#F59E0B"
@@ -2782,7 +2861,8 @@
             "en": "Off",
             "fr": "À l’arrêt",
             "de": "Aus",
-            "es": "Apagado"
+            "es": "Apagado",
+            "zh-Hans": "关闭"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeatingCoolingOff",
           "colorHex": "#64748B"
@@ -2793,7 +2873,8 @@
             "en": "Heating",
             "fr": "Chauffage",
             "de": "Heizen",
-            "es": "Calentando"
+            "es": "Calentando",
+            "zh-Hans": "制热中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeatingCoolingHeat",
           "colorHex": "#F97316"
@@ -2804,7 +2885,8 @@
             "en": "Cooling",
             "fr": "Refroidissement",
             "de": "Kühlen",
-            "es": "Enfriando"
+            "es": "Enfriando",
+            "zh-Hans": "制冷中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeatingCoolingCool",
           "colorHex": "#3B82F6"
@@ -2850,7 +2932,8 @@
             "en": "Automatic",
             "fr": "Automatique",
             "de": "Automatisch",
-            "es": "Automático"
+            "es": "Automático",
+            "zh-Hans": "自动"
           },
           "publicSymbol": "HMCharacteristicValueTargetHeaterCoolerStateAutomatic",
           "colorHex": "#14B8A6"
@@ -2861,7 +2944,8 @@
             "en": "Heat",
             "fr": "Chauffage",
             "de": "Heizen",
-            "es": "Calefacción"
+            "es": "Calefacción",
+            "zh-Hans": "制热"
           },
           "publicSymbol": "HMCharacteristicValueTargetHeaterCoolerStateHeat",
           "colorHex": "#F97316"
@@ -2872,7 +2956,8 @@
             "en": "Cool",
             "fr": "Refroidissement",
             "de": "Kühlen",
-            "es": "Refrigeración"
+            "es": "Refrigeración",
+            "zh-Hans": "制冷"
           },
           "publicSymbol": "HMCharacteristicValueTargetHeaterCoolerStateCool",
           "colorHex": "#3B82F6"
@@ -2918,7 +3003,8 @@
             "en": "Automatic",
             "fr": "Automatique",
             "de": "Automatisch",
-            "es": "Automático"
+            "es": "Automático",
+            "zh-Hans": "自动"
           },
           "publicSymbol": "HMCharacteristicValueTargetHumidifierDehumidifierStateAutomatic",
           "colorHex": "#14B8A6"
@@ -2929,7 +3015,8 @@
             "en": "Humidify",
             "fr": "Humidification",
             "de": "Befeuchten",
-            "es": "Humidificar"
+            "es": "Humidificar",
+            "zh-Hans": "加湿"
           },
           "publicSymbol": "HMCharacteristicValueTargetHumidifierDehumidifierStateHumidify",
           "colorHex": "#3B82F6"
@@ -2940,7 +3027,8 @@
             "en": "Dehumidify",
             "fr": "Déshumidification",
             "de": "Entfeuchten",
-            "es": "Deshumidificar"
+            "es": "Deshumidificar",
+            "zh-Hans": "除湿"
           },
           "publicSymbol": "HMCharacteristicValueTargetHumidifierDehumidifierStateDehumidify",
           "colorHex": "#F59E0B"
@@ -2987,7 +3075,8 @@
             "en": "Off",
             "fr": "Arrêt",
             "de": "Aus",
-            "es": "Apagado"
+            "es": "Apagado",
+            "zh-Hans": "关闭"
           },
           "publicSymbol": "HMCharacteristicValueHeatingCoolingOff",
           "colorHex": "#64748B"
@@ -2998,7 +3087,8 @@
             "en": "Heat",
             "fr": "Chauffage",
             "de": "Heizen",
-            "es": "Calefacción"
+            "es": "Calefacción",
+            "zh-Hans": "制热"
           },
           "publicSymbol": "HMCharacteristicValueHeatingCoolingHeat",
           "colorHex": "#F97316"
@@ -3009,7 +3099,8 @@
             "en": "Cool",
             "fr": "Refroidissement",
             "de": "Kühlen",
-            "es": "Refrigeración"
+            "es": "Refrigeración",
+            "zh-Hans": "制冷"
           },
           "publicSymbol": "HMCharacteristicValueHeatingCoolingCool",
           "colorHex": "#3B82F6"
@@ -3020,7 +3111,8 @@
             "en": "Automatic",
             "fr": "Automatique",
             "de": "Automatisch",
-            "es": "Automático"
+            "es": "Automático",
+            "zh-Hans": "自动"
           },
           "publicSymbol": "HMCharacteristicValueHeatingCoolingAuto",
           "colorHex": "#14B8A6"
@@ -3067,7 +3159,8 @@
             "en": "Inactive",
             "fr": "Inactif",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未启用"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeaterCoolerStateInactive",
           "colorHex": "#64748B"
@@ -3078,7 +3171,8 @@
             "en": "Idle",
             "fr": "En attente",
             "de": "Bereit",
-            "es": "En espera"
+            "es": "En espera",
+            "zh-Hans": "待机"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeaterCoolerStateIdle",
           "colorHex": "#94A3B8"
@@ -3089,7 +3183,8 @@
             "en": "Heating",
             "fr": "En chauffage",
             "de": "Heizt",
-            "es": "Calentando"
+            "es": "Calentando",
+            "zh-Hans": "制热中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeaterCoolerStateHeating",
           "colorHex": "#F97316"
@@ -3100,7 +3195,8 @@
             "en": "Cooling",
             "fr": "En refroidissement",
             "de": "Kühlt",
-            "es": "Enfriando"
+            "es": "Enfriando",
+            "zh-Hans": "制冷中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHeaterCoolerStateCooling",
           "colorHex": "#3B82F6"
@@ -3147,7 +3243,8 @@
             "en": "Inactive",
             "fr": "Inactif",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未启用"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHumidifierDehumidifierStateInactive",
           "colorHex": "#64748B"
@@ -3158,7 +3255,8 @@
             "en": "Idle",
             "fr": "En attente",
             "de": "Bereit",
-            "es": "En espera"
+            "es": "En espera",
+            "zh-Hans": "待机"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHumidifierDehumidifierStateIdle",
           "colorHex": "#94A3B8"
@@ -3169,7 +3267,8 @@
             "en": "Humidifying",
             "fr": "En humidification",
             "de": "Befeuchtet",
-            "es": "Humidificando"
+            "es": "Humidificando",
+            "zh-Hans": "加湿中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHumidifierDehumidifierStateHumidifying",
           "colorHex": "#3B82F6"
@@ -3180,7 +3279,8 @@
             "en": "Dehumidifying",
             "fr": "En déshumidification",
             "de": "Entfeuchtet",
-            "es": "Deshumidificando"
+            "es": "Deshumidificando",
+            "zh-Hans": "除湿中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentHumidifierDehumidifierStateDehumidifying",
           "colorHex": "#F59E0B"
@@ -3284,7 +3384,8 @@
             "en": "Inactive",
             "fr": "Inactif",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未启用"
           },
           "publicSymbol": "HMCharacteristicValueCurrentFanStateInactive",
           "colorHex": "#64748B"
@@ -3295,7 +3396,8 @@
             "en": "Idle",
             "fr": "En attente",
             "de": "Bereit",
-            "es": "En espera"
+            "es": "En espera",
+            "zh-Hans": "待机"
           },
           "publicSymbol": "HMCharacteristicValueCurrentFanStateIdle",
           "colorHex": "#94A3B8"
@@ -3306,7 +3408,8 @@
             "en": "Active",
             "fr": "En fonctionnement",
             "de": "Aktiv",
-            "es": "En funcionamiento"
+            "es": "En funcionamiento",
+            "zh-Hans": "运行中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentFanStateActive",
           "colorHex": "#14B8A6"
@@ -3352,7 +3455,8 @@
             "en": "Inactive",
             "fr": "Inactif",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未启用"
           },
           "publicSymbol": "HMCharacteristicValueCurrentAirPurifierStateInactive",
           "colorHex": "#64748B"
@@ -3363,7 +3467,8 @@
             "en": "Idle",
             "fr": "En attente",
             "de": "Bereit",
-            "es": "En espera"
+            "es": "En espera",
+            "zh-Hans": "待机"
           },
           "publicSymbol": "HMCharacteristicValueCurrentAirPurifierStateIdle",
           "colorHex": "#94A3B8"
@@ -3374,7 +3479,8 @@
             "en": "Active",
             "fr": "En fonctionnement",
             "de": "Aktiv",
-            "es": "En funcionamiento"
+            "es": "En funcionamiento",
+            "zh-Hans": "运行中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentAirPurifierStateActive",
           "colorHex": "#14B8A6"
@@ -3419,7 +3525,8 @@
             "en": "Clockwise",
             "fr": "Horaire",
             "de": "Im Uhrzeigersinn",
-            "es": "Horario"
+            "es": "Horario",
+            "zh-Hans": "顺时针"
           },
           "publicSymbol": "HMCharacteristicValueRotationDirectionClockwise",
           "colorHex": "#3B82F6"
@@ -3430,7 +3537,8 @@
             "en": "Counterclockwise",
             "fr": "Antihoraire",
             "de": "Gegen den Uhrzeigersinn",
-            "es": "Antihorario"
+            "es": "Antihorario",
+            "zh-Hans": "逆时针"
           },
           "publicSymbol": "HMCharacteristicValueRotationDirectionCounterClockwise",
           "colorHex": "#8B5CF6"
@@ -3475,7 +3583,8 @@
             "en": "Manual",
             "fr": "Manuel",
             "de": "Manuell",
-            "es": "Manual"
+            "es": "Manual",
+            "zh-Hans": "手动"
           },
           "publicSymbol": "HMCharacteristicValueTargetFanStateManual",
           "colorHex": "#3B82F6"
@@ -3486,7 +3595,8 @@
             "en": "Automatic",
             "fr": "Automatique",
             "de": "Automatisch",
-            "es": "Automático"
+            "es": "Automático",
+            "zh-Hans": "自动"
           },
           "publicSymbol": "HMCharacteristicValueTargetFanStateAutomatic",
           "colorHex": "#14B8A6"
@@ -3531,7 +3641,8 @@
             "en": "Manual",
             "fr": "Manuel",
             "de": "Manuell",
-            "es": "Manual"
+            "es": "Manual",
+            "zh-Hans": "手动"
           },
           "publicSymbol": "HMCharacteristicValueTargetAirPurifierStateManual",
           "colorHex": "#3B82F6"
@@ -3542,7 +3653,8 @@
             "en": "Automatic",
             "fr": "Automatique",
             "de": "Automatisch",
-            "es": "Automático"
+            "es": "Automático",
+            "zh-Hans": "自动"
           },
           "publicSymbol": "HMCharacteristicValueTargetAirPurifierStateAutomatic",
           "colorHex": "#14B8A6"
@@ -3587,7 +3699,8 @@
             "en": "Disabled",
             "fr": "Désactivée",
             "de": "Deaktiviert",
-            "es": "Desactivada"
+            "es": "Desactivada",
+            "zh-Hans": "已停用"
           },
           "publicSymbol": "HMCharacteristicValueSwingModeDisabled",
           "colorHex": "#64748B"
@@ -3598,7 +3711,8 @@
             "en": "Enabled",
             "fr": "Activée",
             "de": "Aktiviert",
-            "es": "Activada"
+            "es": "Activada",
+            "zh-Hans": "已启用"
           },
           "publicSymbol": "HMCharacteristicValueSwingModeEnabled",
           "colorHex": "#06B6D4"
@@ -3643,7 +3757,8 @@
             "en": "Not needed",
             "fr": "Non nécessaire",
             "de": "Nicht erforderlich",
-            "es": "No necesario"
+            "es": "No necesario",
+            "zh-Hans": "无需更换"
           },
           "publicSymbol": "HMCharacteristicValueFilterChangeNotNeeded",
           "colorHex": "#14B8A6"
@@ -3654,7 +3769,8 @@
             "en": "Needed",
             "fr": "Nécessaire",
             "de": "Erforderlich",
-            "es": "Necesario"
+            "es": "Necesario",
+            "zh-Hans": "需要更换"
           },
           "publicSymbol": "HMCharacteristicValueFilterChangeNeeded",
           "colorHex": "#F59E0B"
@@ -3788,7 +3904,8 @@
             "en": "Generic valve",
             "fr": "Vanne générique",
             "de": "Allgemeines Ventil",
-            "es": "Válvula genérica"
+            "es": "Válvula genérica",
+            "zh-Hans": "通用阀门"
           },
           "publicSymbol": "HMCharacteristicValueValveTypeGenericValve",
           "colorHex": "#64748B"
@@ -3799,7 +3916,8 @@
             "en": "Irrigation",
             "fr": "Arrosage",
             "de": "Bewässerung",
-            "es": "Riego"
+            "es": "Riego",
+            "zh-Hans": "灌溉装置"
           },
           "publicSymbol": "HMCharacteristicValueValveTypeIrrigation",
           "colorHex": "#22C55E"
@@ -3810,7 +3928,8 @@
             "en": "Shower head",
             "fr": "Pommeau de douche",
             "de": "Duschkopf",
-            "es": "Cabezal de ducha"
+            "es": "Cabezal de ducha",
+            "zh-Hans": "淋浴喷头"
           },
           "publicSymbol": "HMCharacteristicValueValveTypeShowerHead",
           "colorHex": "#06B6D4"
@@ -3821,7 +3940,8 @@
             "en": "Water faucet",
             "fr": "Robinet",
             "de": "Wasserhahn",
-            "es": "Grifo"
+            "es": "Grifo",
+            "zh-Hans": "水龙头"
           },
           "publicSymbol": "HMCharacteristicValueValveTypeWaterFaucet",
           "colorHex": "#3B82F6"
@@ -3867,7 +3987,8 @@
             "en": "Not scheduled",
             "fr": "Non programmé",
             "de": "Nicht geplant",
-            "es": "Sin programar"
+            "es": "Sin programar",
+            "zh-Hans": "未计划"
           },
           "publicSymbol": "HMCharacteristicValueProgramModeNotScheduled",
           "colorHex": "#64748B"
@@ -3878,7 +3999,8 @@
             "en": "Scheduled",
             "fr": "Programmé",
             "de": "Geplant",
-            "es": "Programado"
+            "es": "Programado",
+            "zh-Hans": "已计划"
           },
           "publicSymbol": "HMCharacteristicValueProgramModeScheduled",
           "colorHex": "#3B82F6"
@@ -3889,7 +4011,8 @@
             "en": "Schedule overridden manually",
             "fr": "Programme remplacé manuellement",
             "de": "Zeitplan manuell übersteuert",
-            "es": "Programa anulado manualmente"
+            "es": "Programa anulado manualmente",
+            "zh-Hans": "已手动覆盖计划"
           },
           "publicSymbol": "HMCharacteristicValueProgramModeScheduleOverriddenToManual",
           "colorHex": "#F59E0B"
@@ -3964,7 +4087,8 @@
             "en": "Normal",
             "fr": "Normale",
             "de": "Normal",
-            "es": "Normal"
+            "es": "Normal",
+            "zh-Hans": "正常"
           },
           "publicSymbol": "HMCharacteristicValueBatteryStatusNormal",
           "colorHex": "#22C55E"
@@ -3975,7 +4099,8 @@
             "en": "Low",
             "fr": "Faible",
             "de": "Schwach",
-            "es": "Baja"
+            "es": "Baja",
+            "zh-Hans": "低电量"
           },
           "publicSymbol": "HMCharacteristicValueBatteryStatusLow",
           "colorHex": "#F59E0B"
@@ -4021,7 +4146,8 @@
             "en": "Not charging",
             "fr": "Pas en charge",
             "de": "Lädt nicht",
-            "es": "Sin cargar"
+            "es": "Sin cargar",
+            "zh-Hans": "未充电"
           },
           "publicSymbol": "HMCharacteristicValueChargingStateNone",
           "colorHex": "#64748B"
@@ -4032,7 +4158,8 @@
             "en": "Charging",
             "fr": "En charge",
             "de": "Wird geladen",
-            "es": "Cargando"
+            "es": "Cargando",
+            "zh-Hans": "充电中"
           },
           "publicSymbol": "HMCharacteristicValueChargingStateInProgress",
           "colorHex": "#22C55E"
@@ -4043,7 +4170,8 @@
             "en": "Not chargeable",
             "fr": "Non rechargeable",
             "de": "Nicht aufladbar",
-            "es": "No recargable"
+            "es": "No recargable",
+            "zh-Hans": "不可充电"
           },
           "publicSymbol": "HMCharacteristicValueChargingStateNotChargeable",
           "colorHex": "#8B5CF6"
@@ -4088,7 +4216,8 @@
             "en": "Inactive",
             "fr": "Inactif",
             "de": "Inaktiv",
-            "es": "Inactivo"
+            "es": "Inactivo",
+            "zh-Hans": "未运行"
           },
           "colorHex": "#64748B"
         },
@@ -4098,7 +4227,8 @@
             "en": "Active",
             "fr": "Actif",
             "de": "Aktiv",
-            "es": "Activo"
+            "es": "Activo",
+            "zh-Hans": "运行中"
           },
           "colorHex": "#22C55E"
         }
@@ -4141,7 +4271,8 @@
             "en": "No fault",
             "fr": "Aucun défaut",
             "de": "Kein Fehler",
-            "es": "Sin fallo"
+            "es": "Sin fallo",
+            "zh-Hans": "无故障"
           },
           "publicSymbol": "HMCharacteristicValueStatusFaultNoFault",
           "colorHex": "#64748B"
@@ -4152,7 +4283,8 @@
             "en": "General fault",
             "fr": "Défaut général",
             "de": "Allgemeiner Fehler",
-            "es": "Fallo general"
+            "es": "Fallo general",
+            "zh-Hans": "一般故障"
           },
           "publicSymbol": "HMCharacteristicValueStatusFaultGeneralFault",
           "colorHex": "#EF4444"
@@ -4197,7 +4329,8 @@
             "en": "Not jammed",
             "fr": "Non bloqué",
             "de": "Nicht blockiert",
-            "es": "Sin atasco"
+            "es": "Sin atasco",
+            "zh-Hans": "未卡住"
           },
           "publicSymbol": "HMCharacteristicValueJammedStatusNone",
           "colorHex": "#64748B"
@@ -4208,7 +4341,8 @@
             "en": "Jammed",
             "fr": "Bloqué",
             "de": "Blockiert",
-            "es": "Atascado"
+            "es": "Atascado",
+            "zh-Hans": "卡住"
           },
           "publicSymbol": "HMCharacteristicValueJammedStatusJammed",
           "colorHex": "#EF4444"
@@ -4253,7 +4387,8 @@
             "en": "Not tampered",
             "fr": "Aucun sabotage",
             "de": "Nicht manipuliert",
-            "es": "Sin manipulación"
+            "es": "Sin manipulación",
+            "zh-Hans": "未检测到拆动"
           },
           "publicSymbol": "HMCharacteristicValueTamperedStatusNone",
           "colorHex": "#64748B"
@@ -4264,7 +4399,8 @@
             "en": "Tampered",
             "fr": "Sabotage détecté",
             "de": "Manipuliert",
-            "es": "Manipulación detectada"
+            "es": "Manipulación detectada",
+            "zh-Hans": "检测到拆动"
           },
           "publicSymbol": "HMCharacteristicValueTamperedStatusTampered",
           "colorHex": "#EF4444"
@@ -4310,7 +4446,8 @@
             "en": "Single press",
             "fr": "Appui simple",
             "de": "Einfachdruck",
-            "es": "Pulsación simple"
+            "es": "Pulsación simple",
+            "zh-Hans": "单击"
           },
           "publicSymbol": "HMCharacteristicValueInputEventSinglePress",
           "colorHex": "#3B82F6"
@@ -4321,7 +4458,8 @@
             "en": "Double press",
             "fr": "Double appui",
             "de": "Doppeldruck",
-            "es": "Pulsación doble"
+            "es": "Pulsación doble",
+            "zh-Hans": "双击"
           },
           "publicSymbol": "HMCharacteristicValueInputEventDoublePress",
           "colorHex": "#8B5CF6"
@@ -4332,7 +4470,8 @@
             "en": "Long press",
             "fr": "Appui long",
             "de": "Langer Druck",
-            "es": "Pulsación larga"
+            "es": "Pulsación larga",
+            "zh-Hans": "长按"
           },
           "publicSymbol": "HMCharacteristicValueInputEventLongPress",
           "colorHex": "#EC4899"
@@ -4406,7 +4545,8 @@
             "en": "Unmuted",
             "fr": "Son actif",
             "de": "Ton an",
-            "es": "Sonido activo"
+            "es": "Sonido activo",
+            "zh-Hans": "未静音"
           },
           "colorHex": "#14B8A6"
         },
@@ -4416,7 +4556,8 @@
             "en": "Muted",
             "fr": "Son coupé",
             "de": "Stumm",
-            "es": "Silenciado"
+            "es": "Silenciado",
+            "zh-Hans": "已静音"
           },
           "colorHex": "#F59E0B"
         }
@@ -4459,7 +4600,8 @@
             "en": "Disabled",
             "fr": "Désactivée",
             "de": "Deaktiviert",
-            "es": "Desactivada"
+            "es": "Desactivada",
+            "zh-Hans": "已停用"
           },
           "colorHex": "#64748B"
         },
@@ -4469,7 +4611,8 @@
             "en": "Enabled",
             "fr": "Activée",
             "de": "Aktiviert",
-            "es": "Activada"
+            "es": "Activada",
+            "zh-Hans": "已启用"
           },
           "colorHex": "#8B5CF6"
         }
@@ -4512,7 +4655,8 @@
             "en": "Not mirrored",
             "fr": "Non inversée",
             "de": "Nicht gespiegelt",
-            "es": "Sin reflejo"
+            "es": "Sin reflejo",
+            "zh-Hans": "未镜像"
           },
           "colorHex": "#64748B"
         },
@@ -4522,7 +4666,8 @@
             "en": "Mirrored",
             "fr": "Inversée en miroir",
             "de": "Gespiegelt",
-            "es": "Reflejada"
+            "es": "Reflejada",
+            "zh-Hans": "已镜像"
           },
           "colorHex": "#3B82F6"
         }
@@ -4657,7 +4802,8 @@
             "en": "Playing",
             "fr": "En lecture",
             "de": "Wiedergabe",
-            "es": "Reproduciendo"
+            "es": "Reproduciendo",
+            "zh-Hans": "播放中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStatePlaying",
           "colorHex": "#22C55E"
@@ -4668,7 +4814,8 @@
             "en": "Paused",
             "fr": "En pause",
             "de": "Pausiert",
-            "es": "En pausa"
+            "es": "En pausa",
+            "zh-Hans": "已暂停"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStatePaused",
           "colorHex": "#F59E0B"
@@ -4679,7 +4826,8 @@
             "en": "Stopped",
             "fr": "Arrêté",
             "de": "Gestoppt",
-            "es": "Detenido"
+            "es": "Detenido",
+            "zh-Hans": "已停止"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStateStopped",
           "colorHex": "#64748B"
@@ -4690,7 +4838,8 @@
             "en": "Unknown",
             "fr": "Inconnu",
             "de": "Unbekannt",
-            "es": "Desconocido"
+            "es": "Desconocido",
+            "zh-Hans": "未知"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStateUnknown",
           "colorHex": "#64748B"
@@ -4701,7 +4850,8 @@
             "en": "Loading",
             "fr": "Chargement",
             "de": "Lädt",
-            "es": "Cargando"
+            "es": "Cargando",
+            "zh-Hans": "加载中"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStateLoading",
           "colorHex": "#3B82F6"
@@ -4712,7 +4862,8 @@
             "en": "Interrupted",
             "fr": "Interrompu",
             "de": "Unterbrochen",
-            "es": "Interrumpido"
+            "es": "Interrumpido",
+            "zh-Hans": "已中断"
           },
           "publicSymbol": "HMCharacteristicValueCurrentMediaStateInterrupted",
           "colorHex": "#F97316"
@@ -4758,7 +4909,8 @@
             "en": "Play",
             "fr": "Lecture",
             "de": "Wiedergeben",
-            "es": "Reproducir"
+            "es": "Reproducir",
+            "zh-Hans": "播放"
           },
           "publicSymbol": "HMCharacteristicValueTargetMediaStatePlay",
           "colorHex": "#22C55E"
@@ -4769,7 +4921,8 @@
             "en": "Pause",
             "fr": "Pause",
             "de": "Pausieren",
-            "es": "Pausar"
+            "es": "Pausar",
+            "zh-Hans": "暂停"
           },
           "publicSymbol": "HMCharacteristicValueTargetMediaStatePause",
           "colorHex": "#F59E0B"
@@ -4780,7 +4933,8 @@
             "en": "Stop",
             "fr": "Arrêt",
             "de": "Stoppen",
-            "es": "Detener"
+            "es": "Detener",
+            "zh-Hans": "停止"
           },
           "publicSymbol": "HMCharacteristicValueTargetMediaStateStop",
           "colorHex": "#64748B"
@@ -4826,7 +4980,8 @@
             "en": "Unknown",
             "fr": "Inconnu",
             "de": "Unbekannt",
-            "es": "Desconocido"
+            "es": "Desconocido",
+            "zh-Hans": "未知"
           },
           "publicSymbol": "HMCharacteristicValueWiFiSatelliteStatusUnknown",
           "colorHex": "#64748B"
@@ -4837,7 +4992,8 @@
             "en": "Connected",
             "fr": "Connecté",
             "de": "Verbunden",
-            "es": "Conectado"
+            "es": "Conectado",
+            "zh-Hans": "已连接"
           },
           "publicSymbol": "HMCharacteristicValueWiFiSatelliteStatusConnected",
           "colorHex": "#22C55E"
@@ -4848,7 +5004,8 @@
             "en": "Not connected",
             "fr": "Non connecté",
             "de": "Nicht verbunden",
-            "es": "No conectado"
+            "es": "No conectado",
+            "zh-Hans": "未连接"
           },
           "publicSymbol": "HMCharacteristicValueWiFiSatelliteStatusNotConnected",
           "colorHex": "#F97316"
@@ -4895,7 +5052,8 @@
             "en": "Shown",
             "fr": "Visible",
             "de": "Angezeigt",
-            "es": "Visible"
+            "es": "Visible",
+            "zh-Hans": "已显示"
           },
           "publicSymbol": "HMCharacteristicValueCurrentVisibilityStateShown",
           "colorHex": "#3B82F6"
@@ -4906,7 +5064,8 @@
             "en": "Hidden",
             "fr": "Masqué",
             "de": "Ausgeblendet",
-            "es": "Oculto"
+            "es": "Oculto",
+            "zh-Hans": "已隐藏"
           },
           "publicSymbol": "HMCharacteristicValueCurrentVisibilityStateHidden",
           "colorHex": "#64748B"
@@ -4917,7 +5076,8 @@
             "en": "Connected",
             "fr": "Connecté",
             "de": "Verbunden",
-            "es": "Conectado"
+            "es": "Conectado",
+            "zh-Hans": "已连接"
           },
           "publicSymbol": "HMCharacteristicValueCurrentVisibilityStateConnected",
           "colorHex": "#14B8A6"
@@ -4928,7 +5088,8 @@
             "en": "Always shown",
             "fr": "Toujours visible",
             "de": "Immer angezeigt",
-            "es": "Siempre visible"
+            "es": "Siempre visible",
+            "zh-Hans": "始终显示"
           },
           "publicSymbol": "HMCharacteristicValueCurrentVisibilityStateAlwaysShown",
           "colorHex": "#8B5CF6"
@@ -4973,7 +5134,8 @@
             "en": "Show",
             "fr": "Afficher",
             "de": "Anzeigen",
-            "es": "Mostrar"
+            "es": "Mostrar",
+            "zh-Hans": "显示"
           },
           "publicSymbol": "HMCharacteristicValueTargetVisibilityStateShow",
           "colorHex": "#3B82F6"
@@ -4984,7 +5146,8 @@
             "en": "Hide",
             "fr": "Masquer",
             "de": "Ausblenden",
-            "es": "Ocultar"
+            "es": "Ocultar",
+            "zh-Hans": "隐藏"
           },
           "publicSymbol": "HMCharacteristicValueTargetVisibilityStateHide",
           "colorHex": "#64748B"
@@ -5029,7 +5192,8 @@
             "en": "Ready",
             "fr": "Prêt",
             "de": "Bereit",
-            "es": "Preparado"
+            "es": "Preparado",
+            "zh-Hans": "已就绪"
           },
           "publicSymbol": "HMCharacteristicValueRouterStatusReady",
           "colorHex": "#22C55E"
@@ -5040,7 +5204,8 @@
             "en": "Not ready",
             "fr": "Non prêt",
             "de": "Nicht bereit",
-            "es": "No preparado"
+            "es": "No preparado",
+            "zh-Hans": "未就绪"
           },
           "publicSymbol": "HMCharacteristicValueRouterStatusNotReady",
           "colorHex": "#F97316"
@@ -5085,7 +5250,8 @@
             "en": "Disabled",
             "fr": "Désactivés",
             "de": "Deaktiviert",
-            "es": "Desactivados"
+            "es": "Desactivados",
+            "zh-Hans": "已停用"
           },
           "publicSymbol": "HMCharacteristicValueClosedCaptionsDisabled",
           "colorHex": "#64748B"
@@ -5096,7 +5262,8 @@
             "en": "Enabled",
             "fr": "Activés",
             "de": "Aktiviert",
-            "es": "Activados"
+            "es": "Activados",
+            "zh-Hans": "已启用"
           },
           "publicSymbol": "HMCharacteristicValueClosedCaptionsEnabled",
           "colorHex": "#14B8A6"
@@ -5153,7 +5320,8 @@
             "en": "Standard",
             "fr": "Standard",
             "de": "Standard",
-            "es": "Estándar"
+            "es": "Estándar",
+            "zh-Hans": "标准"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeStandard",
           "colorHex": "#3B82F6"
@@ -5164,7 +5332,8 @@
             "en": "Movie",
             "fr": "Cinéma",
             "de": "Film",
-            "es": "Cine"
+            "es": "Cine",
+            "zh-Hans": "电影"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeMovie",
           "colorHex": "#8B5CF6"
@@ -5175,7 +5344,8 @@
             "en": "Sport",
             "fr": "Sport",
             "de": "Sport",
-            "es": "Deporte"
+            "es": "Deporte",
+            "zh-Hans": "体育"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeSport",
           "colorHex": "#22C55E"
@@ -5186,7 +5356,8 @@
             "en": "Game",
             "fr": "Jeu",
             "de": "Spiel",
-            "es": "Juego"
+            "es": "Juego",
+            "zh-Hans": "游戏"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeGame",
           "colorHex": "#EC4899"
@@ -5197,7 +5368,8 @@
             "en": "Photo",
             "fr": "Photo",
             "de": "Foto",
-            "es": "Foto"
+            "es": "Foto",
+            "zh-Hans": "照片"
           },
           "publicSymbol": "HMCharacteristicValuePictureModePhoto",
           "colorHex": "#F59E0B"
@@ -5208,7 +5380,8 @@
             "en": "Vivid",
             "fr": "Vif",
             "de": "Lebhaft",
-            "es": "Vívido"
+            "es": "Vívido",
+            "zh-Hans": "鲜艳"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeVivid",
           "colorHex": "#D946EF"
@@ -5219,7 +5392,8 @@
             "en": "Dark",
             "fr": "Sombre",
             "de": "Dunkel",
-            "es": "Oscuro"
+            "es": "Oscuro",
+            "zh-Hans": "暗"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeDark",
           "colorHex": "#475569"
@@ -5230,7 +5404,8 @@
             "en": "Bright",
             "fr": "Clair",
             "de": "Hell",
-            "es": "Claro"
+            "es": "Claro",
+            "zh-Hans": "亮"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeBright",
           "colorHex": "#FBBF24"
@@ -5241,7 +5416,8 @@
             "en": "Computer",
             "fr": "Ordinateur",
             "de": "Computer",
-            "es": "Ordenador"
+            "es": "Ordenador",
+            "zh-Hans": "电脑"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeComputer",
           "colorHex": "#06B6D4"
@@ -5252,7 +5428,8 @@
             "en": "Night",
             "fr": "Nuit",
             "de": "Nacht",
-            "es": "Noche"
+            "es": "Noche",
+            "zh-Hans": "夜间"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeNight",
           "colorHex": "#4338CA"
@@ -5263,7 +5440,8 @@
             "en": "Calibrated",
             "fr": "Calibré",
             "de": "Kalibriert",
-            "es": "Calibrado"
+            "es": "Calibrado",
+            "zh-Hans": "已校准"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeCalibrated",
           "colorHex": "#14B8A6"
@@ -5274,7 +5452,8 @@
             "en": "Custom 1",
             "fr": "Personnalisé 1",
             "de": "Benutzerdefiniert 1",
-            "es": "Personalizado 1"
+            "es": "Personalizado 1",
+            "zh-Hans": "自定义 1"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeCustom1",
           "colorHex": "#818CF8"
@@ -5285,7 +5464,8 @@
             "en": "Custom 2",
             "fr": "Personnalisé 2",
             "de": "Benutzerdefiniert 2",
-            "es": "Personalizado 2"
+            "es": "Personalizado 2",
+            "zh-Hans": "自定义 2"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeCustom2",
           "colorHex": "#FB923C"
@@ -5296,7 +5476,8 @@
             "en": "Custom 3",
             "fr": "Personnalisé 3",
             "de": "Benutzerdefiniert 3",
-            "es": "Personalizado 3"
+            "es": "Personalizado 3",
+            "zh-Hans": "自定义 3"
           },
           "publicSymbol": "HMCharacteristicValuePictureModeCustom3",
           "colorHex": "#A3E635"

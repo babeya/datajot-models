@@ -1,0 +1,10 @@
+{
+  "name": "目标播放状态",
+  "description": "HomeKit 状态，无物理单位。0 = 播放；1 = 暂停；2 = 停止。",
+  "seo": {
+    "keywords": [
+      "目标播放状态",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "距离（公制）",
+  "description": "从毫米到千米的公制距离单位。",
+  "seo": {
+    "keywords": [
+      "距离",
+      "公制",
+      "米",
+      "千米"
+    ]
+  },
+  "subUnits": {
+    "mm": {
+      "abbreviation": "mm",
+      "title": "毫米"
+    },
+    "cm": {
+      "abbreviation": "cm",
+      "title": "厘米"
+    },
+    "m": {
+      "abbreviation": "m",
+      "title": "米"
+    },
+    "km": {
+      "abbreviation": "km",
+      "title": "千米"
+    }
+  }
+}

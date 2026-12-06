@@ -1,0 +1,13 @@
+{
+  "title": "百分比",
+  "description": "以百分比表示数值。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "percent": {
+      "abbreviation": "%",
+      "title": "百分比"
+    }
+  }
+}

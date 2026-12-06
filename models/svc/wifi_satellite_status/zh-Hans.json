@@ -1,0 +1,21 @@
+{
+  "label": "Wi-Fi 子节点状态",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "未知"
+    },
+    "2": {
+      "label": "已连接"
+    },
+    "3": {
+      "label": "未连接"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Wi-Fi 子节点状态",
+      "HomeKit"
+    ]
+  }
+}

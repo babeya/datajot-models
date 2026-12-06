@@ -1,0 +1,10 @@
+{
+  "name": "风扇目标模式",
+  "description": "HomeKit 状态，无物理单位。0 = 手动；1 = 自动。",
+  "seo": {
+    "keywords": [
+      "风扇目标模式",
+      "HomeKit"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "百叶片方向",
+  "description": "HomeKit 状态，无物理单位。0 = 水平；1 = 垂直。",
+  "seo": {
+    "keywords": [
+      "百叶片方向",
+      "HomeKit"
+    ]
+  }
+}

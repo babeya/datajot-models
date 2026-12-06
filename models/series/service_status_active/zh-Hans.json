@@ -1,0 +1,10 @@
+{
+  "name": "服务运行状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未运行；1 = 运行中。",
+  "seo": {
+    "keywords": [
+      "服务运行状态",
+      "HomeKit"
+    ]
+  }
+}

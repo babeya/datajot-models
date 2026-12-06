@@ -1,0 +1,21 @@
+{
+  "title": "体积（L）",
+  "description": "用公制单位测量液体体积。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "ml": {
+      "abbreviation": "ml",
+      "title": "毫升"
+    },
+    "cl": {
+      "abbreviation": "cl",
+      "title": "厘升"
+    },
+    "l": {
+      "abbreviation": "l",
+      "title": "升"
+    }
+  }
+}

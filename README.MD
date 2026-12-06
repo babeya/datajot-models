@@ -14,7 +14,7 @@
 
 ## Supported locales
 
-Every model is localized in English (`en`), French (`fr`), German (`de`), and Spanish (`es`). A model directory must contain one translation JSON file for each of these four locales.
+Every model is localized in English (`en`), French (`fr`), German (`de`), Spanish (`es`), and Simplified Chinese (`zh-Hans`). A model directory must contain one translation JSON file for each supported locale.
 
 ## Available scripts
 
@@ -22,7 +22,7 @@ All scripts run with plain Node (no dependencies). Use `npm run <script>` from t
 
 | Command | Description |
 | --- | --- |
-| `npm run build` | Reads every model under `models/`, merges in translations for `en`, `fr`, `de`, and `es`, injects category and unit metadata, then writes the language-specific bundles plus `index.json` to `build/`. |
+| `npm run build` | Reads every model under `models/`, merges in translations for each supported locale, injects category and unit metadata, then writes the language-specific bundles plus `index.json` to `build/`. |
 | `npm run validate:models` | Ensures each authoring model adheres to the schema defined in `MODELS.MD` (required fields, enums, localization files, SEO metadata, etc.). |
 | `npm run validate:output` | Verifies the generated bundles in `build/` still match the schema (correct nesting, localized strings, category/unit injection, and bundle/index consistency). |
 | `npm run validate:homekit` | Checks all 103 HomeKit mappings, localized state codes, references, raw units and historical keys after building. |
@@ -48,7 +48,7 @@ localized state labels, raw-unit examples and preservation of historical keys.
 The [visualization catalogue](docs/homekit-visualizations.md) lists colored bands
 for all 43 numeric characteristics, alongside the 60 categorical state mappings.
 Separate presets distinguish lighting, openings, reserves, volume, pollutants
-and peaks; thresholds and statistics are checked in all four locales.
+and peaks. Thresholds and statistics are checked in all supported locales.
 Adding templates here does not update HomeKit's explicit template selection in
 the application or its embedded fallback bundles.
 

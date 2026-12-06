@@ -14,7 +14,7 @@ Do not create files that are not necessary.
 
 Don't forget to update translations when needed.
 
-The supported locales are English (`en`), French (`fr`), German (`de`), and Spanish (`es`). Every category, unit, series, and visualization configuration must include a valid translation file for all four locales. When localized content changes or a model is added, update `en.json`, `fr.json`, `de.json`, and `es.json` together.
+The supported locales are English (`en`), French (`fr`), German (`de`), Spanish (`es`), and Simplified Chinese (`zh-Hans`). Every category, unit, series, and visualization configuration must include a valid translation file for each supported locale. When localized content changes or a model is added, update `en.json`, `fr.json`, `de.json`, `es.json`, and `zh-Hans.json` together.
 
 Try to avoid huge block of code. Always split function into smaller ones when possible.
 

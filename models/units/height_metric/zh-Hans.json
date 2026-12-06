@@ -1,0 +1,21 @@
+{
+  "title": "高度（m）",
+  "description": "用公制单位测量高度或长度。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "mm": {
+      "abbreviation": "mm",
+      "title": "毫米"
+    },
+    "cm": {
+      "abbreviation": "cm",
+      "title": "厘米"
+    },
+    "m": {
+      "abbreviation": "m",
+      "title": "米"
+    }
+  }
+}

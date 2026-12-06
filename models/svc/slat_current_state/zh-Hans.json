@@ -1,0 +1,21 @@
+{
+  "label": "百叶片状态",
+  "description": "记录 HomeKit 状态。保留最近一次观测到的状态代码，跳过缺失读数。",
+  "thresholds": {
+    "1": {
+      "label": "静止"
+    },
+    "2": {
+      "label": "卡住"
+    },
+    "3": {
+      "label": "摆动中"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "百叶片状态",
+      "HomeKit"
+    ]
+  }
+}

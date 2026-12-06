@@ -1,0 +1,16 @@
+{
+  "title": "质量浓度",
+  "description": "以 µg/m³ 表示单位体积空气中的质量。换算为 ppm 需要额外的物理参数。",
+  "subUnits": {
+    "ug_m3": {
+      "title": "微克每立方米",
+      "abbreviation": "µg/m³"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "质量浓度",
+      "HomeKit"
+    ]
+  }
+}

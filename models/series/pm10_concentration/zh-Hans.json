@@ -1,0 +1,10 @@
+{
+  "name": "PM10 浓度",
+  "description": "记录 HomeKit 报告的PM10 浓度原始值（µg/m³）。",
+  "seo": {
+    "keywords": [
+      "PM10 浓度",
+      "HomeKit"
+    ]
+  }
+}

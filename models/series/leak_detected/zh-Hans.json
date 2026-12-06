@@ -1,0 +1,10 @@
+{
+  "name": "漏水检测",
+  "description": "HomeKit 状态，无物理单位。0 = 未检测到漏水；1 = 检测到漏水。",
+  "seo": {
+    "keywords": [
+      "漏水检测",
+      "HomeKit"
+    ]
+  }
+}

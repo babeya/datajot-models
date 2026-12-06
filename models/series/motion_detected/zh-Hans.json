@@ -1,0 +1,12 @@
+{
+  "name": "移动检测",
+  "description": "记录 HomeKit 传感器当前是否检测到移动。",
+  "seo": {
+    "keywords": [
+      "移动检测",
+      "HomeKit",
+      "移动传感器",
+      "居家"
+    ]
+  }
+}

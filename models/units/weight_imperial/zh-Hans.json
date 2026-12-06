@@ -1,0 +1,21 @@
+{
+  "title": "重量（lb）",
+  "description": "用英制单位测量重量。",
+  "seo": {
+    "keywords": []
+  },
+  "subUnits": {
+    "oz": {
+      "abbreviation": "oz",
+      "title": "盎司"
+    },
+    "lb": {
+      "abbreviation": "lb",
+      "title": "磅"
+    },
+    "st": {
+      "abbreviation": "st",
+      "title": "英石"
+    }
+  }
+}

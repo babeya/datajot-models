@@ -1,0 +1,10 @@
+{
+  "name": "防拆状态",
+  "description": "HomeKit 状态，无物理单位。0 = 未检测到拆动；1 = 检测到拆动。",
+  "seo": {
+    "keywords": [
+      "防拆状态",
+      "HomeKit"
+    ]
+  }
+}
