@@ -1,0 +1,11 @@
+{
+  "name": "Probabilidad de precipitación",
+  "description": "Registra la probabilidad de precipitación prevista como un número de 0 a 100.",
+  "seo": {
+    "keywords": [
+      "probabilidad de precipitación",
+      "probabilidad de lluvia",
+      "previsión del tiempo"
+    ]
+  }
+}

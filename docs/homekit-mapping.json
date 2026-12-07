@@ -4,6 +4,7 @@
   "catalogueBaseline": "e98ec69",
   "verifiedOn": "2026-11-04",
   "verification": "Public Apple HomeKit SDK headers HMCharacteristicDefines.h and HMCharacteristicTypes.h (iPhoneOS27.1.sdk), cross-checked with HomeKitADK and Apple documentation. Localized labels are catalogue editorial translations.",
+  "standaloneWeatherSeries": ["precipitation_amount", "precipitation_chance"],
   "characteristics": [
     {
       "identifier": "temperature",
