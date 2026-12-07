@@ -1,0 +1,11 @@
+{
+  "name": "Chance of Precipitation",
+  "description": "Record the forecast probability of precipitation as a number from 0 to 100.",
+  "seo": {
+    "keywords": [
+      "chance of precipitation",
+      "precipitation probability",
+      "weather forecast"
+    ]
+  }
+}

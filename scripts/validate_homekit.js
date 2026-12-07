@@ -203,8 +203,15 @@ function validateReferences() {
     if (!matrix.baselineKeys[kind].includes(key)) assert(referenced[kind].has(key), `New orphan: ${kind}/${key}`)
   }
   const mapped = new Set(matrix.characteristics.map(e => e.series.key))
+  // Weather estimates come from the Weather action, not HomeKit characteristics.
+  const standaloneWeather = new Set(matrix.standaloneWeatherSeries)
+  for (const key of standaloneWeather) {
+    assert(source.series.has(key) && !mapped.has(key), `Invalid standalone weather series: ${key}`)
+  }
   for (const key of source.series.keys()) {
-    if (!matrix.baselineKeys.series.includes(key)) assert(mapped.has(key), `Unmapped new series: ${key}`)
+    if (!matrix.baselineKeys.series.includes(key)) {
+      assert(mapped.has(key) || standaloneWeather.has(key), `Unmapped new series: ${key}`)
+    }
   }
 }
 validateReferences()

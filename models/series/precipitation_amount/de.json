@@ -1,0 +1,11 @@
+{
+  "name": "Niederschlagsmenge",
+  "description": "Erfassen Sie die Niederschlagsmenge für den von Ihrer Wetterquelle angegebenen Zeitraum in Millimetern.",
+  "seo": {
+    "keywords": [
+      "Niederschlagsmenge",
+      "Regenmenge",
+      "Wetter"
+    ]
+  }
+}

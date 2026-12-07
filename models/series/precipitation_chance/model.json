@@ -1,0 +1,11 @@
+{
+  "key": "precipitation_chance",
+  "type": "series",
+  "category": "environment",
+  "icon": "umbrella.fill",
+  "unit": "percentage",
+  "color": "#2563EB",
+  "graphType": "line",
+  "aggregationMethod": "last",
+  "decimalPrecision": 0
+}

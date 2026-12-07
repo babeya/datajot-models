@@ -1,0 +1,11 @@
+{
+  "name": "Niederschlagswahrscheinlichkeit",
+  "description": "Erfassen Sie die vorhergesagte Niederschlagswahrscheinlichkeit als Zahl von 0 bis 100.",
+  "seo": {
+    "keywords": [
+      "Niederschlagswahrscheinlichkeit",
+      "Regenwahrscheinlichkeit",
+      "Wettervorhersage"
+    ]
+  }
+}

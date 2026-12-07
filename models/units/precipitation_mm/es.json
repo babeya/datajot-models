@@ -1,0 +1,18 @@
+{
+  "title": "Precipitación (mm)",
+  "description": "Mide la precipitación en milímetros sin cambiar de unidad automáticamente.",
+  "subUnits": {
+    "mm": {
+      "title": "Milímetro",
+      "abbreviation": "mm"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "precipitación",
+      "milímetro",
+      "mm",
+      "lluvia"
+    ]
+  }
+}

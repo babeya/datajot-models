@@ -1,0 +1,11 @@
+{
+  "name": "Cantidad de precipitación",
+  "description": "Registra en milímetros la cantidad de precipitación del periodo indicado por tu fuente meteorológica.",
+  "seo": {
+    "keywords": [
+      "cantidad de precipitación",
+      "lluvia acumulada",
+      "tiempo"
+    ]
+  }
+}
