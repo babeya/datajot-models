@@ -6,5 +6,7 @@
   "unit": "speed_metric",
   "color": "#0EA5E9",
   "graphType": "line",
-  "aggregationMethod": "average"
+  "aggregationMethod": "max",
+  "svc": "wind_gust_ms",
+  "decimalPrecision": 1
 }

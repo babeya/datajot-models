@@ -1,0 +1,10 @@
+{
+  "name": "Tagestiefsttemperatur (°C)",
+  "description": "Tiefsttemperatur aus der Tagesvorhersage von Apple Wetter in °C.",
+  "seo": {
+    "keywords": [
+      "Tagestiefsttemperatur",
+      "Apple Wetter"
+    ]
+  }
+}

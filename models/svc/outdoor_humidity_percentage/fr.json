@@ -1,0 +1,29 @@
+{
+  "label": "Humidité extérieure",
+  "description": "Repères descriptifs pour l’humidité relative de l’air extérieur.",
+  "thresholds": {
+    "1": {
+      "label": "Proche de la saturation"
+    },
+    "2": {
+      "label": "Très élevée"
+    },
+    "3": {
+      "label": "Élevée"
+    },
+    "4": {
+      "label": "Moyenne"
+    },
+    "5": {
+      "label": "Faible"
+    },
+    "6": {
+      "label": "Très faible"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Humidité extérieure"
+    ]
+  }
+}

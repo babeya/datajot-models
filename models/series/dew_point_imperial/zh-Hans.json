@@ -1,0 +1,10 @@
+{
+  "name": "露点 (°F)",
+  "description": "Apple 天气提供的露点温度，单位为 °F。",
+  "seo": {
+    "keywords": [
+      "露点",
+      "Apple 天气"
+    ]
+  }
+}

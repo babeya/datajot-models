@@ -1,0 +1,16 @@
+{
+  "title": "千米 (km)",
+  "description": "以 km 为单位记录和显示数值。",
+  "subUnits": {
+    "km": {
+      "abbreviation": "km",
+      "title": "千米"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "千米",
+      "km"
+    ]
+  }
+}

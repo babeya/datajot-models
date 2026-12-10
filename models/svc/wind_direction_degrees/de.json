@@ -1,0 +1,38 @@
+{
+  "label": "Windrichtung",
+  "description": "Acht Himmelsrichtungen. Pro Zeitraum wird die zuletzt beobachtete Richtung angezeigt.",
+  "thresholds": {
+    "1": {
+      "label": "N"
+    },
+    "2": {
+      "label": "NW"
+    },
+    "3": {
+      "label": "W"
+    },
+    "4": {
+      "label": "SW"
+    },
+    "5": {
+      "label": "S"
+    },
+    "6": {
+      "label": "SO"
+    },
+    "7": {
+      "label": "O"
+    },
+    "8": {
+      "label": "NO"
+    },
+    "9": {
+      "label": "N"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Windrichtung"
+    ]
+  }
+}

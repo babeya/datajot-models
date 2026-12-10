@@ -6,5 +6,7 @@
   "unit": "temperature_metric",
   "color": "#14B8A6",
   "graphType": "area",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 0,
+  "svc": "dew_point_deg_c"
 }

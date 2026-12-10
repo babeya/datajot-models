@@ -1,0 +1,10 @@
+{
+  "name": "能见度 (mi)",
+  "description": "Apple 天气提供的能见距离，单位为 mi。",
+  "seo": {
+    "keywords": [
+      "能见度",
+      "Apple 天气"
+    ]
+  }
+}

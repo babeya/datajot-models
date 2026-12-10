@@ -1,0 +1,29 @@
+{
+  "label": "Air Quality Level (0–5)",
+  "description": "Six ordered levels from 0 (good) to 5 (extremely poor). Enter the level obtained from the source’s category scale.",
+  "thresholds": {
+    "1": {
+      "label": "Good"
+    },
+    "2": {
+      "label": "Fair"
+    },
+    "3": {
+      "label": "Degraded"
+    },
+    "4": {
+      "label": "Poor"
+    },
+    "5": {
+      "label": "Very poor"
+    },
+    "6": {
+      "label": "Extremely poor"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Air Quality Level (0–5)"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Luftdruck (inHg)",
+  "description": "Luftdruck aus Apple Wetter in inHg.",
+  "seo": {
+    "keywords": [
+      "Luftdruck",
+      "Apple Wetter"
+    ]
+  }
+}

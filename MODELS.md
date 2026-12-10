@@ -219,6 +219,12 @@ type ThresholdTranslation = {
   label: string;
 }
 
+type YAxisBound = {
+  lowerBound?: number;
+  upperBound?: number;
+  granularity?: "raw" | "hour" | "day" | "week" | "month";
+}
+
 type VisualizationConfigTranslation = {
   label: string;
   description: string;
@@ -245,6 +251,7 @@ type SVC = {
   showMaxOnChart: false;
   showMinOnChart: false;
   autoScaleYAxis: boolean;
+  yAxisBounds?: YAxisBound[];
   includesEmptyAggregates?: boolean; // False omits missing buckets; supported by SVCTemplate
 }
 
@@ -272,6 +279,11 @@ A neutral numeric configuration uses `thresholds: []` in `model.json` and
 `thresholds: {}` in each translation. The generated configuration still contains
 an empty array, as required by the Swift decoder. Do not invent interpretation
 thresholds just to populate this array.
+
+Use optional `yAxisBounds` for chart domains such as `0–5` or `0–100`.
+Each entry provides at least one finite bound in the series unit. An entry
+without `granularity` supplies the default bounds. Use at most one entry
+for the default and for each granularity.
 
 HomeKit numeric templates use measurement-specific visual bands, described in
 `docs/homekit-visualizations.md`. Share a configuration only when the measurement

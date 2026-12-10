@@ -1,0 +1,26 @@
+{
+  "label": "Visibility (mi)",
+  "description": "Distance bands for outdoor visibility. The minimum helps identify the most restricted period.",
+  "thresholds": {
+    "1": {
+      "label": "Very good"
+    },
+    "2": {
+      "label": "Good"
+    },
+    "3": {
+      "label": "Reduced"
+    },
+    "4": {
+      "label": "Poor"
+    },
+    "5": {
+      "label": "Very poor"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Visibility (mi)"
+    ]
+  }
+}

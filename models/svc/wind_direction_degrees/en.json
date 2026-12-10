@@ -1,0 +1,38 @@
+{
+  "label": "Wind Direction",
+  "description": "Eight compass sectors. Each interval shows the last observed bearing.",
+  "thresholds": {
+    "1": {
+      "label": "N"
+    },
+    "2": {
+      "label": "NW"
+    },
+    "3": {
+      "label": "W"
+    },
+    "4": {
+      "label": "SW"
+    },
+    "5": {
+      "label": "S"
+    },
+    "6": {
+      "label": "SE"
+    },
+    "7": {
+      "label": "E"
+    },
+    "8": {
+      "label": "NE"
+    },
+    "9": {
+      "label": "N"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Wind Direction"
+    ]
+  }
+}

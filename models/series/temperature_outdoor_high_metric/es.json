@@ -1,0 +1,10 @@
+{
+  "name": "Temperatura máxima diaria (°C)",
+  "description": "Máxima del pronóstico diario de Tiempo de Apple en °C.",
+  "seo": {
+    "keywords": [
+      "Temperatura máxima diaria",
+      "Tiempo de Apple"
+    ]
+  }
+}

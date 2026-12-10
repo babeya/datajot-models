@@ -1,0 +1,32 @@
+{
+  "label": "Windböen (m/s)",
+  "description": "Beschreibende Bereiche für Windböen. Pro Zeitraum bleibt die stärkste Böe erhalten.",
+  "thresholds": {
+    "1": {
+      "label": "Extrem"
+    },
+    "2": {
+      "label": "Heftig"
+    },
+    "3": {
+      "label": "Sehr stark"
+    },
+    "4": {
+      "label": "Stark"
+    },
+    "5": {
+      "label": "Mäßig"
+    },
+    "6": {
+      "label": "Schwach"
+    },
+    "7": {
+      "label": "Sehr schwach"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Windböen (m/s)"
+    ]
+  }
+}

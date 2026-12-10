@@ -1,0 +1,10 @@
+{
+  "name": "Pression atmosphérique (inHg)",
+  "description": "Pression atmosphérique de Météo Apple, en inHg.",
+  "seo": {
+    "keywords": [
+      "Pression atmosphérique",
+      "Météo Apple"
+    ]
+  }
+}

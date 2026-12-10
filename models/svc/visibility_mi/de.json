@@ -1,0 +1,26 @@
+{
+  "label": "Sichtweite (mi)",
+  "description": "Entfernungsbereiche für die Sicht im Freien. Das Minimum zeigt die geringste Sichtweite.",
+  "thresholds": {
+    "1": {
+      "label": "Sehr gut"
+    },
+    "2": {
+      "label": "Gut"
+    },
+    "3": {
+      "label": "Eingeschränkt"
+    },
+    "4": {
+      "label": "Gering"
+    },
+    "5": {
+      "label": "Sehr gering"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Sichtweite (mi)"
+    ]
+  }
+}

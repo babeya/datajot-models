@@ -1,0 +1,10 @@
+{
+  "name": "Niederschlagswahrscheinlichkeit (%)",
+  "description": "Niederschlagswahrscheinlichkeit für den gewählten Vorhersagezeitraum. Für 65 % den Wert 65 übergeben.",
+  "seo": {
+    "keywords": [
+      "Niederschlagswahrscheinlichkeit",
+      "Apple Wetter"
+    ]
+  }
+}

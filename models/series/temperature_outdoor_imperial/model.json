@@ -7,5 +7,6 @@
   "svc": "outside_temp_deg_f",
   "color": "#EF4444",
   "graphType": "area",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 0
 }

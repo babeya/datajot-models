@@ -1,0 +1,29 @@
+{
+  "label": "Cantidad de precipitación (in)",
+  "description": "Compara cantidades observadas o previstas para periodos de igual duración. El máximo indica la mayor acumulación.",
+  "thresholds": {
+    "1": {
+      "label": "Sin precipitación"
+    },
+    "2": {
+      "label": "Acumulación alta"
+    },
+    "3": {
+      "label": "Acumulación considerable"
+    },
+    "4": {
+      "label": "Acumulación moderada"
+    },
+    "5": {
+      "label": "Acumulación baja"
+    },
+    "6": {
+      "label": "Trazas"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Cantidad de precipitación (in)"
+    ]
+  }
+}

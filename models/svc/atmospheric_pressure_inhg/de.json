@@ -1,0 +1,26 @@
+{
+  "label": "Luftdruck (inHg)",
+  "description": "Beschreibende Bereiche für den Luftdruck auf Meereshöhe. Der Verlauf zeigt Druckänderungen.",
+  "thresholds": {
+    "1": {
+      "label": "Sehr hoch"
+    },
+    "2": {
+      "label": "Hoch"
+    },
+    "3": {
+      "label": "Mittlerer Bereich"
+    },
+    "4": {
+      "label": "Niedrig"
+    },
+    "5": {
+      "label": "Sehr niedrig"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Luftdruck (inHg)"
+    ]
+  }
+}

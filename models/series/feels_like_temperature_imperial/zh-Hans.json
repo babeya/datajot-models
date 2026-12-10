@@ -1,0 +1,10 @@
+{
+  "name": "体感温度 (°F)",
+  "description": "Apple 天气提供的体感温度，单位为 °F。",
+  "seo": {
+    "keywords": [
+      "体感温度",
+      "Apple 天气"
+    ]
+  }
+}

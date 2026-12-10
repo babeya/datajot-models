@@ -1,29 +1,26 @@
 {
-  "label": "大气压（hPa）",
-  "description": "记录大气压变化，便于监测天气。",
-  "seo": {
-    "keywords": [
-      "大气压",
-      "天气",
-      "气压",
-      "监测"
-    ]
-  },
+  "label": "气压 (hPa)",
+  "description": "海平面气压参考区间，可在图表中查看气压变化。",
   "thresholds": {
     "1": {
-      "label": "很低"
+      "label": "很高"
     },
     "2": {
-      "label": "低"
+      "label": "较高"
     },
     "3": {
-      "label": "正常"
+      "label": "中等"
     },
     "4": {
-      "label": "高"
+      "label": "较低"
     },
     "5": {
-      "label": "很高"
+      "label": "很低"
     }
+  },
+  "seo": {
+    "keywords": [
+      "气压 (hPa)"
+    ]
   }
 }

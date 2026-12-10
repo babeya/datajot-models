@@ -1,0 +1,26 @@
+{
+  "label": "Visibilité (km)",
+  "description": "Repères de distance pour la visibilité extérieure. Le minimum met en évidence la période la moins dégagée.",
+  "thresholds": {
+    "1": {
+      "label": "Très bonne"
+    },
+    "2": {
+      "label": "Bonne"
+    },
+    "3": {
+      "label": "Réduite"
+    },
+    "4": {
+      "label": "Faible"
+    },
+    "5": {
+      "label": "Très faible"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Visibilité (km)"
+    ]
+  }
+}

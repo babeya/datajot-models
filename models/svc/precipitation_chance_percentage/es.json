@@ -1,0 +1,29 @@
+{
+  "label": "Probabilidad de precipitación",
+  "description": "Probabilidad de precipitación para el periodo seleccionado del pronóstico.",
+  "thresholds": {
+    "1": {
+      "label": "Nula"
+    },
+    "2": {
+      "label": "Segura"
+    },
+    "3": {
+      "label": "Muy probable"
+    },
+    "4": {
+      "label": "Probable"
+    },
+    "5": {
+      "label": "Posible"
+    },
+    "6": {
+      "label": "Baja"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Probabilidad de precipitación"
+    ]
+  }
+}

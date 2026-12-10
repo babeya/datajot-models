@@ -1,0 +1,12 @@
+{
+  "key": "precipitation_amount_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "cloud.rain.fill",
+  "color": "#2563EB",
+  "graphType": "bar",
+  "aggregationMethod": "average",
+  "unit": "distance_in",
+  "decimalPrecision": 1,
+  "svc": "precipitation_amount_in"
+}

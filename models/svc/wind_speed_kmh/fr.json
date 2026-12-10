@@ -1,0 +1,35 @@
+{
+  "label": "Vitesse du vent (km/h)",
+  "description": "Vitesse moyenne du vent par groupes de forces sur l’échelle de Beaufort.",
+  "thresholds": {
+    "1": {
+      "label": "Force ouragan"
+    },
+    "2": {
+      "label": "Tempête"
+    },
+    "3": {
+      "label": "Coup de vent"
+    },
+    "4": {
+      "label": "Grand frais"
+    },
+    "5": {
+      "label": "Vent soutenu"
+    },
+    "6": {
+      "label": "Brise"
+    },
+    "7": {
+      "label": "Brise légère"
+    },
+    "8": {
+      "label": "Calme"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Vitesse du vent (km/h)"
+    ]
+  }
+}

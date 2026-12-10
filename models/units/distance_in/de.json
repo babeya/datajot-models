@@ -1,0 +1,16 @@
+{
+  "title": "Zoll (in)",
+  "description": "Werte in in messen und anzeigen.",
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "Zoll"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Zoll",
+      "in"
+    ]
+  }
+}

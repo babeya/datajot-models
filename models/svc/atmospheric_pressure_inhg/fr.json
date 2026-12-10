@@ -1,0 +1,26 @@
+{
+  "label": "Pression atmosphérique (inHg)",
+  "description": "Repères de pression au niveau de la mer. Le graphique permet de suivre son évolution.",
+  "thresholds": {
+    "1": {
+      "label": "Très haute"
+    },
+    "2": {
+      "label": "Haute"
+    },
+    "3": {
+      "label": "Intermédiaire"
+    },
+    "4": {
+      "label": "Basse"
+    },
+    "5": {
+      "label": "Très basse"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Pression atmosphérique (inHg)"
+    ]
+  }
+}

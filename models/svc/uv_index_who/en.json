@@ -1,0 +1,26 @@
+{
+  "label": "UV Index",
+  "description": "WHO UV exposure categories. Each interval keeps its peak index.",
+  "thresholds": {
+    "1": {
+      "label": "Extreme"
+    },
+    "2": {
+      "label": "Very high"
+    },
+    "3": {
+      "label": "High"
+    },
+    "4": {
+      "label": "Moderate"
+    },
+    "5": {
+      "label": "Low"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "UV Index"
+    ]
+  }
+}

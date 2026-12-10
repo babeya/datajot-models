@@ -1,0 +1,10 @@
+{
+  "name": "Dew Point (°F)",
+  "description": "Dew point from Apple Weather in °F.",
+  "seo": {
+    "keywords": [
+      "Dew Point",
+      "Apple Weather"
+    ]
+  }
+}

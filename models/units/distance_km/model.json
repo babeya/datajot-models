@@ -1,0 +1,14 @@
+{
+  "key": "distance_km",
+  "type": "unit",
+  "category": "length",
+  "system": "metric",
+  "baseUnit": "km",
+  "subUnits": [
+    {
+      "key": "km",
+      "factor": 1,
+      "abbreviation": "km"
+    }
+  ]
+}

@@ -6,5 +6,7 @@
   "unit": "temperature_metric",
   "color": "#FB7185",
   "graphType": "area",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 0,
+  "svc": "outside_temp_deg_c"
 }

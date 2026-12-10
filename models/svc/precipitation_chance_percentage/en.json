@@ -1,0 +1,29 @@
+{
+  "label": "Chance of Precipitation",
+  "description": "Probability of precipitation for the selected forecast period.",
+  "thresholds": {
+    "1": {
+      "label": "None"
+    },
+    "2": {
+      "label": "Certain"
+    },
+    "3": {
+      "label": "Very likely"
+    },
+    "4": {
+      "label": "Likely"
+    },
+    "5": {
+      "label": "Possible"
+    },
+    "6": {
+      "label": "Low"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Chance of Precipitation"
+    ]
+  }
+}

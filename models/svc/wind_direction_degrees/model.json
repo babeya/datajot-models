@@ -1,0 +1,80 @@
+{
+  "key": "wind_direction_degrees",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 337.5,
+      "operatorType": ">=",
+      "colorHex": "#4F46E5"
+    },
+    {
+      "order": 2,
+      "value": 292.5,
+      "operatorType": ">=",
+      "colorHex": "#9333EA"
+    },
+    {
+      "order": 3,
+      "value": 247.5,
+      "operatorType": ">=",
+      "colorHex": "#EA580C"
+    },
+    {
+      "order": 4,
+      "value": 202.5,
+      "operatorType": ">=",
+      "colorHex": "#CA8A04"
+    },
+    {
+      "order": 5,
+      "value": 157.5,
+      "operatorType": ">=",
+      "colorHex": "#16A34A"
+    },
+    {
+      "order": 6,
+      "value": 112.5,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 7,
+      "value": 67.5,
+      "operatorType": ">=",
+      "colorHex": "#0891B2"
+    },
+    {
+      "order": 8,
+      "value": 22.5,
+      "operatorType": ">=",
+      "colorHex": "#2563EB"
+    },
+    {
+      "order": 9,
+      "value": 0,
+      "operatorType": ">=",
+      "colorHex": "#4F46E5"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": false,
+  "includesEmptyAggregates": false,
+  "unit": "angle_degrees",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0,
+      "upperBound": 360
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": false,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

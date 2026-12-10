@@ -1,0 +1,29 @@
+{
+  "label": "Calidad del aire exterior (AQI de EE. UU.)",
+  "description": "Tramos y colores de la EPA para valores de la escala estadounidense AQI.",
+  "thresholds": {
+    "1": {
+      "label": "Buena"
+    },
+    "2": {
+      "label": "Moderada"
+    },
+    "3": {
+      "label": "Dañina para grupos sensibles"
+    },
+    "4": {
+      "label": "Dañina"
+    },
+    "5": {
+      "label": "Muy dañina"
+    },
+    "6": {
+      "label": "Peligrosa"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Calidad del aire exterior (AQI de EE. UU.)"
+    ]
+  }
+}

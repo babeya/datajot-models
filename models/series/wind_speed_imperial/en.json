@@ -1,0 +1,10 @@
+{
+  "name": "Wind Speed (mph)",
+  "description": "Wind speed from Apple Weather in mph.",
+  "seo": {
+    "keywords": [
+      "Wind Speed",
+      "Apple Weather"
+    ]
+  }
+}

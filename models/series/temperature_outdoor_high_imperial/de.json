@@ -1,0 +1,10 @@
+{
+  "name": "Tageshöchsttemperatur (°F)",
+  "description": "Höchsttemperatur aus der Tagesvorhersage von Apple Wetter in °F.",
+  "seo": {
+    "keywords": [
+      "Tageshöchsttemperatur",
+      "Apple Wetter"
+    ]
+  }
+}

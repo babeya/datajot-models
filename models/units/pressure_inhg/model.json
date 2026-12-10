@@ -1,0 +1,14 @@
+{
+  "key": "pressure_inhg",
+  "type": "unit",
+  "category": "pressure",
+  "system": "imperial",
+  "baseUnit": "inHg",
+  "subUnits": [
+    {
+      "key": "inHg",
+      "factor": 1,
+      "abbreviation": "inHg"
+    }
+  ]
+}

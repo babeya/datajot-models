@@ -1,0 +1,32 @@
+{
+  "label": "Rafales de vent (m/s)",
+  "description": "Repères de vitesse des rafales. Chaque période conserve la rafale la plus forte.",
+  "thresholds": {
+    "1": {
+      "label": "Extrêmes"
+    },
+    "2": {
+      "label": "Violentes"
+    },
+    "3": {
+      "label": "Très fortes"
+    },
+    "4": {
+      "label": "Fortes"
+    },
+    "5": {
+      "label": "Modérées"
+    },
+    "6": {
+      "label": "Faibles"
+    },
+    "7": {
+      "label": "Très faibles"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Rafales de vent (m/s)"
+    ]
+  }
+}

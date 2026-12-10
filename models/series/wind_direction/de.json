@@ -1,0 +1,10 @@
+{
+  "name": "Windrichtung (°)",
+  "description": "Richtung, aus der der Wind kommt, in Grad im Uhrzeigersinn ab Norden.",
+  "seo": {
+    "keywords": [
+      "Windrichtung",
+      "Apple Wetter"
+    ]
+  }
+}

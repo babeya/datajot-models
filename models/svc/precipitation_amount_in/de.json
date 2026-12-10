@@ -1,0 +1,29 @@
+{
+  "label": "Niederschlagsmenge (in)",
+  "description": "Niederschlagsmengen für gleich lange Beobachtungs- oder Vorhersagezeiträume vergleichen. Das Maximum zeigt die größte Menge.",
+  "thresholds": {
+    "1": {
+      "label": "Kein Niederschlag"
+    },
+    "2": {
+      "label": "Große Menge"
+    },
+    "3": {
+      "label": "Erhebliche Menge"
+    },
+    "4": {
+      "label": "Mäßige Menge"
+    },
+    "5": {
+      "label": "Geringe Menge"
+    },
+    "6": {
+      "label": "Spuren"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Niederschlagsmenge (in)"
+    ]
+  }
+}

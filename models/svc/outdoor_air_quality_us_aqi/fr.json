@@ -1,0 +1,29 @@
+{
+  "label": "Qualité de l’air extérieur (AQI américain)",
+  "description": "Seuils et couleurs de l’EPA pour les valeurs issues de l’AQI américain.",
+  "thresholds": {
+    "1": {
+      "label": "Bon"
+    },
+    "2": {
+      "label": "Modéré"
+    },
+    "3": {
+      "label": "Mauvais pour les personnes sensibles"
+    },
+    "4": {
+      "label": "Mauvais"
+    },
+    "5": {
+      "label": "Très mauvais"
+    },
+    "6": {
+      "label": "Dangereux"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Qualité de l’air extérieur (AQI américain)"
+    ]
+  }
+}

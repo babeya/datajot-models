@@ -1,29 +1,26 @@
 {
   "label": "Pression atmosphérique (hPa)",
-  "description": "Suivez les changements de pression atmosphérique pour la surveillance météo",
-  "seo": {
-    "keywords": [
-      "pression atmosphérique",
-      "météo",
-      "barométrique",
-      "surveillance"
-    ]
-  },
+  "description": "Repères de pression au niveau de la mer. Le graphique permet de suivre son évolution.",
   "thresholds": {
     "1": {
-      "label": "Très basse"
+      "label": "Très haute"
     },
     "2": {
-      "label": "Basse"
-    },
-    "3": {
-      "label": "Normale"
-    },
-    "4": {
       "label": "Haute"
     },
+    "3": {
+      "label": "Intermédiaire"
+    },
+    "4": {
+      "label": "Basse"
+    },
     "5": {
-      "label": "Très haute"
+      "label": "Très basse"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Pression atmosphérique (hPa)"
+    ]
   }
 }

@@ -1,0 +1,16 @@
+{
+  "title": "千米每小时 (km/h)",
+  "description": "以 km/h 为单位记录和显示数值。",
+  "subUnits": {
+    "km_h": {
+      "title": "千米每小时",
+      "abbreviation": "km/h"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "千米每小时",
+      "km/h"
+    ]
+  }
+}

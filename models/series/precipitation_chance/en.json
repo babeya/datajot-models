@@ -1,0 +1,10 @@
+{
+  "name": "Chance of Precipitation (%)",
+  "description": "Probability of precipitation for the selected forecast period. Send 65 for 65%.",
+  "seo": {
+    "keywords": [
+      "Chance of Precipitation",
+      "Apple Weather"
+    ]
+  }
+}

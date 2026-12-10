@@ -1,0 +1,29 @@
+{
+  "label": "Cloud Cover",
+  "description": "Descriptive bands for the percentage of sky covered by clouds.",
+  "thresholds": {
+    "1": {
+      "label": "Clear"
+    },
+    "2": {
+      "label": "Overcast"
+    },
+    "3": {
+      "label": "Mostly cloudy"
+    },
+    "4": {
+      "label": "Cloudy"
+    },
+    "5": {
+      "label": "Partly cloudy"
+    },
+    "6": {
+      "label": "Few clouds"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Cloud Cover"
+    ]
+  }
+}

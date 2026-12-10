@@ -1,0 +1,10 @@
+{
+  "name": "Daily Low Temperature (°F)",
+  "description": "Daily low from the Apple Weather forecast in °F.",
+  "seo": {
+    "keywords": [
+      "Daily Low Temperature",
+      "Apple Weather"
+    ]
+  }
+}

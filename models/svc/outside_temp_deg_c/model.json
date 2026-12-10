@@ -1,49 +1,62 @@
 {
   "key": "outside_temp_deg_c",
   "type": "visualizationConfig",
-  "unit": "temperature_metric",
   "thresholds": [
     {
       "order": 1,
-      "value": 0,
-      "operatorType": "<",
-      "colorHex": "#1D4ED8"
+      "value": 35,
+      "operatorType": ">=",
+      "colorHex": "#DC2626"
     },
     {
       "order": 2,
-      "value": 10,
-      "operatorType": "<",
-      "colorHex": "#3B82F6"
+      "value": 30,
+      "operatorType": ">=",
+      "colorHex": "#F97316"
     },
     {
       "order": 3,
       "value": 20,
-      "operatorType": "<",
-      "colorHex": "#22C55E"
-    },
-    {
-      "order": 4,
-      "value": 30,
-      "operatorType": "<",
+      "operatorType": ">=",
       "colorHex": "#EAB308"
     },
     {
-      "order": 5,
-      "value": 30,
+      "order": 4,
+      "value": 10,
       "operatorType": ">=",
-      "colorHex": "#EF4444"
+      "colorHex": "#10B981"
+    },
+    {
+      "order": 5,
+      "value": 0,
+      "operatorType": ">=",
+      "colorHex": "#0EA5E9"
+    },
+    {
+      "order": 6,
+      "value": -10,
+      "operatorType": ">=",
+      "colorHex": "#2563EB"
+    },
+    {
+      "order": 7,
+      "value": -10,
+      "operatorType": "<",
+      "colorHex": "#4338CA"
     }
   ],
-  "showAverage": false,
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "temperature_metric",
+  "showAverage": true,
   "showMedian": false,
   "showSum": false,
   "showCount": false,
-  "showMax": false,
-  "showMin": false,
+  "showMax": true,
+  "showMin": true,
   "showAverageOnChart": false,
   "showMedianOnChart": false,
   "showMaxOnChart": false,
-  "showMinOnChart": false,
-  "autoScaleYAxis": true,
-  "thresholdAxisLabelDisplayMode": "valueAndLabel"
+  "showMinOnChart": false
 }

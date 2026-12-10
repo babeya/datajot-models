@@ -1,0 +1,14 @@
+{
+  "key": "speed_mph",
+  "type": "unit",
+  "category": "speed",
+  "system": "imperial",
+  "baseUnit": "mph",
+  "subUnits": [
+    {
+      "key": "mph",
+      "factor": 1,
+      "abbreviation": "mph"
+    }
+  ]
+}

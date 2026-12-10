@@ -1,0 +1,16 @@
+{
+  "title": "Pouce de mercure (inHg)",
+  "description": "Mesurez et affichez les valeurs en inHg.",
+  "subUnits": {
+    "inHg": {
+      "title": "Pouce de mercure",
+      "abbreviation": "inHg"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Pouce de mercure",
+      "inHg"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "label": "Direction du vent",
+  "description": "Huit secteurs de compas. Chaque période indique la dernière direction observée.",
+  "thresholds": {
+    "1": {
+      "label": "N"
+    },
+    "2": {
+      "label": "NO"
+    },
+    "3": {
+      "label": "O"
+    },
+    "4": {
+      "label": "SO"
+    },
+    "5": {
+      "label": "S"
+    },
+    "6": {
+      "label": "SE"
+    },
+    "7": {
+      "label": "E"
+    },
+    "8": {
+      "label": "NE"
+    },
+    "9": {
+      "label": "N"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Direction du vent"
+    ]
+  }
+}

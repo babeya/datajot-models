@@ -1,0 +1,16 @@
+{
+  "title": "英寸汞柱 (inHg)",
+  "description": "以 inHg 为单位记录和显示数值。",
+  "subUnits": {
+    "inHg": {
+      "title": "英寸汞柱",
+      "abbreviation": "inHg"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "英寸汞柱",
+      "inHg"
+    ]
+  }
+}

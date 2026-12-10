@@ -1,0 +1,35 @@
+{
+  "label": "Wind Speed (km/h)",
+  "description": "Sustained wind speed grouped using the Beaufort scale.",
+  "thresholds": {
+    "1": {
+      "label": "Hurricane force"
+    },
+    "2": {
+      "label": "Storm force"
+    },
+    "3": {
+      "label": "Gale"
+    },
+    "4": {
+      "label": "Near gale"
+    },
+    "5": {
+      "label": "Strong breeze"
+    },
+    "6": {
+      "label": "Breeze"
+    },
+    "7": {
+      "label": "Light breeze"
+    },
+    "8": {
+      "label": "Calm"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Wind Speed (km/h)"
+    ]
+  }
+}

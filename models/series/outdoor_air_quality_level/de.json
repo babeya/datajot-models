@@ -1,0 +1,10 @@
+{
+  "name": "Luftqualitätsstufe (0–5)",
+  "description": "Sechs Stufen von 0 (gut) bis 5 (äußerst schlecht). Die Kategorie anhand der Skala der Quelle in eine Stufe übertragen.",
+  "seo": {
+    "keywords": [
+      "Luftqualitätsstufe (0–5)",
+      "AQI"
+    ]
+  }
+}

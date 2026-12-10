@@ -1,0 +1,11 @@
+{
+  "key": "outdoor_air_quality_level",
+  "type": "series",
+  "category": "environment",
+  "icon": "aqi.medium",
+  "color": "#64748B",
+  "graphType": "points",
+  "aggregationMethod": "last",
+  "decimalPrecision": 0,
+  "svc": "outdoor_air_quality_level"
+}

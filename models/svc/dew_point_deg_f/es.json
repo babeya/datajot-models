@@ -1,0 +1,26 @@
+{
+  "label": "Punto de rocío (°F)",
+  "description": "Punto de rocío exterior con intervalos orientativos para la humedad en verano.",
+  "thresholds": {
+    "1": {
+      "label": "Sofocante"
+    },
+    "2": {
+      "label": "Muy bochornoso"
+    },
+    "3": {
+      "label": "Bochornoso"
+    },
+    "4": {
+      "label": "Húmedo"
+    },
+    "5": {
+      "label": "Aire más seco"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Punto de rocío (°F)"
+    ]
+  }
+}

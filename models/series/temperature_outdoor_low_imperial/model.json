@@ -1,0 +1,12 @@
+{
+  "key": "temperature_outdoor_low_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "thermometer.low",
+  "color": "#3B82F6",
+  "graphType": "line",
+  "aggregationMethod": "min",
+  "unit": "temperature_imperial",
+  "decimalPrecision": 0,
+  "svc": "outside_temp_deg_f"
+}

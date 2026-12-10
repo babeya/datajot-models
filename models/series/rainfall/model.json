@@ -3,8 +3,10 @@
   "type": "series",
   "category": "environment",
   "icon": "cloud.rain.fill",
-  "unit": "distance_metric",
+  "unit": "distance_mm",
   "color": "#2563EB",
   "graphType": "bar",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 1,
+  "svc": "precipitation_amount_mm"
 }

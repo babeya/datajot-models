@@ -1,0 +1,12 @@
+{
+  "key": "wind_speed_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "wind",
+  "color": "#38BDF8",
+  "graphType": "line",
+  "aggregationMethod": "average",
+  "unit": "speed_mph",
+  "decimalPrecision": 0,
+  "svc": "wind_speed_mph"
+}

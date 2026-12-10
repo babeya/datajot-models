@@ -1,0 +1,10 @@
+{
+  "name": "Température minimale du jour (°C)",
+  "description": "Température minimale de la prévision quotidienne de Météo Apple, en °C.",
+  "seo": {
+    "keywords": [
+      "Température minimale du jour",
+      "Météo Apple"
+    ]
+  }
+}

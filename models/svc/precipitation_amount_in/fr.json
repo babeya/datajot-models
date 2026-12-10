@@ -1,0 +1,29 @@
+{
+  "label": "Quantité de précipitations (po)",
+  "description": "Comparez des quantités relevées ou prévues sur des périodes de même durée. Le maximum indique le cumul le plus élevé.",
+  "thresholds": {
+    "1": {
+      "label": "Aucune"
+    },
+    "2": {
+      "label": "Fort cumul"
+    },
+    "3": {
+      "label": "Cumul marqué"
+    },
+    "4": {
+      "label": "Cumul modéré"
+    },
+    "5": {
+      "label": "Faible cumul"
+    },
+    "6": {
+      "label": "Traces"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Quantité de précipitations (po)"
+    ]
+  }
+}

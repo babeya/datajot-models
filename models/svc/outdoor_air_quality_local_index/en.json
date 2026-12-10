@@ -1,0 +1,10 @@
+{
+  "label": "Local Air Quality Index",
+  "description": "Show the index on its source scale. Compare values from the same reporting scale.",
+  "thresholds": {},
+  "seo": {
+    "keywords": [
+      "Local Air Quality Index"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Milímetro (mm)",
+  "description": "Mide y muestra valores en mm.",
+  "subUnits": {
+    "mm": {
+      "abbreviation": "mm",
+      "title": "Milímetro"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Milímetro",
+      "mm"
+    ]
+  }
+}

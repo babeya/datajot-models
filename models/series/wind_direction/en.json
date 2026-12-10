@@ -1,0 +1,10 @@
+{
+  "name": "Wind Direction (°)",
+  "description": "Direction the wind comes from, measured in degrees clockwise from north.",
+  "seo": {
+    "keywords": [
+      "Wind Direction",
+      "Apple Weather"
+    ]
+  }
+}

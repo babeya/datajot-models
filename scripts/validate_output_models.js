@@ -14,6 +14,7 @@ import {
   requireObject,
   requireNonEmptyArray,
   requireEnum,
+  validateYAxisBounds,
   validateSeoKeywords
 } from './utils/validationHelpers.js'
 
@@ -140,9 +141,7 @@ const validateSvcOutput = (context, svc) => {
     THRESHOLD_AXIS_LABEL_DISPLAY_MODES,
     'thresholdAxisLabelDisplayMode must be one of'
   )
-  if (svc.yAxisBounds !== undefined) {
-    reporter.fail(`${context}: use autoScaleYAxis instead of yAxisBounds`)
-  }
+  validateYAxisBounds(reporter, `${context}.yAxisBounds`, svc.yAxisBounds)
   validateSvcStatsOutput(context, svc)
   if (svc.includesEmptyAggregates !== undefined) {
     requireBoolean(reporter, `${context}.includesEmptyAggregates`, svc.includesEmptyAggregates, 'includesEmptyAggregates must be a boolean when provided')

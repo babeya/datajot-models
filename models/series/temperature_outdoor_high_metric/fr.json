@@ -1,0 +1,10 @@
+{
+  "name": "Température maximale du jour (°C)",
+  "description": "Température maximale de la prévision quotidienne de Météo Apple, en °C.",
+  "seo": {
+    "keywords": [
+      "Température maximale du jour",
+      "Météo Apple"
+    ]
+  }
+}

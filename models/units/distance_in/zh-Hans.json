@@ -1,0 +1,16 @@
+{
+  "title": "英寸 (in)",
+  "description": "以 in 为单位记录和显示数值。",
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "英寸"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "英寸",
+      "in"
+    ]
+  }
+}

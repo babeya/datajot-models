@@ -1,0 +1,55 @@
+{
+  "key": "uv_index_who",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 11,
+      "operatorType": ">=",
+      "colorHex": "#6B49C8"
+    },
+    {
+      "order": 2,
+      "value": 8,
+      "operatorType": ">=",
+      "colorHex": "#D8001D"
+    },
+    {
+      "order": 3,
+      "value": 6,
+      "operatorType": ">=",
+      "colorHex": "#F85900"
+    },
+    {
+      "order": 4,
+      "value": 3,
+      "operatorType": ">=",
+      "colorHex": "#F7E400"
+    },
+    {
+      "order": 5,
+      "value": 3,
+      "operatorType": "<",
+      "colorHex": "#289500"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "count",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

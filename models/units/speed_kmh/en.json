@@ -1,0 +1,16 @@
+{
+  "title": "Kilometers per hour (km/h)",
+  "description": "Measure and display values in km/h.",
+  "subUnits": {
+    "km_h": {
+      "title": "Kilometers per hour",
+      "abbreviation": "km/h"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Kilometers per hour",
+      "km/h"
+    ]
+  }
+}

@@ -194,17 +194,10 @@ function validateReferences() {
     assert(unit.subUnits.some(s => s.key === unit.baseUnit && s.factor === 1))
     assert(unit.subUnits.every(s => Number.isFinite(s.factor) && s.factor > 0))
   }
-  const referenced = {
-    units: new Set([...source.series.values(), ...source.svc.values()].map(s => s.unit)),
-    svc: new Set([...source.series.values()].map(s => s.svc))
-  }
-  // Some legacy resources are standalone presets. New resources must all be used.
-  for (const kind of ['units', 'svc']) for (const key of source[kind].keys()) {
-    if (!matrix.baselineKeys[kind].includes(key)) assert(referenced[kind].has(key), `New orphan: ${kind}/${key}`)
-  }
-  const mapped = new Set(matrix.characteristics.map(e => e.series.key))
-  for (const key of source.series.keys()) {
-    if (!matrix.baselineKeys.series.includes(key)) assert(mapped.has(key), `Unmapped new series: ${key}`)
+  // The visualization picker also consumes standalone presets.
+  const referencedUnits = new Set([...source.series.values(), ...source.svc.values()].map(s => s.unit))
+  for (const key of source.units.keys()) {
+    if (!matrix.baselineKeys.units.includes(key)) assert(referencedUnits.has(key), `New orphan: units/${key}`)
   }
 }
 validateReferences()

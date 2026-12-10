@@ -1,0 +1,10 @@
+{
+  "name": "Probabilidad de precipitación (%)",
+  "description": "Probabilidad de precipitación para el periodo del pronóstico que selecciones. Envía 65 para un 65 %.",
+  "seo": {
+    "keywords": [
+      "Probabilidad de precipitación",
+      "Tiempo de Apple"
+    ]
+  }
+}

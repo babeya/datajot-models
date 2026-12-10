@@ -85,6 +85,29 @@ export const requireEnum = (reporter, context, value, allowed, message) => {
   }
 }
 
+export const validateYAxisBounds = (reporter, context, bounds) => {
+  if (bounds === undefined || !requireArray(reporter, context, bounds, 'yAxisBounds must be an array')) {
+    return
+  }
+  const granularities = new Set()
+  bounds.forEach((value, index) => {
+    const path = `${context}[${index}]`
+    if (!requireObject(reporter, path, value, 'Expected an axis bounds object')) return
+    const { lowerBound, upperBound, granularity } = value
+    reporter.ensure(lowerBound !== undefined || upperBound !== undefined, `${path}: provide at least one bound`)
+    if (lowerBound !== undefined) reporter.ensure(Number.isFinite(lowerBound), `${path}: lowerBound must be finite`)
+    if (upperBound !== undefined) reporter.ensure(Number.isFinite(upperBound), `${path}: upperBound must be finite`)
+    if (lowerBound !== undefined && upperBound !== undefined) {
+      reporter.ensure(lowerBound < upperBound, `${path}: lowerBound must be less than upperBound`)
+    }
+    if (granularity !== undefined) {
+      requireEnum(reporter, path, granularity, ['raw', 'hour', 'day', 'week', 'month'], 'Invalid granularity')
+    }
+    reporter.ensure(!granularities.has(granularity), `${path}: duplicate bounds for this granularity`)
+    granularities.add(granularity)
+  })
+}
+
 export const validateSeoKeywords = (reporter, context, seo) => {
   if (!requireObject(reporter, context, seo, 'seo must be an object')) {
     return

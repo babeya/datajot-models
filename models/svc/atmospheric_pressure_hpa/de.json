@@ -1,29 +1,26 @@
 {
   "label": "Luftdruck (hPa)",
-  "description": "Änderungen des Luftdrucks für die Wetterüberwachung verfolgen",
-  "seo": {
-    "keywords": [
-      "luftdruck",
-      "wetter",
-      "barometrisch",
-      "überwachung"
-    ]
-  },
+  "description": "Beschreibende Bereiche für den Luftdruck auf Meereshöhe. Der Verlauf zeigt Druckänderungen.",
   "thresholds": {
     "1": {
-      "label": "Sehr niedrig"
+      "label": "Sehr hoch"
     },
     "2": {
-      "label": "Niedrig"
-    },
-    "3": {
-      "label": "Normal"
-    },
-    "4": {
       "label": "Hoch"
     },
+    "3": {
+      "label": "Mittlerer Bereich"
+    },
+    "4": {
+      "label": "Niedrig"
+    },
     "5": {
-      "label": "Sehr hoch"
+      "label": "Sehr niedrig"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Luftdruck (hPa)"
+    ]
   }
 }

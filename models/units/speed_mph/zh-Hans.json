@@ -1,0 +1,16 @@
+{
+  "title": "英里每小时 (mph)",
+  "description": "以 mph 为单位记录和显示数值。",
+  "subUnits": {
+    "mph": {
+      "title": "英里每小时",
+      "abbreviation": "mph"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "英里每小时",
+      "mph"
+    ]
+  }
+}

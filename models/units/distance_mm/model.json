@@ -1,0 +1,14 @@
+{
+  "key": "distance_mm",
+  "type": "unit",
+  "category": "length",
+  "system": "metric",
+  "baseUnit": "mm",
+  "subUnits": [
+    {
+      "key": "mm",
+      "factor": 1,
+      "abbreviation": "mm"
+    }
+  ]
+}

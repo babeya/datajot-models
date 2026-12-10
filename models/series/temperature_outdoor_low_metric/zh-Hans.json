@@ -1,0 +1,10 @@
+{
+  "name": "每日最低气温 (°C)",
+  "description": "Apple 天气的每日预报最低气温，单位为 °C。",
+  "seo": {
+    "keywords": [
+      "每日最低气温",
+      "Apple 天气"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "atmospheric_pressure_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "barometer",
+  "color": "#64748B",
+  "graphType": "line",
+  "aggregationMethod": "average",
+  "unit": "pressure_inhg",
+  "decimalPrecision": 1,
+  "svc": "atmospheric_pressure_inhg"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pulgada de mercurio (inHg)",
+  "description": "Mide y muestra valores en inHg.",
+  "subUnits": {
+    "inHg": {
+      "title": "Pulgada de mercurio",
+      "abbreviation": "inHg"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Pulgada de mercurio",
+      "inHg"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "key": "precipitation_amount_in",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 0.0,
+      "operatorType": "<=",
+      "colorHex": "#64748B"
+    },
+    {
+      "order": 2,
+      "value": 1.1811023622047245,
+      "operatorType": ">=",
+      "colorHex": "#6D28D9"
+    },
+    {
+      "order": 3,
+      "value": 0.5905511811023623,
+      "operatorType": ">=",
+      "colorHex": "#1D4ED8"
+    },
+    {
+      "order": 4,
+      "value": 0.1968503937007874,
+      "operatorType": ">=",
+      "colorHex": "#0284C7"
+    },
+    {
+      "order": 5,
+      "value": 0.03937007874015748,
+      "operatorType": ">=",
+      "colorHex": "#38BDF8"
+    },
+    {
+      "order": 6,
+      "value": 0.03937007874015748,
+      "operatorType": "<",
+      "colorHex": "#7DD3FC"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "distance_in",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

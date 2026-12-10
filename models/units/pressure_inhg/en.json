@@ -1,0 +1,16 @@
+{
+  "title": "Inch of mercury (inHg)",
+  "description": "Measure and display values in inHg.",
+  "subUnits": {
+    "inHg": {
+      "title": "Inch of mercury",
+      "abbreviation": "inHg"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Inch of mercury",
+      "inHg"
+    ]
+  }
+}

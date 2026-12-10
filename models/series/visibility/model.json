@@ -3,8 +3,10 @@
   "type": "series",
   "category": "environment",
   "icon": "eye.fill",
-  "unit": "distance_metric",
+  "unit": "distance_km",
   "color": "#6366F1",
   "graphType": "line",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 1,
+  "svc": "visibility_km"
 }

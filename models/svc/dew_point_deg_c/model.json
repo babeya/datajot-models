@@ -1,0 +1,50 @@
+{
+  "key": "dew_point_deg_c",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 23.88888888888889,
+      "operatorType": ">=",
+      "colorHex": "#B91C1C"
+    },
+    {
+      "order": 2,
+      "value": 21.11111111111111,
+      "operatorType": ">=",
+      "colorHex": "#F97316"
+    },
+    {
+      "order": 3,
+      "value": 18.333333333333332,
+      "operatorType": ">=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 4,
+      "value": 12.777777777777779,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 5,
+      "value": 12.777777777777779,
+      "operatorType": "<",
+      "colorHex": "#2563EB"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "temperature_metric",
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

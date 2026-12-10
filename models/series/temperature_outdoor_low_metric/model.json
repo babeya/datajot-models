@@ -1,0 +1,12 @@
+{
+  "key": "temperature_outdoor_low_metric",
+  "type": "series",
+  "category": "environment",
+  "icon": "thermometer.low",
+  "color": "#3B82F6",
+  "graphType": "line",
+  "aggregationMethod": "min",
+  "unit": "temperature_metric",
+  "decimalPrecision": 0,
+  "svc": "outside_temp_deg_c"
+}

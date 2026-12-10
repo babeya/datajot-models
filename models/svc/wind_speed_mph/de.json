@@ -1,0 +1,35 @@
+{
+  "label": "Windgeschwindigkeit (mph)",
+  "description": "Mittlere Windgeschwindigkeit in Gruppen der Beaufortskala.",
+  "thresholds": {
+    "1": {
+      "label": "Orkanstärke"
+    },
+    "2": {
+      "label": "Sturm"
+    },
+    "3": {
+      "label": "Stürmischer Wind"
+    },
+    "4": {
+      "label": "Steifer Wind"
+    },
+    "5": {
+      "label": "Starker Wind"
+    },
+    "6": {
+      "label": "Brise"
+    },
+    "7": {
+      "label": "Leichte Brise"
+    },
+    "8": {
+      "label": "Windstill"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Windgeschwindigkeit (mph)"
+    ]
+  }
+}

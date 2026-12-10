@@ -1,0 +1,16 @@
+{
+  "title": "Millas por hora (mph)",
+  "description": "Mide y muestra valores en mph.",
+  "subUnits": {
+    "mph": {
+      "title": "Millas por hora",
+      "abbreviation": "mph"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Millas por hora",
+      "mph"
+    ]
+  }
+}

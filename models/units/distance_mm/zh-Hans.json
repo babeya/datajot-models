@@ -1,0 +1,16 @@
+{
+  "title": "毫米 (mm)",
+  "description": "以 mm 为单位记录和显示数值。",
+  "subUnits": {
+    "mm": {
+      "abbreviation": "mm",
+      "title": "毫米"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "毫米",
+      "mm"
+    ]
+  }
+}

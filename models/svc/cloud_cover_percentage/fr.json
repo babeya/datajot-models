@@ -1,0 +1,29 @@
+{
+  "label": "Couverture nuageuse",
+  "description": "Repères descriptifs pour la part du ciel couverte par les nuages.",
+  "thresholds": {
+    "1": {
+      "label": "Dégagé"
+    },
+    "2": {
+      "label": "Couvert"
+    },
+    "3": {
+      "label": "Très nuageux"
+    },
+    "4": {
+      "label": "Nuageux"
+    },
+    "5": {
+      "label": "Partiellement nuageux"
+    },
+    "6": {
+      "label": "Peu nuageux"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Couverture nuageuse"
+    ]
+  }
+}

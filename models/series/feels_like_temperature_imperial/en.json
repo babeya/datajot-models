@@ -1,0 +1,10 @@
+{
+  "name": "Feels-Like Temperature (°F)",
+  "description": "Feels-like temperature from Apple Weather in °F.",
+  "seo": {
+    "keywords": [
+      "Feels-Like Temperature",
+      "Apple Weather"
+    ]
+  }
+}

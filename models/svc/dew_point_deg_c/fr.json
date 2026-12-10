@@ -1,0 +1,26 @@
+{
+  "label": "Point de rosée (°C)",
+  "description": "Point de rosée extérieur avec des repères de moiteur en été.",
+  "thresholds": {
+    "1": {
+      "label": "Suffocant"
+    },
+    "2": {
+      "label": "Très lourd"
+    },
+    "3": {
+      "label": "Lourd"
+    },
+    "4": {
+      "label": "Humide"
+    },
+    "5": {
+      "label": "Air plus sec"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Point de rosée (°C)"
+    ]
+  }
+}

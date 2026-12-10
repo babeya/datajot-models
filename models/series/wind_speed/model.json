@@ -3,8 +3,10 @@
   "type": "series",
   "category": "environment",
   "icon": "wind",
-  "unit": "speed_metric",
+  "unit": "speed_kmh",
   "color": "#38BDF8",
   "graphType": "line",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "decimalPrecision": 0,
+  "svc": "wind_speed_kmh"
 }

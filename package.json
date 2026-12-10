@@ -7,7 +7,8 @@
     "validate:models": "node scripts/validate_models_structure.js",
     "validate:output": "node scripts/validate_output_models.js",
     "validate:homekit": "node scripts/validate_homekit.js",
-    "validate": "npm run validate:models && npm run validate:output && npm run validate:homekit"
+    "validate:weather": "node scripts/validate_apple_weather.js",
+    "validate": "npm run validate:models && npm run validate:output && npm run validate:homekit && npm run validate:weather"
   },
   "description": "Models of Datajot",
   "main": "index.js",

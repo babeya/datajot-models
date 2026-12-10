@@ -1,0 +1,16 @@
+{
+  "title": "英里 (mi)",
+  "description": "以 mi 为单位记录和显示数值。",
+  "subUnits": {
+    "mi": {
+      "abbreviation": "mi",
+      "title": "英里"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "英里",
+      "mi"
+    ]
+  }
+}

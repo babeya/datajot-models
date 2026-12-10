@@ -1,0 +1,24 @@
+{
+  "key": "outdoor_air_quality_local_index",
+  "type": "visualizationConfig",
+  "thresholds": [],
+  "thresholdAxisLabelDisplayMode": "value",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "count",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}
