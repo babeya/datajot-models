@@ -1,0 +1,18 @@
+{
+  "title": "降水量（毫米）",
+  "description": "以毫米为单位测量降水量，不自动切换单位。",
+  "subUnits": {
+    "mm": {
+      "title": "毫米",
+      "abbreviation": "mm"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "降水",
+      "毫米",
+      "mm",
+      "降雨"
+    ]
+  }
+}

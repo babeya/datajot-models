@@ -5,7 +5,7 @@
   "icon": "cloud.rain.fill",
   "color": "#2563EB",
   "graphType": "bar",
-  "aggregationMethod": "average",
+  "aggregationMethod": "last",
   "unit": "distance_in",
   "decimalPrecision": 1,
   "svc": "precipitation_amount_in"

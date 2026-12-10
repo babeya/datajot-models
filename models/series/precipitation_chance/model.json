@@ -2,11 +2,11 @@
   "key": "precipitation_chance",
   "type": "series",
   "category": "environment",
-  "icon": "cloud.rain",
-  "color": "#0EA5E9",
-  "graphType": "line",
-  "aggregationMethod": "average",
+  "icon": "umbrella.fill",
   "unit": "percentage",
+  "color": "#2563EB",
+  "graphType": "line",
+  "aggregationMethod": "last",
   "decimalPrecision": 0,
   "svc": "precipitation_chance_percentage"
 }

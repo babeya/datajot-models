@@ -1,10 +1,11 @@
 {
-  "name": "Probabilité de précipitations (%)",
-  "description": "Probabilité de précipitations pour la période de prévision choisie. Envoyez 65 pour 65 %.",
+  "name": "Risque de précipitations",
+  "description": "Enregistrez la probabilité de précipitations prévue sous forme de nombre de 0 à 100.",
   "seo": {
     "keywords": [
-      "Probabilité de précipitations",
-      "Météo Apple"
+      "risque de précipitations",
+      "probabilité de pluie",
+      "prévisions météo"
     ]
   }
 }

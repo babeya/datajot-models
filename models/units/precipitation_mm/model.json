@@ -1,5 +1,5 @@
 {
-  "key": "distance_mm",
+  "key": "precipitation_mm",
   "type": "unit",
   "category": "length",
   "system": "metric",

@@ -199,6 +199,17 @@ function validateReferences() {
   for (const key of source.units.keys()) {
     if (!matrix.baselineKeys.units.includes(key)) assert(referencedUnits.has(key), `New orphan: units/${key}`)
   }
+  const mapped = new Set(matrix.characteristics.map(e => e.series.key))
+  // Apple Weather templates have their own integration contract.
+  const standaloneWeather = new Set(matrix.standaloneWeatherSeries)
+  for (const key of standaloneWeather) {
+    assert(source.series.has(key) && !mapped.has(key), `Invalid standalone weather series: ${key}`)
+  }
+  for (const key of source.series.keys()) {
+    if (!matrix.baselineKeys.series.includes(key)) {
+      assert(mapped.has(key) || standaloneWeather.has(key), `Unmapped new series: ${key}`)
+    }
+  }
 }
 validateReferences()
 

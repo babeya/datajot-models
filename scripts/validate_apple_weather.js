@@ -12,7 +12,7 @@ const pairedTemplates = [
   [['wind_speed', 'km_h', 0, 'wind_speed_kmh'], ['wind_speed_imperial', 'mph', 0, 'wind_speed_mph']],
   [['atmospheric_pressure', 'hPa', 0, 'atmospheric_pressure_hpa'], ['atmospheric_pressure_imperial', 'inHg', 1, 'atmospheric_pressure_inhg']],
   [['visibility', 'km', 1, 'visibility_km'], ['visibility_imperial', 'mi', 1, 'visibility_mi']],
-  [['rainfall', 'mm', 1, 'precipitation_amount_mm'], ['precipitation_amount_imperial', 'in', 1, 'precipitation_amount_in']]
+  [['precipitation_amount', 'mm', 1, 'precipitation_amount_mm'], ['precipitation_amount_imperial', 'in', 1, 'precipitation_amount_in']]
 ]
 const sharedTemplates = [
   ['wind_direction', 'degree', 0, 'wind_direction_degrees'],
@@ -109,6 +109,9 @@ for (const lang of LANGUAGES) {
   assert.equal(seriesByKey.get('wind_gust').svc.key, 'wind_gust_ms')
   assert.equal(profiles.get('outdoor_humidity_percentage').thresholds.length, 6)
 
+  for (const key of ['precipitation_amount', 'precipitation_amount_imperial', 'precipitation_chance']) {
+    assert.equal(seriesByKey.get(key).aggregationMethod, 'last', `${lang}/${key}: use the latest reading per interval`)
+  }
   for (const key of ['precipitation_amount_mm', 'precipitation_amount_in', 'precipitation_chance_percentage']) {
     const profile = profiles.get(key)
     assert.notEqual(match(profile, 0).label, match(profile, 0.01).label, `${lang}/${key}: distinguish zero from traces`)

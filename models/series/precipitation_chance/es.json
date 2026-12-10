@@ -1,10 +1,11 @@
 {
-  "name": "Probabilidad de precipitación (%)",
-  "description": "Probabilidad de precipitación para el periodo del pronóstico que selecciones. Envía 65 para un 65 %.",
+  "name": "Probabilidad de precipitación",
+  "description": "Registra la probabilidad de precipitación prevista como un número de 0 a 100.",
   "seo": {
     "keywords": [
-      "Probabilidad de precipitación",
-      "Tiempo de Apple"
+      "probabilidad de precipitación",
+      "probabilidad de lluvia",
+      "previsión del tiempo"
     ]
   }
 }

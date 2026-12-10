@@ -69,7 +69,7 @@ precipitation, pressure and distance units independently. [Apple Weather unit se
 | Wind Speed | `wind_speed` | km/h | `wind_speed_imperial` | mph | 0 / 0 |
 | Pressure | `atmospheric_pressure` | hPa | `atmospheric_pressure_imperial` | inHg | 0 / 1 |
 | Visibility | `visibility` | km | `visibility_imperial` | mi | 1 / 1 |
-| Precipitation Amount | `rainfall` | mm | `precipitation_amount_imperial` | in | 1 / 1 |
+| Precipitation Amount | `precipitation_amount` | mm | `precipitation_amount_imperial` | in | 1 / 1 |
 
 Both selections use these templates for details with the same unit.
 
@@ -109,6 +109,7 @@ The [weather visualization guide](docs/apple-weather-visualizations.md)
 lists the bands, the air quality conversion, and the standalone weather presets.
 
 Existing series keep their saved unit. A series created from an earlier version
-of `wind_speed` may expect m/s, and earlier `rainfall` and `visibility` series
-may expect m. Convert to the unit saved in the destination series. To migrate
-historical entries to the new units, convert their recorded values too.
+of `wind_speed` may expect m/s, and earlier `visibility` series may expect m.
+The general-purpose `rainfall` template expects m. Convert to the unit saved in
+the destination series. To migrate historical entries to the new units, convert
+their recorded values too.

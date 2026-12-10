@@ -1,5 +1,5 @@
 {
-  "description": "Suivez les précipitations en millimètres depuis des données météo ou un pluviomètre.",
+  "description": "Suivez le cumul de pluie depuis des données météo ou un pluviomètre.",
   "seo": {
     "keywords": [
       "pluie",
@@ -8,5 +8,5 @@
       "environnement"
     ]
   },
-  "name": "Quantité de précipitations (mm)"
+  "name": "Pluie"
 }

@@ -1,5 +1,5 @@
 {
-  "description": "Track precipitation in millimeters using the amount from a weather forecast or the rainfall measured by a rain gauge.",
+  "description": "Track rainfall accumulation from forecast data or a rain gauge.",
   "seo": {
     "keywords": [
       "rain",
@@ -8,5 +8,5 @@
       "weather"
     ]
   },
-  "name": "Precipitation Amount (mm)"
+  "name": "Rainfall"
 }

@@ -42,7 +42,7 @@
   "thresholdAxisLabelDisplayMode": "valueAndLabel",
   "autoScaleYAxis": true,
   "includesEmptyAggregates": false,
-  "unit": "distance_mm",
+  "unit": "precipitation_mm",
   "yAxisBounds": [
     {
       "lowerBound": 0
