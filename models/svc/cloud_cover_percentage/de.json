@@ -1,0 +1,29 @@
+{
+  "label": "Wolkenbedeckung",
+  "description": "Beschreibende Bereiche für den von Wolken bedeckten Anteil des Himmels.",
+  "thresholds": {
+    "1": {
+      "label": "Wolkenlos"
+    },
+    "2": {
+      "label": "Bedeckt"
+    },
+    "3": {
+      "label": "Stark bewölkt"
+    },
+    "4": {
+      "label": "Bewölkt"
+    },
+    "5": {
+      "label": "Teilweise bewölkt"
+    },
+    "6": {
+      "label": "Leicht bewölkt"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Wolkenbedeckung"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "label": "Atmospheric Pressure (inHg)",
+  "description": "Descriptive bands for sea-level pressure. Use the chart to see pressure changes over time.",
+  "thresholds": {
+    "1": {
+      "label": "Very high"
+    },
+    "2": {
+      "label": "High"
+    },
+    "3": {
+      "label": "Midrange"
+    },
+    "4": {
+      "label": "Low"
+    },
+    "5": {
+      "label": "Very low"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Atmospheric Pressure (inHg)"
+    ]
+  }
+}

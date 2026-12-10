@@ -1,0 +1,50 @@
+{
+  "key": "dew_point_deg_f",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 75,
+      "operatorType": ">=",
+      "colorHex": "#B91C1C"
+    },
+    {
+      "order": 2,
+      "value": 70,
+      "operatorType": ">=",
+      "colorHex": "#F97316"
+    },
+    {
+      "order": 3,
+      "value": 65,
+      "operatorType": ">=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 4,
+      "value": 55,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 5,
+      "value": 55,
+      "operatorType": "<",
+      "colorHex": "#2563EB"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "temperature_imperial",
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

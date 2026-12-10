@@ -1,0 +1,10 @@
+{
+  "name": "Dirección del viento (°)",
+  "description": "Dirección de procedencia del viento, en grados desde el norte en sentido horario.",
+  "seo": {
+    "keywords": [
+      "Dirección del viento",
+      "Tiempo de Apple"
+    ]
+  }
+}

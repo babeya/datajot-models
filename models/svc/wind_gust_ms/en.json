@@ -1,0 +1,32 @@
+{
+  "label": "Wind Gusts (m/s)",
+  "description": "Descriptive bands for gust speeds. Each interval keeps its highest gust.",
+  "thresholds": {
+    "1": {
+      "label": "Extreme"
+    },
+    "2": {
+      "label": "Severe"
+    },
+    "3": {
+      "label": "Very strong"
+    },
+    "4": {
+      "label": "Strong"
+    },
+    "5": {
+      "label": "Moderate"
+    },
+    "6": {
+      "label": "Light"
+    },
+    "7": {
+      "label": "Very light"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Wind Gusts (m/s)"
+    ]
+  }
+}

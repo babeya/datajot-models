@@ -1,0 +1,26 @@
+{
+  "label": "Presión atmosférica (inHg)",
+  "description": "Tramos descriptivos para la presión a nivel del mar. El gráfico muestra su evolución.",
+  "thresholds": {
+    "1": {
+      "label": "Muy alta"
+    },
+    "2": {
+      "label": "Alta"
+    },
+    "3": {
+      "label": "Intermedia"
+    },
+    "4": {
+      "label": "Baja"
+    },
+    "5": {
+      "label": "Muy baja"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Presión atmosférica (inHg)"
+    ]
+  }
+}

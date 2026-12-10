@@ -1,29 +1,26 @@
 {
   "label": "Presión atmosférica (hPa)",
-  "description": "Registra los cambios de presión atmosférica para el seguimiento meteorológico",
-  "seo": {
-    "keywords": [
-      "presión atmosférica",
-      "tiempo",
-      "barométrica",
-      "seguimiento"
-    ]
-  },
+  "description": "Tramos descriptivos para la presión a nivel del mar. El gráfico muestra su evolución.",
   "thresholds": {
     "1": {
-      "label": "Muy baja"
+      "label": "Muy alta"
     },
     "2": {
-      "label": "Baja"
-    },
-    "3": {
-      "label": "Normal"
-    },
-    "4": {
       "label": "Alta"
     },
+    "3": {
+      "label": "Intermedia"
+    },
+    "4": {
+      "label": "Baja"
+    },
     "5": {
-      "label": "Muy alta"
+      "label": "Muy baja"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Presión atmosférica (hPa)"
+    ]
   }
 }

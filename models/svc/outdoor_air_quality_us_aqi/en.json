@@ -1,0 +1,29 @@
+{
+  "label": "Outdoor Air Quality (U.S. AQI)",
+  "description": "EPA bands and colors for readings reported on the U.S. AQI scale.",
+  "thresholds": {
+    "1": {
+      "label": "Good"
+    },
+    "2": {
+      "label": "Moderate"
+    },
+    "3": {
+      "label": "Unhealthy for sensitive groups"
+    },
+    "4": {
+      "label": "Unhealthy"
+    },
+    "5": {
+      "label": "Very unhealthy"
+    },
+    "6": {
+      "label": "Hazardous"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Outdoor Air Quality (U.S. AQI)"
+    ]
+  }
+}

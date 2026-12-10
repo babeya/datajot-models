@@ -1,0 +1,29 @@
+{
+  "label": "Precipitation Amount (in)",
+  "description": "Compare amounts for the same forecast or observation period. The maximum highlights the wettest interval.",
+  "thresholds": {
+    "1": {
+      "label": "None"
+    },
+    "2": {
+      "label": "Large total"
+    },
+    "3": {
+      "label": "Substantial total"
+    },
+    "4": {
+      "label": "Moderate total"
+    },
+    "5": {
+      "label": "Small total"
+    },
+    "6": {
+      "label": "Trace amount"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Precipitation Amount (in)"
+    ]
+  }
+}

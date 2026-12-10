@@ -6,5 +6,7 @@
   "unit": "percentage",
   "color": "#94A3B8",
   "graphType": "area",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "svc": "cloud_cover_percentage",
+  "decimalPrecision": 0
 }

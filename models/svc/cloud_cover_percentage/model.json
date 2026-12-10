@@ -1,0 +1,62 @@
+{
+  "key": "cloud_cover_percentage",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 0,
+      "operatorType": "<=",
+      "colorHex": "#38BDF8"
+    },
+    {
+      "order": 2,
+      "value": 100,
+      "operatorType": ">=",
+      "colorHex": "#334155"
+    },
+    {
+      "order": 3,
+      "value": 87.5,
+      "operatorType": ">=",
+      "colorHex": "#475569"
+    },
+    {
+      "order": 4,
+      "value": 50,
+      "operatorType": ">=",
+      "colorHex": "#64748B"
+    },
+    {
+      "order": 5,
+      "value": 25,
+      "operatorType": ">=",
+      "colorHex": "#94A3B8"
+    },
+    {
+      "order": 6,
+      "value": 25,
+      "operatorType": "<",
+      "colorHex": "#7DD3FC"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": false,
+  "includesEmptyAggregates": false,
+  "unit": "percentage",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0,
+      "upperBound": 100
+    }
+  ],
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

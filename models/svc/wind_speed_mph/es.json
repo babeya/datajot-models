@@ -1,0 +1,35 @@
+{
+  "label": "Velocidad del viento (mph)",
+  "description": "Velocidad sostenida del viento agrupada según la escala de Beaufort.",
+  "thresholds": {
+    "1": {
+      "label": "Fuerza de huracán"
+    },
+    "2": {
+      "label": "Viento de tormenta"
+    },
+    "3": {
+      "label": "Temporal"
+    },
+    "4": {
+      "label": "Viento muy fuerte"
+    },
+    "5": {
+      "label": "Viento fuerte"
+    },
+    "6": {
+      "label": "Brisa"
+    },
+    "7": {
+      "label": "Brisa ligera"
+    },
+    "8": {
+      "label": "Calma"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Velocidad del viento (mph)"
+    ]
+  }
+}

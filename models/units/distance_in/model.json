@@ -1,0 +1,14 @@
+{
+  "key": "distance_in",
+  "type": "unit",
+  "category": "length",
+  "system": "imperial",
+  "baseUnit": "in",
+  "subUnits": [
+    {
+      "key": "in",
+      "factor": 1,
+      "abbreviation": "in"
+    }
+  ]
+}

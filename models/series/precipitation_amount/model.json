@@ -7,5 +7,6 @@
   "color": "#0891B2",
   "graphType": "bar",
   "aggregationMethod": "last",
-  "decimalPrecision": 1
+  "decimalPrecision": 1,
+  "svc": "precipitation_amount_mm"
 }

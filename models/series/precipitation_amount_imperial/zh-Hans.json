@@ -1,0 +1,10 @@
+{
+  "name": "降水量 (in)",
+  "description": "Apple 天气在快捷指令返回的时段内的降水量，单位为 in。",
+  "seo": {
+    "keywords": [
+      "降水量",
+      "Apple 天气"
+    ]
+  }
+}

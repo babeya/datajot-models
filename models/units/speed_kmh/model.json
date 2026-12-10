@@ -1,0 +1,14 @@
+{
+  "key": "speed_kmh",
+  "type": "unit",
+  "category": "speed",
+  "system": "metric",
+  "baseUnit": "km_h",
+  "subUnits": [
+    {
+      "key": "km_h",
+      "factor": 1,
+      "abbreviation": "km/h"
+    }
+  ]
+}

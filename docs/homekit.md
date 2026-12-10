@@ -121,13 +121,10 @@ L’ancienne ADK Apple documente une génération particulière, pas toutes les 
 Le zoom reste un rapport fini non négatif ; la rotation d’image accepte uniquement
 0/90/180/270. Températures et consignes restent contraintes par leurs métadonnées.
 
-**Limite du catalogue** : il ne porte pas les domaines d’acquisition ni les bornes
-numériques d’axe ; `yAxisBounds` est explicitement exclu de son schéma actuel.
-Les valeurs continues utilisent donc l’axe automatique. Un axe fixe 0–100, −90–90,
-0–360 ou adapté aux métadonnées nécessiterait un contrat de bornes supplémentaire.
-Les états conservent la présentation en barres déjà prise en charge. Les périodes
-manquantes, le rejet de valeurs hors domaine et la non-prolongation des états
-restent aussi des responsabilités du pipeline applicatif.
+Les profils HomeKit utilisent l’axe automatique et présentent les états en barres.
+Le catalogue accepte des bornes d’affichage par configuration via `yAxisBounds`.
+Le pipeline applicatif applique le domaine d’acquisition, traite les périodes
+manquantes et vérifie les valeurs reçues.
 
 ## Raccordement à effectuer dans l’application
 

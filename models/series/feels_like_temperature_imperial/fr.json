@@ -1,0 +1,10 @@
+{
+  "name": "Température ressentie (°F)",
+  "description": "Température ressentie de Météo Apple, en °F.",
+  "seo": {
+    "keywords": [
+      "Température ressentie",
+      "Météo Apple"
+    ]
+  }
+}

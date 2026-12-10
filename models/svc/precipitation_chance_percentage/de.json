@@ -1,0 +1,29 @@
+{
+  "label": "Niederschlagswahrscheinlichkeit",
+  "description": "Wahrscheinlichkeit für Niederschlag im gewählten Vorhersagezeitraum.",
+  "thresholds": {
+    "1": {
+      "label": "Keine"
+    },
+    "2": {
+      "label": "Sicher"
+    },
+    "3": {
+      "label": "Sehr wahrscheinlich"
+    },
+    "4": {
+      "label": "Wahrscheinlich"
+    },
+    "5": {
+      "label": "Möglich"
+    },
+    "6": {
+      "label": "Gering"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Niederschlagswahrscheinlichkeit"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "label": "Außenluftfeuchtigkeit",
+  "description": "Beschreibende Bereiche für die relative Luftfeuchtigkeit im Freien.",
+  "thresholds": {
+    "1": {
+      "label": "Fast gesättigt"
+    },
+    "2": {
+      "label": "Sehr hoch"
+    },
+    "3": {
+      "label": "Hoch"
+    },
+    "4": {
+      "label": "Mäßig"
+    },
+    "5": {
+      "label": "Gering"
+    },
+    "6": {
+      "label": "Sehr gering"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Außenluftfeuchtigkeit"
+    ]
+  }
+}

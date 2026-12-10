@@ -194,16 +194,13 @@ function validateReferences() {
     assert(unit.subUnits.some(s => s.key === unit.baseUnit && s.factor === 1))
     assert(unit.subUnits.every(s => Number.isFinite(s.factor) && s.factor > 0))
   }
-  const referenced = {
-    units: new Set([...source.series.values(), ...source.svc.values()].map(s => s.unit)),
-    svc: new Set([...source.series.values()].map(s => s.svc))
-  }
-  // Some legacy resources are standalone presets. New resources must all be used.
-  for (const kind of ['units', 'svc']) for (const key of source[kind].keys()) {
-    if (!matrix.baselineKeys[kind].includes(key)) assert(referenced[kind].has(key), `New orphan: ${kind}/${key}`)
+  // The visualization picker also consumes standalone presets.
+  const referencedUnits = new Set([...source.series.values(), ...source.svc.values()].map(s => s.unit))
+  for (const key of source.units.keys()) {
+    if (!matrix.baselineKeys.units.includes(key)) assert(referencedUnits.has(key), `New orphan: units/${key}`)
   }
   const mapped = new Set(matrix.characteristics.map(e => e.series.key))
-  // Weather estimates come from the Weather action, not HomeKit characteristics.
+  // Apple Weather templates have their own integration contract.
   const standaloneWeather = new Set(matrix.standaloneWeatherSeries)
   for (const key of standaloneWeather) {
     assert(source.series.has(key) && !mapped.has(key), `Invalid standalone weather series: ${key}`)

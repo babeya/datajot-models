@@ -1,0 +1,26 @@
+{
+  "label": "UV-Index",
+  "description": "UV-Belastungsstufen der WHO. Pro Zeitraum wird der höchste Index angezeigt.",
+  "thresholds": {
+    "1": {
+      "label": "Extrem"
+    },
+    "2": {
+      "label": "Sehr hoch"
+    },
+    "3": {
+      "label": "Hoch"
+    },
+    "4": {
+      "label": "Mäßig"
+    },
+    "5": {
+      "label": "Niedrig"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "UV-Index"
+    ]
+  }
+}

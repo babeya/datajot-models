@@ -1,0 +1,10 @@
+{
+  "name": "Temperatura mínima diaria (°F)",
+  "description": "Mínima del pronóstico diario de Tiempo de Apple en °F.",
+  "seo": {
+    "keywords": [
+      "Temperatura mínima diaria",
+      "Tiempo de Apple"
+    ]
+  }
+}

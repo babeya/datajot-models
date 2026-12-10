@@ -1,0 +1,61 @@
+{
+  "key": "outdoor_air_quality_level",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 0,
+      "operatorType": "<=",
+      "colorHex": "#22C55E"
+    },
+    {
+      "order": 2,
+      "value": 1,
+      "operatorType": "<=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 3,
+      "value": 2,
+      "operatorType": "<=",
+      "colorHex": "#F97316"
+    },
+    {
+      "order": 4,
+      "value": 3,
+      "operatorType": "<=",
+      "colorHex": "#DC2626"
+    },
+    {
+      "order": 5,
+      "value": 4,
+      "operatorType": "<=",
+      "colorHex": "#9333EA"
+    },
+    {
+      "order": 6,
+      "value": 5,
+      "operatorType": "<=",
+      "colorHex": "#7E0023"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": false,
+  "includesEmptyAggregates": false,
+  "yAxisBounds": [
+    {
+      "lowerBound": 0,
+      "upperBound": 5
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": false,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

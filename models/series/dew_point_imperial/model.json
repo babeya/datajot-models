@@ -1,0 +1,12 @@
+{
+  "key": "dew_point_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "thermometer.and.liquid.waves",
+  "color": "#14B8A6",
+  "graphType": "area",
+  "aggregationMethod": "average",
+  "unit": "temperature_imperial",
+  "decimalPrecision": 0,
+  "svc": "dew_point_deg_f"
+}

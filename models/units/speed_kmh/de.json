@@ -1,0 +1,16 @@
+{
+  "title": "Kilometer pro Stunde (km/h)",
+  "description": "Werte in km/h messen und anzeigen.",
+  "subUnits": {
+    "km_h": {
+      "title": "Kilometer pro Stunde",
+      "abbreviation": "km/h"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Kilometer pro Stunde",
+      "km/h"
+    ]
+  }
+}

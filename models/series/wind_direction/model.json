@@ -1,0 +1,12 @@
+{
+  "key": "wind_direction",
+  "type": "series",
+  "category": "environment",
+  "icon": "location.north.circle",
+  "color": "#0EA5E9",
+  "graphType": "points",
+  "aggregationMethod": "last",
+  "unit": "angle_degrees",
+  "decimalPrecision": 0,
+  "svc": "wind_direction_degrees"
+}

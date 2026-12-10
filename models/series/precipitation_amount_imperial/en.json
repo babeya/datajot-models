@@ -1,0 +1,10 @@
+{
+  "name": "Precipitation Amount (in)",
+  "description": "Precipitation amount reported by Apple Weather in in for the period returned by Shortcuts.",
+  "seo": {
+    "keywords": [
+      "Precipitation Amount",
+      "Apple Weather"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "label": "Nivel de calidad del aire (0–5)",
+  "description": "Seis niveles del 0 (buena) al 5 (extremadamente mala). Introduce el nivel correspondiente a la categoría de la fuente.",
+  "thresholds": {
+    "1": {
+      "label": "Buena"
+    },
+    "2": {
+      "label": "Aceptable"
+    },
+    "3": {
+      "label": "Degradada"
+    },
+    "4": {
+      "label": "Mala"
+    },
+    "5": {
+      "label": "Muy mala"
+    },
+    "6": {
+      "label": "Extremadamente mala"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Nivel de calidad del aire (0–5)"
+    ]
+  }
+}

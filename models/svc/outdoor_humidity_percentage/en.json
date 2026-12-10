@@ -1,0 +1,29 @@
+{
+  "label": "Outdoor Humidity",
+  "description": "Descriptive bands for outdoor relative humidity.",
+  "thresholds": {
+    "1": {
+      "label": "Near saturation"
+    },
+    "2": {
+      "label": "Very high"
+    },
+    "3": {
+      "label": "High"
+    },
+    "4": {
+      "label": "Moderate"
+    },
+    "5": {
+      "label": "Low"
+    },
+    "6": {
+      "label": "Very low"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Outdoor Humidity"
+    ]
+  }
+}

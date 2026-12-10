@@ -1,29 +1,32 @@
 {
   "label": "Outdoor Temperature (°C)",
-  "description": "Track outdoor temperature in Celsius for weather awareness",
-  "seo": {
-    "keywords": [
-      "temperature",
-      "outdoor",
-      "celsius",
-      "weather"
-    ]
-  },
+  "description": "Descriptive bands for outdoor, feels-like and daily low or high temperatures.",
   "thresholds": {
     "1": {
-      "label": "Freezing"
+      "label": "Intense heat"
     },
     "2": {
-      "label": "Cold"
+      "label": "Hot"
     },
     "3": {
-      "label": "Mild"
-    },
-    "4": {
       "label": "Warm"
     },
+    "4": {
+      "label": "Mild"
+    },
     "5": {
-      "label": "Hot"
+      "label": "Cold"
+    },
+    "6": {
+      "label": "Freezing"
+    },
+    "7": {
+      "label": "Bitter cold"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Outdoor Temperature (°C)"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "label": "Taupunkt (°F)",
+  "description": "Taupunkt im Freien mit beschreibenden Bereichen für sommerliche Schwüle.",
+  "thresholds": {
+    "1": {
+      "label": "Drückend schwül"
+    },
+    "2": {
+      "label": "Sehr schwül"
+    },
+    "3": {
+      "label": "Schwül"
+    },
+    "4": {
+      "label": "Feucht"
+    },
+    "5": {
+      "label": "Trockenere Luft"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Taupunkt (°F)"
+    ]
+  }
+}

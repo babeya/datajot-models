@@ -1,0 +1,10 @@
+{
+  "name": "Niveau de qualité de l’air (0–5)",
+  "description": "Six niveaux de 0 (bon) à 5 (extrêmement mauvais). Envoyez le niveau correspondant à la catégorie sur l’échelle de la source.",
+  "seo": {
+    "keywords": [
+      "Niveau de qualité de l’air (0–5)",
+      "AQI"
+    ]
+  }
+}

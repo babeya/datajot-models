@@ -1,0 +1,26 @@
+{
+  "label": "Visibilidad (km)",
+  "description": "Tramos de distancia para la visibilidad exterior. El mínimo identifica el periodo de menor visibilidad.",
+  "thresholds": {
+    "1": {
+      "label": "Muy buena"
+    },
+    "2": {
+      "label": "Buena"
+    },
+    "3": {
+      "label": "Limitada"
+    },
+    "4": {
+      "label": "Reducida"
+    },
+    "5": {
+      "label": "Muy reducida"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Visibilidad (km)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "temperature_outdoor_high_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "thermometer.high",
+  "color": "#EF4444",
+  "graphType": "line",
+  "aggregationMethod": "max",
+  "unit": "temperature_imperial",
+  "decimalPrecision": 0,
+  "svc": "outside_temp_deg_f"
+}

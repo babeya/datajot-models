@@ -1,0 +1,16 @@
+{
+  "title": "Mille (mi)",
+  "description": "Mesurez et affichez les valeurs en mi.",
+  "subUnits": {
+    "mi": {
+      "abbreviation": "mi",
+      "title": "Mille"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Mille",
+      "mi"
+    ]
+  }
+}

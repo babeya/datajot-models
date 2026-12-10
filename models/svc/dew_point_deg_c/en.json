@@ -1,0 +1,26 @@
+{
+  "label": "Dew Point (°C)",
+  "description": "Outdoor dew point with descriptive summer humidity bands.",
+  "thresholds": {
+    "1": {
+      "label": "Oppressive"
+    },
+    "2": {
+      "label": "Very muggy"
+    },
+    "3": {
+      "label": "Muggy"
+    },
+    "4": {
+      "label": "Humid"
+    },
+    "5": {
+      "label": "Drier air"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Dew Point (°C)"
+    ]
+  }
+}

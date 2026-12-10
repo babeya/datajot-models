@@ -1,0 +1,16 @@
+{
+  "title": "Pulgada (in)",
+  "description": "Mide y muestra valores en in.",
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "Pulgada"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Pulgada",
+      "in"
+    ]
+  }
+}

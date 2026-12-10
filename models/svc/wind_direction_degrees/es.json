@@ -1,0 +1,38 @@
+{
+  "label": "Dirección del viento",
+  "description": "Ocho sectores de la brújula. Cada intervalo muestra la última dirección observada.",
+  "thresholds": {
+    "1": {
+      "label": "N"
+    },
+    "2": {
+      "label": "NO"
+    },
+    "3": {
+      "label": "O"
+    },
+    "4": {
+      "label": "SO"
+    },
+    "5": {
+      "label": "S"
+    },
+    "6": {
+      "label": "SE"
+    },
+    "7": {
+      "label": "E"
+    },
+    "8": {
+      "label": "NE"
+    },
+    "9": {
+      "label": "N"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Dirección del viento"
+    ]
+  }
+}

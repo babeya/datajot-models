@@ -1,0 +1,29 @@
+{
+  "label": "Außenluftqualität (US-AQI)",
+  "description": "Stufen und Farben der EPA für Messwerte nach der US-AQI-Skala.",
+  "thresholds": {
+    "1": {
+      "label": "Gut"
+    },
+    "2": {
+      "label": "Mäßig"
+    },
+    "3": {
+      "label": "Ungesund für empfindliche Gruppen"
+    },
+    "4": {
+      "label": "Ungesund"
+    },
+    "5": {
+      "label": "Sehr ungesund"
+    },
+    "6": {
+      "label": "Gefährlich"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Außenluftqualität (US-AQI)"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": "precipitation_chance_percentage",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 0,
+      "operatorType": "<=",
+      "colorHex": "#64748B"
+    },
+    {
+      "order": 2,
+      "value": 100,
+      "operatorType": ">=",
+      "colorHex": "#6D28D9"
+    },
+    {
+      "order": 3,
+      "value": 75,
+      "operatorType": ">=",
+      "colorHex": "#4F46E5"
+    },
+    {
+      "order": 4,
+      "value": 50,
+      "operatorType": ">=",
+      "colorHex": "#2563EB"
+    },
+    {
+      "order": 5,
+      "value": 25,
+      "operatorType": ">=",
+      "colorHex": "#0284C7"
+    },
+    {
+      "order": 6,
+      "value": 25,
+      "operatorType": "<",
+      "colorHex": "#38BDF8"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": false,
+  "includesEmptyAggregates": false,
+  "unit": "percentage",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0,
+      "upperBound": 100
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

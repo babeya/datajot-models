@@ -1,0 +1,73 @@
+{
+  "key": "wind_speed_kmh",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 117.72000000000001,
+      "operatorType": ">=",
+      "colorHex": "#7E22CE"
+    },
+    {
+      "order": 2,
+      "value": 88.2,
+      "operatorType": ">=",
+      "colorHex": "#DC2626"
+    },
+    {
+      "order": 3,
+      "value": 61.92,
+      "operatorType": ">=",
+      "colorHex": "#F97316"
+    },
+    {
+      "order": 4,
+      "value": 50.04,
+      "operatorType": ">=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 5,
+      "value": 28.8,
+      "operatorType": ">=",
+      "colorHex": "#16A34A"
+    },
+    {
+      "order": 6,
+      "value": 12.24,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 7,
+      "value": 1.08,
+      "operatorType": ">=",
+      "colorHex": "#38BDF8"
+    },
+    {
+      "order": 8,
+      "value": 1.08,
+      "operatorType": "<",
+      "colorHex": "#64748B"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "speed_kmh",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

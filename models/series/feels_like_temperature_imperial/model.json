@@ -1,0 +1,12 @@
+{
+  "key": "feels_like_temperature_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "thermometer.variable.and.figure",
+  "color": "#FB7185",
+  "graphType": "area",
+  "aggregationMethod": "average",
+  "unit": "temperature_imperial",
+  "decimalPrecision": 0,
+  "svc": "outside_temp_deg_f"
+}

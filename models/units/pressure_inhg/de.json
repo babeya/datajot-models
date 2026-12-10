@@ -1,0 +1,16 @@
+{
+  "title": "Zoll Quecksilbersäule (inHg)",
+  "description": "Werte in inHg messen und anzeigen.",
+  "subUnits": {
+    "inHg": {
+      "title": "Zoll Quecksilbersäule",
+      "abbreviation": "inHg"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Zoll Quecksilbersäule",
+      "inHg"
+    ]
+  }
+}

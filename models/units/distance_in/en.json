@@ -1,0 +1,16 @@
+{
+  "title": "Inch (in)",
+  "description": "Measure and display values in in.",
+  "subUnits": {
+    "in": {
+      "abbreviation": "in",
+      "title": "Inch"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Inch",
+      "in"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "key": "wind_gust_ms",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 33,
+      "operatorType": ">=",
+      "colorHex": "#7E22CE"
+    },
+    {
+      "order": 2,
+      "value": 25,
+      "operatorType": ">=",
+      "colorHex": "#DC2626"
+    },
+    {
+      "order": 3,
+      "value": 20,
+      "operatorType": ">=",
+      "colorHex": "#F97316"
+    },
+    {
+      "order": 4,
+      "value": 15,
+      "operatorType": ">=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 5,
+      "value": 10,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 6,
+      "value": 5,
+      "operatorType": ">=",
+      "colorHex": "#38BDF8"
+    },
+    {
+      "order": 7,
+      "value": 5,
+      "operatorType": "<",
+      "colorHex": "#64748B"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "speed_metric",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

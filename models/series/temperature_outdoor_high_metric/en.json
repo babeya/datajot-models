@@ -1,0 +1,10 @@
+{
+  "name": "Daily High Temperature (°C)",
+  "description": "Daily high from the Apple Weather forecast in °C.",
+  "seo": {
+    "keywords": [
+      "Daily High Temperature",
+      "Apple Weather"
+    ]
+  }
+}

@@ -1,29 +1,32 @@
 {
   "label": "Température extérieure (°C)",
-  "description": "Suivez la température extérieure en Celsius pour la surveillance météo",
-  "seo": {
-    "keywords": [
-      "température",
-      "extérieur",
-      "celsius",
-      "météo"
-    ]
-  },
+  "description": "Repères pour la température extérieure, le ressenti et les minimales et maximales du jour.",
   "thresholds": {
     "1": {
-      "label": "Glacial"
+      "label": "Chaleur intense"
     },
     "2": {
-      "label": "Froid"
+      "label": "Très chaud"
     },
     "3": {
-      "label": "Doux"
-    },
-    "4": {
       "label": "Chaud"
     },
+    "4": {
+      "label": "Doux"
+    },
     "5": {
-      "label": "Très chaud"
+      "label": "Froid"
+    },
+    "6": {
+      "label": "Sous zéro"
+    },
+    "7": {
+      "label": "Froid intense"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Température extérieure (°C)"
+    ]
   }
 }

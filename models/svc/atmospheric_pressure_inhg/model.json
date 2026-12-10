@@ -1,0 +1,50 @@
+{
+  "key": "atmospheric_pressure_inhg",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 30.415870587853142,
+      "operatorType": ">=",
+      "colorHex": "#9A3412"
+    },
+    {
+      "order": 2,
+      "value": 30.120570873407964,
+      "operatorType": ">=",
+      "colorHex": "#D97706"
+    },
+    {
+      "order": 3,
+      "value": 29.913861073296342,
+      "operatorType": ">=",
+      "colorHex": "#0D9488"
+    },
+    {
+      "order": 4,
+      "value": 29.529971444517614,
+      "operatorType": ">=",
+      "colorHex": "#0284C7"
+    },
+    {
+      "order": 5,
+      "value": 29.529971444517614,
+      "operatorType": "<",
+      "colorHex": "#4338CA"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "pressure_inhg",
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

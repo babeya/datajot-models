@@ -1,0 +1,26 @@
+{
+  "label": "Indice UV",
+  "description": "Catégories d’exposition UV de l’OMS. Chaque période conserve son indice maximal.",
+  "thresholds": {
+    "1": {
+      "label": "Extrême"
+    },
+    "2": {
+      "label": "Très élevé"
+    },
+    "3": {
+      "label": "Élevé"
+    },
+    "4": {
+      "label": "Modéré"
+    },
+    "5": {
+      "label": "Faible"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Indice UV"
+    ]
+  }
+}

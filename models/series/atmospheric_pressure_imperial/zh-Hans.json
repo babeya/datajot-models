@@ -1,0 +1,10 @@
+{
+  "name": "气压 (inHg)",
+  "description": "Apple 天气提供的气压，单位为 inHg。",
+  "seo": {
+    "keywords": [
+      "气压",
+      "Apple 天气"
+    ]
+  }
+}

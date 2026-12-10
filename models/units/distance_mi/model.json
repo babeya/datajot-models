@@ -1,0 +1,14 @@
+{
+  "key": "distance_mi",
+  "type": "unit",
+  "category": "length",
+  "system": "imperial",
+  "baseUnit": "mi",
+  "subUnits": [
+    {
+      "key": "mi",
+      "factor": 1,
+      "abbreviation": "mi"
+    }
+  ]
+}

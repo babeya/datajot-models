@@ -1,0 +1,16 @@
+{
+  "title": "Kilomètre (km)",
+  "description": "Mesurez et affichez les valeurs en km.",
+  "subUnits": {
+    "km": {
+      "abbreviation": "km",
+      "title": "Kilomètre"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Kilomètre",
+      "km"
+    ]
+  }
+}

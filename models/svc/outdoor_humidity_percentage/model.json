@@ -1,0 +1,62 @@
+{
+  "key": "outdoor_humidity_percentage",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 95,
+      "operatorType": ">=",
+      "colorHex": "#4F46E5"
+    },
+    {
+      "order": 2,
+      "value": 80,
+      "operatorType": ">=",
+      "colorHex": "#2563EB"
+    },
+    {
+      "order": 3,
+      "value": 60,
+      "operatorType": ">=",
+      "colorHex": "#0891B2"
+    },
+    {
+      "order": 4,
+      "value": 40,
+      "operatorType": ">=",
+      "colorHex": "#14B8A6"
+    },
+    {
+      "order": 5,
+      "value": 20,
+      "operatorType": ">=",
+      "colorHex": "#EAB308"
+    },
+    {
+      "order": 6,
+      "value": 20,
+      "operatorType": "<",
+      "colorHex": "#D97706"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": false,
+  "includesEmptyAggregates": false,
+  "unit": "percentage",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0,
+      "upperBound": 100
+    }
+  ],
+  "showAverage": true,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": true,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

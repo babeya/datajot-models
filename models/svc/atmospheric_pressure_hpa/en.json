@@ -1,29 +1,26 @@
 {
   "label": "Atmospheric Pressure (hPa)",
-  "description": "Track atmospheric pressure changes for weather monitoring",
-  "seo": {
-    "keywords": [
-      "atmospheric pressure",
-      "weather",
-      "barometric",
-      "monitoring"
-    ]
-  },
+  "description": "Descriptive bands for sea-level pressure. Use the chart to see pressure changes over time.",
   "thresholds": {
     "1": {
-      "label": "Very low"
+      "label": "Very high"
     },
     "2": {
-      "label": "Low"
-    },
-    "3": {
-      "label": "Normal"
-    },
-    "4": {
       "label": "High"
     },
+    "3": {
+      "label": "Midrange"
+    },
+    "4": {
+      "label": "Low"
+    },
     "5": {
-      "label": "Very high"
+      "label": "Very low"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Atmospheric Pressure (hPa)"
+    ]
   }
 }

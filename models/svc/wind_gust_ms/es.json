@@ -1,0 +1,32 @@
+{
+  "label": "Rachas de viento (m/s)",
+  "description": "Tramos descriptivos para las rachas. Se conserva la racha máxima de cada intervalo.",
+  "thresholds": {
+    "1": {
+      "label": "Extremas"
+    },
+    "2": {
+      "label": "Violentas"
+    },
+    "3": {
+      "label": "Muy fuertes"
+    },
+    "4": {
+      "label": "Fuertes"
+    },
+    "5": {
+      "label": "Moderadas"
+    },
+    "6": {
+      "label": "Débiles"
+    },
+    "7": {
+      "label": "Muy débiles"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Rachas de viento (m/s)"
+    ]
+  }
+}

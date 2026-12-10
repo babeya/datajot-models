@@ -1,0 +1,29 @@
+{
+  "label": "Humedad exterior",
+  "description": "Tramos descriptivos para la humedad relativa del aire exterior.",
+  "thresholds": {
+    "1": {
+      "label": "Cerca de la saturación"
+    },
+    "2": {
+      "label": "Muy alta"
+    },
+    "3": {
+      "label": "Alta"
+    },
+    "4": {
+      "label": "Moderada"
+    },
+    "5": {
+      "label": "Baja"
+    },
+    "6": {
+      "label": "Muy baja"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Humedad exterior"
+    ]
+  }
+}

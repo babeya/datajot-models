@@ -1,0 +1,12 @@
+{
+  "key": "visibility_imperial",
+  "type": "series",
+  "category": "environment",
+  "icon": "eye.fill",
+  "color": "#6366F1",
+  "graphType": "line",
+  "aggregationMethod": "average",
+  "unit": "distance_mi",
+  "decimalPrecision": 1,
+  "svc": "visibility_mi"
+}

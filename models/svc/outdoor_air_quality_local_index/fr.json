@@ -1,0 +1,10 @@
+{
+  "label": "Indice local de qualité de l’air",
+  "description": "Affichez l’indice sur l’échelle de la source. Comparez les valeurs issues de la même échelle.",
+  "thresholds": {},
+  "seo": {
+    "keywords": [
+      "Indice local de qualité de l’air"
+    ]
+  }
+}

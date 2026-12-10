@@ -1,0 +1,61 @@
+{
+  "key": "precipitation_amount_mm",
+  "type": "visualizationConfig",
+  "thresholds": [
+    {
+      "order": 1,
+      "value": 0,
+      "operatorType": "<=",
+      "colorHex": "#64748B"
+    },
+    {
+      "order": 2,
+      "value": 30,
+      "operatorType": ">=",
+      "colorHex": "#6D28D9"
+    },
+    {
+      "order": 3,
+      "value": 15,
+      "operatorType": ">=",
+      "colorHex": "#1D4ED8"
+    },
+    {
+      "order": 4,
+      "value": 5,
+      "operatorType": ">=",
+      "colorHex": "#0284C7"
+    },
+    {
+      "order": 5,
+      "value": 1,
+      "operatorType": ">=",
+      "colorHex": "#38BDF8"
+    },
+    {
+      "order": 6,
+      "value": 1,
+      "operatorType": "<",
+      "colorHex": "#7DD3FC"
+    }
+  ],
+  "thresholdAxisLabelDisplayMode": "valueAndLabel",
+  "autoScaleYAxis": true,
+  "includesEmptyAggregates": false,
+  "unit": "precipitation_mm",
+  "yAxisBounds": [
+    {
+      "lowerBound": 0
+    }
+  ],
+  "showAverage": false,
+  "showMedian": false,
+  "showSum": false,
+  "showCount": false,
+  "showMax": true,
+  "showMin": false,
+  "showAverageOnChart": false,
+  "showMedianOnChart": false,
+  "showMaxOnChart": false,
+  "showMinOnChart": false
+}

@@ -1,29 +1,32 @@
 {
   "label": "Temperatura exterior (°F)",
-  "description": "Registra la temperatura exterior en grados Fahrenheit para conocer las condiciones meteorológicas",
-  "seo": {
-    "keywords": [
-      "temperatura",
-      "exterior",
-      "fahrenheit",
-      "tiempo"
-    ]
-  },
+  "description": "Tramos descriptivos para la temperatura exterior, la sensación térmica y las mínimas y máximas diarias.",
   "thresholds": {
     "1": {
-      "label": "Bajo cero"
+      "label": "Calor intenso"
     },
     "2": {
-      "label": "Fría"
+      "label": "Muy cálido"
     },
     "3": {
-      "label": "Templada"
+      "label": "Cálido"
     },
     "4": {
-      "label": "Cálida"
+      "label": "Templado"
     },
     "5": {
-      "label": "Caliente"
+      "label": "Frío"
+    },
+    "6": {
+      "label": "Bajo cero"
+    },
+    "7": {
+      "label": "Frío intenso"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Temperatura exterior (°F)"
+    ]
   }
 }

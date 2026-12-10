@@ -1,0 +1,10 @@
+{
+  "label": "Lokaler Luftqualitätsindex",
+  "description": "Index auf der Skala seiner Quelle anzeigen. Werte derselben Skala vergleichen.",
+  "thresholds": {},
+  "seo": {
+    "keywords": [
+      "Lokaler Luftqualitätsindex"
+    ]
+  }
+}

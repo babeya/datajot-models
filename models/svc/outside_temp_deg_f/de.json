@@ -1,29 +1,32 @@
 {
   "label": "Außentemperatur (°F)",
-  "description": "Außentemperatur in Fahrenheit zur Wetterbeobachtung verfolgen",
-  "seo": {
-    "keywords": [
-      "temperatur",
-      "außen",
-      "fahrenheit",
-      "wetter"
-    ]
-  },
+  "description": "Beschreibende Bereiche für die Außentemperatur, die gefühlte Temperatur sowie Tagesminima und -maxima.",
   "thresholds": {
     "1": {
-      "label": "Frostig"
+      "label": "Sehr heiß"
     },
     "2": {
-      "label": "Kalt"
+      "label": "Heiß"
     },
     "3": {
-      "label": "Mild"
-    },
-    "4": {
       "label": "Warm"
     },
+    "4": {
+      "label": "Mild"
+    },
     "5": {
-      "label": "Heiß"
+      "label": "Kalt"
+    },
+    "6": {
+      "label": "Unter null"
+    },
+    "7": {
+      "label": "Sehr kalt"
     }
+  },
+  "seo": {
+    "keywords": [
+      "Außentemperatur (°F)"
+    ]
   }
 }

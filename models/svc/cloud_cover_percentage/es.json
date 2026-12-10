@@ -1,0 +1,29 @@
+{
+  "label": "Nubosidad",
+  "description": "Tramos descriptivos para el porcentaje del cielo cubierto por nubes.",
+  "thresholds": {
+    "1": {
+      "label": "Despejado"
+    },
+    "2": {
+      "label": "Cubierto"
+    },
+    "3": {
+      "label": "Muy nuboso"
+    },
+    "4": {
+      "label": "Nuboso"
+    },
+    "5": {
+      "label": "Parcialmente nuboso"
+    },
+    "6": {
+      "label": "Poco nuboso"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Nubosidad"
+    ]
+  }
+}

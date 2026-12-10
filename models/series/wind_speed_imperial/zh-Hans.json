@@ -1,0 +1,10 @@
+{
+  "name": "风速 (mph)",
+  "description": "Apple 天气提供的风速，单位为 mph。",
+  "seo": {
+    "keywords": [
+      "风速",
+      "Apple 天气"
+    ]
+  }
+}

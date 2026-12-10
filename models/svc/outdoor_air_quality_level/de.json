@@ -1,0 +1,29 @@
+{
+  "label": "Luftqualitätsstufe (0–5)",
+  "description": "Sechs Stufen von 0 (gut) bis 5 (äußerst schlecht). Die Kategorie anhand der Skala der Quelle in eine Stufe übertragen.",
+  "thresholds": {
+    "1": {
+      "label": "Gut"
+    },
+    "2": {
+      "label": "Mäßig"
+    },
+    "3": {
+      "label": "Beeinträchtigt"
+    },
+    "4": {
+      "label": "Schlecht"
+    },
+    "5": {
+      "label": "Sehr schlecht"
+    },
+    "6": {
+      "label": "Äußerst schlecht"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Luftqualitätsstufe (0–5)"
+    ]
+  }
+}

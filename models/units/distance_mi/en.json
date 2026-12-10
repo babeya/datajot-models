@@ -1,0 +1,16 @@
+{
+  "title": "Mile (mi)",
+  "description": "Measure and display values in mi.",
+  "subUnits": {
+    "mi": {
+      "abbreviation": "mi",
+      "title": "Mile"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Mile",
+      "mi"
+    ]
+  }
+}

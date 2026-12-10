@@ -1,0 +1,10 @@
+{
+  "name": "Niederschlagsmenge (in)",
+  "description": "Niederschlagsmenge aus Apple Wetter in in für den von Kurzbefehle zurückgegebenen Zeitraum.",
+  "seo": {
+    "keywords": [
+      "Niederschlagsmenge",
+      "Apple Wetter"
+    ]
+  }
+}

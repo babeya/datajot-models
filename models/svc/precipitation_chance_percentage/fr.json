@@ -1,0 +1,29 @@
+{
+  "label": "Probabilité de précipitations",
+  "description": "Probabilité de précipitations pour la période de prévision choisie.",
+  "thresholds": {
+    "1": {
+      "label": "Nulle"
+    },
+    "2": {
+      "label": "Certaine"
+    },
+    "3": {
+      "label": "Très élevée"
+    },
+    "4": {
+      "label": "Élevée"
+    },
+    "5": {
+      "label": "Possible"
+    },
+    "6": {
+      "label": "Faible"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Probabilité de précipitations"
+    ]
+  }
+}

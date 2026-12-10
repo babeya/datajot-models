@@ -1,0 +1,16 @@
+{
+  "title": "Pouce (po)",
+  "description": "Mesurez et affichez les valeurs en pouces.",
+  "subUnits": {
+    "in": {
+      "abbreviation": "po",
+      "title": "Pouce"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Pouce",
+      "po"
+    ]
+  }
+}

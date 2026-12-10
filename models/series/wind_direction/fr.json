@@ -1,0 +1,10 @@
+{
+  "name": "Direction du vent (°)",
+  "description": "Direction d’où vient le vent, en degrés dans le sens horaire à partir du nord.",
+  "seo": {
+    "keywords": [
+      "Direction du vent",
+      "Météo Apple"
+    ]
+  }
+}

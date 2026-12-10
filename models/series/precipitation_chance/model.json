@@ -7,5 +7,6 @@
   "color": "#2563EB",
   "graphType": "line",
   "aggregationMethod": "last",
-  "decimalPrecision": 0
+  "decimalPrecision": 0,
+  "svc": "precipitation_chance_percentage"
 }

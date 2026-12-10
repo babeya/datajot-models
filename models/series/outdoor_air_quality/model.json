@@ -4,9 +4,9 @@
   "category": "environment",
   "icon": "cloud.fill",
   "unit": "count",
-  "svc": "air_quality_index",
   "decimalPrecision": 0,
   "color": "#4B5563",
   "graphType": "bar",
-  "aggregationMethod": "average"
+  "aggregationMethod": "average",
+  "svc": "outdoor_air_quality_local_index"
 }
