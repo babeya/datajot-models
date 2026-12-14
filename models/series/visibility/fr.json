@@ -1,5 +1,5 @@
 {
-  "description": "Suivez la visibilité extérieure depuis des données météo.",
+  "description": "Suivez la visibilité extérieure à partir de relevés météo en mètres.",
   "seo": {
     "keywords": [
       "visibilité",
@@ -8,5 +8,5 @@
       "environnement"
     ]
   },
-  "name": "Visibilité (km)"
+  "name": "Visibilité"
 }

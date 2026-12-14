@@ -1,5 +1,5 @@
 {
-  "description": "Sichtweite im Freien aus Wetterdaten verfolgen.",
+  "description": "Sichtweite im Freien aus Wetterdaten in Metern verfolgen.",
   "seo": {
     "keywords": [
       "sichtweite",
@@ -8,5 +8,5 @@
       "umwelt"
     ]
   },
-  "name": "Sichtweite (km)"
+  "name": "Sichtweite"
 }

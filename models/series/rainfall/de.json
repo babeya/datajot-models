@@ -1,5 +1,5 @@
 {
-  "description": "Niederschlagsmengen aus Vorhersagedaten oder einem Regenmesser verfolgen.",
+  "description": "Die mit einem Regenmesser erfasste Regenmenge verfolgen.",
   "seo": {
     "keywords": [
       "regen",
@@ -8,5 +8,5 @@
       "wetter"
     ]
   },
-  "name": "Niederschlag"
+  "name": "Regenmessung"
 }

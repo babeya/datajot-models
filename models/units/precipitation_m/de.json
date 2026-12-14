@@ -1,0 +1,21 @@
+{
+  "title": "Niederschlag (m / mm)",
+  "description": "Übernimmt Niederschlagsmengen in Metern und unterstützt die Anzeige in Millimetern.",
+  "subUnits": {
+    "m": {
+      "abbreviation": "m",
+      "title": "Meter"
+    },
+    "mm": {
+      "abbreviation": "mm",
+      "title": "Millimeter"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Niederschlag (m / mm)",
+      "Meter",
+      "Millimeter"
+    ]
+  }
+}

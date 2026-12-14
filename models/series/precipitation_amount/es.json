@@ -1,6 +1,6 @@
 {
   "name": "Cantidad de precipitación",
-  "description": "Registra en milímetros la cantidad de precipitación del periodo indicado por tu fuente meteorológica.",
+  "description": "Registra en metros la cantidad de precipitación del periodo devuelto por la fuente meteorológica.",
   "seo": {
     "keywords": [
       "cantidad de precipitación",

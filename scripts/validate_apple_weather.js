@@ -11,8 +11,8 @@ const pairedTemplates = [
   [['dew_point_metric', 'c', 0, 'dew_point_deg_c'], ['dew_point_imperial', 'f', 0, 'dew_point_deg_f']],
   [['wind_speed', 'km_h', 0, 'wind_speed_kmh'], ['wind_speed_imperial', 'mph', 0, 'wind_speed_mph']],
   [['atmospheric_pressure', 'hPa', 0, 'atmospheric_pressure_hpa'], ['atmospheric_pressure_imperial', 'inHg', 1, 'atmospheric_pressure_inhg']],
-  [['visibility', 'km', 1, 'visibility_km'], ['visibility_imperial', 'mi', 1, 'visibility_mi']],
-  [['precipitation_amount', 'mm', 1, 'precipitation_amount_mm'], ['precipitation_amount_imperial', 'in', 1, 'precipitation_amount_in']]
+  [['visibility', 'm', 1, 'visibility_m'], ['visibility_imperial', 'mi', 1, 'visibility_mi']],
+  [['precipitation_amount', 'm', 1, 'precipitation_amount_m'], ['precipitation_amount_imperial', 'in', 1, 'precipitation_amount_in']]
 ]
 const sharedTemplates = [
   ['wind_direction', 'degree', 0, 'wind_direction_degrees'],
@@ -22,6 +22,10 @@ const sharedTemplates = [
   ['outdoor_air_quality', 'count', 0, 'outdoor_air_quality_local_index'],
   ['cloud_cover', 'percent', 0, 'cloud_cover_percentage']
 ]
+const adaptiveSubUnits = {
+  visibility: { mm: 0.001, cm: 0.01, m: 1, km: 1000 },
+  precipitation_amount: { m: 1, mm: 0.001 }
+}
 
 const comparisons = {
   '<': (value, threshold) => value < threshold,
@@ -36,7 +40,9 @@ const equivalentUnits = [
   ['dew_point_deg_f', 'dew_point_deg_c', value => (value - 32) * 5 / 9],
   ['wind_speed_kmh', 'wind_speed_mph', value => value / 3.6 / 0.44704],
   ['atmospheric_pressure_hpa', 'atmospheric_pressure_inhg', value => value / 33.8639],
+  ['visibility_m', 'visibility_km', value => value / 1000],
   ['visibility_km', 'visibility_mi', value => value * 1000 / 1609.34],
+  ['precipitation_amount_m', 'precipitation_amount_mm', value => value * 1000],
   ['precipitation_amount_mm', 'precipitation_amount_in', value => value / 25.4]
 ]
 
@@ -50,8 +56,8 @@ for (const lang of LANGUAGES) {
     assert(template, `${context}: missing template`)
     assert.equal(template.decimalPrecision, precision, `${context}: display precision`)
     assert.equal(template.unit.baseUnit, baseUnit, `${context}: base unit`)
-    assert.deepEqual(template.unit.subUnits.map(({ key, factor }) => ({ key, factor })),
-      [{ key: baseUnit, factor: 1 }], `${context}: display unit must stay fixed`)
+    const factors = Object.fromEntries(template.unit.subUnits.map(({ key, factor }) => [key, factor]))
+    assert.deepEqual(factors, adaptiveSubUnits[key] ?? { [baseUnit]: 1 }, `${context}: display unit factors`)
     assert.equal(template.svc.key, profileKey, `${context}: visualization preset`)
     assert.equal(template.svc.unit, template.unit.key, `${context}: threshold unit`)
     assert.equal(template.svc.includesEmptyAggregates, false, `${context}: keep missing readings absent`)
@@ -116,6 +122,15 @@ for (const lang of LANGUAGES) {
     const profile = profiles.get(key)
     assert.notEqual(match(profile, 0).label, match(profile, 0.01).label, `${lang}/${key}: distinguish zero from traces`)
   }
+
+  const precipitation = seriesByKey.get('precipitation_amount')
+  assert.equal(precipitation.unit.key, 'precipitation_m', `${lang}: use the dedicated precipitation unit`)
+  assert.deepEqual([0, 0.0005, 0.001, 0.005, 0.015, 0.03].map(value => match(precipitation.svc, value)?.order),
+    [1, 6, 5, 4, 3, 2], `${lang}: assign imported precipitation in meters to the correct band`)
+  const visibility = seriesByKey.get('visibility')
+  assert.equal(visibility.unit.key, 'distance_metric', `${lang}: reuse the metric distance unit`)
+  assert.deepEqual([199, 200, 999, 1000, 4000, 10000].map(value => match(visibility.svc, value)?.order),
+    [5, 4, 4, 3, 2, 1], `${lang}: assign imported visibility in meters to the correct band`)
 }
 
 console.log('✅ Apple Weather units, precision, threshold boundaries, colors and labels verified in all locales')

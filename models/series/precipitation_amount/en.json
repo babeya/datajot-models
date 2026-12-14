@@ -1,6 +1,6 @@
 {
   "name": "Precipitation Amount",
-  "description": "Record the amount of precipitation for the period reported by your weather source, in millimeters.",
+  "description": "Record the precipitation amount in meters for the period returned by your weather source.",
   "seo": {
     "keywords": [
       "precipitation amount",

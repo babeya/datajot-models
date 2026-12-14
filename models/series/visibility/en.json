@@ -1,5 +1,5 @@
 {
-  "description": "Track outdoor visibility from weather data.",
+  "description": "Track outdoor visibility from weather data in meters.",
   "seo": {
     "keywords": [
       "visibility",
@@ -8,5 +8,5 @@
       "environment"
     ]
   },
-  "name": "Visibility (km)"
+  "name": "Visibility"
 }

@@ -1,5 +1,5 @@
 {
-  "description": "Track rainfall accumulation from forecast data or a rain gauge.",
+  "description": "Track the depth of rain collected by a rain gauge.",
   "seo": {
     "keywords": [
       "rain",
@@ -8,5 +8,5 @@
       "weather"
     ]
   },
-  "name": "Rainfall"
+  "name": "Rain Gauge"
 }

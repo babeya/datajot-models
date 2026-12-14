@@ -1,0 +1,19 @@
+{
+  "key": "precipitation_m",
+  "type": "unit",
+  "category": "length",
+  "system": "metric",
+  "baseUnit": "m",
+  "subUnits": [
+    {
+      "key": "m",
+      "factor": 1,
+      "abbreviation": "m"
+    },
+    {
+      "key": "mm",
+      "factor": 0.001,
+      "abbreviation": "mm"
+    }
+  ]
+}

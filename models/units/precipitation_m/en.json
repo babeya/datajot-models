@@ -1,0 +1,21 @@
+{
+  "title": "Precipitation (m / mm)",
+  "description": "Receives precipitation amounts in meters and supports display in millimeters.",
+  "subUnits": {
+    "m": {
+      "abbreviation": "m",
+      "title": "Meter"
+    },
+    "mm": {
+      "abbreviation": "mm",
+      "title": "Millimeter"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "Precipitation (m / mm)",
+      "Meter",
+      "Millimeter"
+    ]
+  }
+}

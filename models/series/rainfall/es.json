@@ -1,5 +1,5 @@
 {
-  "description": "Registra la precipitación acumulada a partir de previsiones o de un pluviómetro.",
+  "description": "Registra la altura de lluvia recogida por un pluviómetro.",
   "seo": {
     "keywords": [
       "lluvia",
@@ -8,5 +8,5 @@
       "tiempo"
     ]
   },
-  "name": "Precipitaciones"
+  "name": "Lluvia (pluviómetro)"
 }

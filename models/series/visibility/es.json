@@ -1,5 +1,5 @@
 {
-  "description": "Registra la visibilidad exterior a partir de datos meteorológicos.",
+  "description": "Registra en metros la visibilidad exterior a partir de datos meteorológicos.",
   "seo": {
     "keywords": [
       "visibilidad",
@@ -8,5 +8,5 @@
       "medio ambiente"
     ]
   },
-  "name": "Visibilidad (km)"
+  "name": "Visibilidad"
 }
