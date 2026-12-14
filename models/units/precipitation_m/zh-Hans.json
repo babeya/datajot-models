@@ -1,0 +1,21 @@
+{
+  "title": "降水量（米／毫米）",
+  "description": "以米为单位接收降水量，支持以毫米显示。",
+  "subUnits": {
+    "m": {
+      "abbreviation": "m",
+      "title": "米"
+    },
+    "mm": {
+      "abbreviation": "mm",
+      "title": "毫米"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "降水量（米／毫米）",
+      "米",
+      "毫米"
+    ]
+  }
+}

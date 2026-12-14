@@ -1,6 +1,6 @@
 {
   "name": "Quantité de précipitations",
-  "description": "Enregistrez en millimètres la quantité de précipitations pour la période indiquée par votre source météo.",
+  "description": "Enregistrez en mètres la quantité de précipitations pour la période indiquée par votre source météo.",
   "seo": {
     "keywords": [
       "quantité de précipitations",

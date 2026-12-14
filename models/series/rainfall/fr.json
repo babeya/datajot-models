@@ -1,5 +1,5 @@
 {
-  "description": "Suivez le cumul de pluie depuis des données météo ou un pluviomètre.",
+  "description": "Suivez la hauteur de pluie relevée sur un pluviomètre.",
   "seo": {
     "keywords": [
       "pluie",
@@ -8,5 +8,5 @@
       "environnement"
     ]
   },
-  "name": "Pluie"
+  "name": "Pluie (pluviomètre)"
 }

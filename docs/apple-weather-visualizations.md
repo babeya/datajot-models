@@ -60,3 +60,33 @@ Les visualisations évaluent les seuils sur la mesure convertie, à sa
 précision d’origine. Les nombres affichés sont arrondis à zéro ou une
 décimale selon le modèle. Les données manquantes laissent des trous dans
 le graphique.
+
+## Import métrique en mètres
+
+| Série | Unité du catalogue | Entrée depuis Raccourcis | Exemple d’affichage adapté |
+| --- | --- | --- | --- |
+| Visibilité | Distance (métrique) · `distance_metric` | `10 000 m` | `10 km` |
+| Quantité de précipitations | Précipitations (m / mm) · `precipitation_m` | `0,005 m` | `5 mm` |
+
+La visibilité réutilise la même unité Distance métrique que les autres
+séries de distance. L’unité dédiée aux précipitations propose les mètres et
+les millimètres, avec `1 mm = 0,001 m`. Les deux modèles utilisent leur unité
+de base pour l’entrée et leurs seuils. Envoyez le nombre complet à DataJot.
+Les vues qui affichent l’unité de stockage utilisent les mètres.
+
+Les préréglages en millimètres et en kilomètres restent disponibles pour les
+séries configurées dans ces unités. Une série existante conserve l’unité
+enregistrée à sa création. Associez le raccourci à une série créée avec le
+modèle mis à jour pour transmettre directement les mètres.
+
+## Températures et pluviomètre
+
+La température observée, la minimale prévue, la maximale prévue et le
+ressenti réutilisent le même préréglage de couleurs dans chaque système
+d’unités. Les modèles dédiés permettent de distinguer les quatre propriétés
+de Météo. La température observée calcule la moyenne de la période. Les
+modèles des prévisions quotidiennes conservent le plus bas des minima
+et le plus haut des maxima sur les périodes regroupées.
+
+**Pluie (pluviomètre)** sert aux relevés de pluie mesurés sur place. La
+quantité de précipitations de Raccourcis va dans **Quantité de précipitations**.
